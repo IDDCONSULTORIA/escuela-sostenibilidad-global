@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escuela de Sostenibilidad Global</title>
+<meta name="description" content="Escuela de Sostenibilidad Global, iniciativa de IDD Consultoría: sensibilización y formación de personas e instituciones en sostenibilidad y criterios ESG (ambientales, sociales y de gobernanza).">
+<link rel="canonical" href="https://www.escueladesostenibilidadglobal.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1E6B45">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Escuela de Sostenibilidad Global">
+<meta property="og:title" content="Escuela de Sostenibilidad Global">
+<meta property="og:description" content="Sensibilización y formación en sostenibilidad y criterios ESG. Una iniciativa de IDD Consultoría.">
+<meta property="og:url" content="https://www.escueladesostenibilidadglobal.com/">
+<meta property="og:image" content="https://www.escueladesostenibilidadglobal.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Escuela de Sostenibilidad Global","alternateName":"esg","url":"https://www.escueladesostenibilidadglobal.com/","logo":"https://www.escueladesostenibilidadglobal.com/favicon.svg","email":"info@escueladesostenibilidadglobal.com","parentOrganization":{"@type":"Organization","name":"IDD Consultoría","url":"https://iddconsultoria.com"},"sameAs":["https://www.instagram.com/idd_esg/","https://www.youtube.com/channel/UCYqSdbExbRcMTDz4PgvcHEg"]}
+</script>
+<style>
+/* VOICE formal y sereno: una escuela, no una campaña
+   IDEA el logotipo «esg»: tres letras con dos lecturas (la Escuela / los criterios ESG) y la hoja bajo la g
+   PICTURE panel verde con las tres letras gigantes que cambian de minúscula a mayúscula y de significado
+   COLOUR papel #F7F7F5, verde bosque #1E6B45 dominante, verde hoja #7CC47F, tinta #14231A; noche #0D1A13
+   TYPE Fira Sans (la letra del logo) 900 para títulos y letras, 400/500 para texto
+   LAYOUT portátil: texto a la izquierda y panel verde a sangre a la derecha; móvil: título, letras, botones */
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F7F5,#0D1A13);--paper:light-dark(#FFFFFF,#13241A);--ink:light-dark(#14231A,#E8F0EA);--soft:light-dark(#4A5B50,#A9BBAE);
+--line:light-dark(#DCE3DD,#24392C);--forest:#1E6B45;--leaf:#7CC47F;--deep:#123F2A;--mint:light-dark(#E7F3E8,#17301F);
+--logo-es:light-dark(#1E6B45,#E8F0EA);--gold:#DDB544}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,50px)}
+h3{font-size:22px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:62ch}
+.just{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font:600 16px "Fira Sans",sans-serif;text-decoration:none;border:2px solid var(--forest);background:var(--forest);color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn--ghost:hover{background:var(--mint);border-color:var(--forest)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+/* cabecera */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:66px;padding:8px max(4vw,16px);max-width:none}
+.brand{display:flex;align-items:center;text-decoration:none;flex:none}
+.brand svg{height:44px;width:61px}
+.where{display:none;font-size:15px;font-weight:600;color:var(--soft);margin:0}
+.tools{margin-left:auto;display:flex;align-items:center;gap:8px}
+.langs{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.langs button{font:600 13px "Fira Sans",sans-serif;border:0;background:none;color:var(--soft);padding:8px 10px;border-radius:999px;cursor:pointer;min-width:40px}
+.langs button[aria-pressed=true]{background:var(--forest);color:#fff}
+.burger{display:grid;place-items:center;flex:none;background:none;border:1px solid var(--line);border-radius:10px;width:46px;height:46px;cursor:pointer;color:var(--ink)}
+/* compartir */
+.share{position:relative;flex:none}
+.share__btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 13px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:600 14px "Fira Sans",sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.share__btn:hover,.share__btn[aria-expanded=true]{background:var(--mint);border-color:var(--forest)}
+.share__btn .ico{width:18px;height:18px;color:var(--forest)}
+.share__menu{position:absolute;right:0;top:calc(100% + 10px);z-index:60;width:250px;padding:10px;border-radius:18px;background:var(--paper);border:1px solid var(--line);box-shadow:0 24px 50px -20px rgba(10,30,20,.38);display:grid;gap:2px}
+.share__menu[hidden]{display:none}
+.share__t{margin:4px 10px 6px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.share__menu [data-net]{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border-radius:12px;border:0;background:none;color:var(--ink);font:500 15px "Fira Sans",sans-serif;text-decoration:none;cursor:pointer;text-align:left}
+.share__menu [data-net]:hover,.share__menu [data-net]:focus-visible{background:var(--mint)}
+.share__menu [data-net] svg{width:20px;height:20px;color:var(--forest);flex:none}
+.share__ok{margin:4px 12px;font-size:13px;font-weight:600;color:var(--forest);overflow-wrap:anywhere}
+.share__ok:empty{display:none}
+@media(max-width:600px){.share__btn{width:42px;padding:0;justify-content:center}.share__btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.langs button{min-width:34px;padding:8px 7px}.top .wrap{gap:8px}}
+/* menú lateral */
+.side{position:fixed;z-index:50;inset:0 auto 0 0;width:min(300px,86vw);background:var(--paper);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:16px;padding:18px 14px 16px;overflow-y:auto;transform:translateX(-105%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s .32s;box-shadow:10px 0 40px rgba(10,30,20,.18)}
+.side.open{transform:none;visibility:visible;transition-delay:0s}
+.scrim{position:fixed;inset:0;z-index:45;background:rgba(8,28,18,.45);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.open{opacity:1;pointer-events:auto}
+body.side-open{overflow:hidden}
+.side__head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:2px 6px 14px;border-bottom:1px solid var(--line)}
+.side__brand{display:grid;gap:8px;text-decoration:none}
+.side__brand svg{width:96px;height:70px}
+.side__brand span{font-size:13px;line-height:1.25;color:var(--soft);font-weight:600;max-width:20ch}
+.side__x{background:none;border:1px solid var(--line);border-radius:10px;width:40px;height:40px;display:grid;place-items:center;color:var(--ink);cursor:pointer;flex:none}
+.side__nav{display:grid;gap:2px}
+.side__nav a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;text-decoration:none;font-weight:500;font-size:15.5px;color:var(--ink);transition:background .2s,color .2s}
+.side__nav .ico{width:20px;height:20px;color:var(--forest);transition:color .2s}
+.side__nav a:hover{background:var(--mint)}
+.side__nav a[aria-current]{background:var(--forest);color:#fff}
+.side__nav a[aria-current] .ico{color:var(--leaf)}
+.side__cta{justify-content:center;margin:2px}
+.side__foot{margin-top:auto;display:grid;gap:12px;padding:14px 8px 0;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
+.side__foot b{color:var(--ink);font-weight:600}
+.side__social{display:flex;gap:8px}
+.side__social a{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--forest);transition:background .2s}
+.side__social a:hover{background:var(--mint)}
+.side__social .ico{width:18px;height:18px}
+.side__legal{display:flex;flex-wrap:wrap;gap:4px 12px}
+.side__legal a{color:var(--soft);font-size:12.5px;text-underline-offset:3px}
+@media(min-width:1081px){:root{--side:264px}body{padding-left:var(--side)}.side{width:var(--side);transform:none;visibility:visible;box-shadow:none;transition:none}.side__x,.scrim,.burger,.top .brand{display:none!important}.where{display:block}}
+/* portada */
+.hero{position:relative;isolation:isolate;min-height:calc(100svh - 66px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
+.hero__bg{position:absolute;inset:0;z-index:-3}
+.hero__bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.14);transition:opacity 1.3s ease,transform 10s linear}
+.hero__bg img.on{opacity:1;transform:scale(1)}
+.hero__shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(8,28,18,.88) 0%,rgba(8,28,18,.6) 48%,rgba(8,28,18,.3) 100%),linear-gradient(0deg,rgba(8,28,18,.8),transparent 60%)}
+#leaves{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero__in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;padding:clamp(56px,8vw,120px) max(5vw,16px) clamp(36px,4.5vw,60px);max-width:1480px;margin:0 auto;width:100%}
+.hero__text{display:flex;flex-direction:column;gap:22px}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:14px;font-weight:500;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.24);padding:8px 16px 8px 12px;border-radius:999px}
+.eyebrow b{font-weight:700}
+.eyebrow i{width:9px;height:9px;border-radius:50%;background:var(--leaf);margin-right:6px;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(124,196,127,.7)}70%,100%{box-shadow:0 0 0 11px rgba(124,196,127,0)}}
+.hero h1{font-size:clamp(44px,6.3vw,96px);font-weight:900;line-height:.95;letter-spacing:-.035em}
+.hero h1 span{display:block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span+span{color:var(--leaf);animation-delay:.12s}
+.hero .lead{color:#dcebdf;max-width:56ch;animation:rise .9s .24s cubic-bezier(.2,.7,.2,1) both}
+.hero .lead+.lead{animation-delay:.32s}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;animation:rise .9s .4s cubic-bezier(.2,.7,.2,1) both}
+.hero .btn{background:var(--leaf);border-color:var(--leaf);color:#0f2a1b}
+.hero .btn:hover{background:#fff;border-color:#fff}
+.hero .btn--ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.5);backdrop-filter:blur(6px)}
+.hero .btn--ghost:hover{background:rgba(255,255,255,.2);border-color:#fff}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+.panel{display:flex;flex-direction:column;gap:18px;background:rgba(10,34,22,.42);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.2);border-radius:28px;padding:clamp(20px,2.6vw,32px);animation:rise 1s .5s cubic-bezier(.2,.7,.2,1) both}
+.switch{display:inline-flex;align-self:flex-start;background:rgba(0,0,0,.28);border-radius:999px;padding:4px;flex-wrap:wrap}
+.switch button{font:600 15px "Fira Sans",sans-serif;color:#d8eadb;background:none;border:0;border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px;transition:background .25s,color .25s}
+.switch button[aria-pressed=true]{background:#fff;color:var(--forest)}
+.letters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,16px)}
+.letter{font:inherit;color:inherit;background:none;border:0;text-align:left;cursor:pointer;border-top:2px solid rgba(255,255,255,.3);padding:10px 0 0;display:flex;flex-direction:column;gap:6px;opacity:.6;transition:opacity .35s,border-color .35s}
+.letter.on,.letter:hover{opacity:1;border-color:var(--leaf)}
+.letter b{font-weight:900;font-size:clamp(72px,9vw,150px);line-height:.85;letter-spacing:-.04em;display:block;transition:opacity .25s,transform .35s,color .35s}
+.letter.on b{color:var(--leaf)}
+.letter strong{font-size:clamp(15px,1.3vw,19px);font-weight:700;line-height:1.15}
+.letter span{font-size:14px;color:#cfe6d2;line-height:1.35}
+.panel.swap .letter b{opacity:0;transform:translateY(12px)}
+.panel__note{max-width:56ch;color:#e3f1e5;font-size:15px}
+.leafmark{width:clamp(40px,4.4vw,64px);height:auto;margin-top:-4px}
+.bar{height:3px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--leaf);transform-origin:left;transform:scaleX(0)}
+.bar i.run{animation:fill 6.5s linear forwards}
+.hero:hover .bar i.run,.hero.paused .bar i.run{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+@media(max-width:960px){.hero{min-height:0}.hero__in{grid-template-columns:minmax(0,1fr);align-items:start;padding-top:44px}.hero__shade{background:linear-gradient(0deg,rgba(8,28,18,.92) 35%,rgba(8,28,18,.6))}}
+@media(max-width:600px){.letter span{display:none}.hero .lead+.lead{display:none}.panel{border-radius:22px}}
+/* iconos */
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ib{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--mint);color:var(--forest);transition:transform .35s cubic-bezier(.2,.7,.2,1),background .35s,color .35s}
+:root[data-theme=dark] .ib{color:var(--leaf)}
+.vh{display:flex;align-items:center;gap:14px}
+.verbs li:hover .ib,.values article:hover .ib{background:var(--forest);color:#fff;transform:rotate(-6deg) scale(1.06)}
+.crit article{position:relative}
+.crit__ico{position:absolute;top:clamp(22px,3vw,34px);right:clamp(22px,3vw,34px);width:34px;height:34px;opacity:.85}
+/* portadas de artículos */
+
+.art__art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.art:hover .art__art img{transform:scale(1.06)}
+.rd__ph{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:16/8;background:var(--mint)}
+.rd__ph img{width:100%;height:100%;object-fit:cover;display:block}
+.credits{font-size:13px;opacity:.75}
+/* concursos */
+.prizes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:36px}
+.prize{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;gap:14px;align-content:start;justify-items:start;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .4s}
+.prize::after{content:"";position:absolute;right:-40px;bottom:-60px;width:180px;height:120px;border-radius:0 100% 0 100%;background:var(--mint);transform:rotate(-30deg);z-index:0}
+.prize>*{position:relative;z-index:1}
+.prize:hover{transform:translateY(-5px);border-color:var(--leaf)}
+.prize:hover .ib{background:var(--forest);color:#fff;transform:rotate(-6deg) scale(1.06)}
+.prize h3{font-size:clamp(21px,2vw,26px)}
+.prize p{color:var(--soft)}
+@media(max-width:760px){.prizes{grid-template-columns:minmax(0,1fr)}}
+/* textos legales y temario */
+.legal-doc h3{font-size:20px;margin-top:10px}
+.syl{display:grid;gap:8px}
+.syl h4{margin-top:12px}
+.syl ul{margin:0;padding-left:20px;display:grid;gap:5px}
+.syl li.d3{margin-left:18px;font-size:15px;color:var(--soft)}
+.syl li.d4{margin-left:34px;font-size:15px;color:var(--soft)}
+.syl__t{font-size:19px!important;color:var(--ink)!important;border-top:1px solid var(--line);padding-top:16px;margin-top:6px}
+/* cinta de temas */
+.topics{display:flex;overflow:hidden;background:var(--leaf);color:#0f2a1b}
+.topics__track{display:flex;flex:none;padding:14px 0;animation:marq 70s linear infinite}
+.topics:hover .topics__track,.topics:focus-within .topics__track{animation-play-state:paused}
+.topics button{font:700 clamp(16px,1.5vw,19px) "Fira Sans",sans-serif;color:inherit;background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:22px;padding:6px 0 6px 22px;white-space:nowrap}
+.topics button::after{content:"";width:16px;height:10px;border-radius:0 100% 0 100%;background:var(--forest)}
+.topics button:hover{text-decoration:underline;text-underline-offset:4px}
+.topics button:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+@keyframes marq{to{transform:translateX(-100%)}}
+/* aparición al hacer scroll */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+/* fotos en secciones */
+.ph{margin:10px 0 0;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--mint)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.ph.in img,.ph:not(.rv) img{transform:scale(1)}
+@media(max-width:900px){.ph{aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){.hero *,.hero__bg img,.topics__track{animation:none!important}.topics{overflow-x:auto}.topics__track+.topics__track{display:none}.hero__bg img{transform:none}}
+/* propósito */
+.kicker{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--forest);display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:32px;height:2px;background:currentColor}
+.pur__head{display:grid;gap:18px;max-width:860px}
+.pur__t{font-size:clamp(40px,6vw,82px);font-weight:900;letter-spacing:-.035em;line-height:.98}
+.esgw{color:var(--forest);white-space:nowrap}
+.esgw b{color:var(--leaf);font-weight:900}
+:root[data-theme=dark] .kicker,:root[data-theme=dark] .esgw{color:var(--leaf)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .kicker,:root:not([data-theme=light]) .esgw{color:var(--leaf)}}
+.vgrid{list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.4vw,18px)}
+.vcard{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:24px 22px 26px;display:grid;gap:14px;align-content:start;overflow:hidden;transition:background .4s,border-color .4s,transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.vcard h3{font-size:clamp(20px,1.6vw,23px);color:var(--forest);transition:color .4s}
+.vcard p{font-size:15px;color:var(--soft);line-height:1.5;transition:color .4s}
+.vnum{position:absolute;top:12px;right:18px;font-weight:900;font-size:48px;line-height:1;letter-spacing:-.04em;color:var(--mint);transition:color .4s}
+.vcard:hover{background:var(--forest);border-color:var(--forest);transform:translateY(-6px);box-shadow:0 24px 40px -22px rgba(18,63,42,.6)}
+.vcard:hover h3,.vcard:hover p{color:#fff}
+.vcard:hover .vnum{color:rgba(255,255,255,.16)}
+.vcard:hover .ib{background:var(--leaf);color:var(--deep);transform:rotate(-6deg) scale(1.06)}
+:root[data-theme=dark] .vcard h3{color:var(--leaf)}
+@media(max-width:1180px){.vgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.vgrid{grid-template-columns:minmax(0,1fr)}}
+.vision{margin:clamp(48px,6vw,88px) 0 0;position:relative;border-radius:28px;overflow:hidden;min-height:clamp(380px,42vw,560px);display:flex;align-items:flex-end;color:#fff;isolation:isolate;background:var(--deep)}
+.vision img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;z-index:-2;transform:translate3d(0,var(--py,0px),0)}
+.vision::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,28,18,.9),rgba(8,28,18,.5) 70%,rgba(8,28,18,.25)),linear-gradient(0deg,rgba(8,28,18,.6),transparent 60%)}
+.vision figcaption{padding:clamp(28px,5vw,64px);max-width:900px;display:grid;gap:14px}
+.vision small{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf)}
+.vision blockquote{margin:0;font-size:clamp(22px,2.7vw,38px);line-height:1.25;font-weight:600;letter-spacing:-.01em;text-wrap:pretty}
+.vision blockquote::before{content:"“";display:block;font-size:2em;line-height:.55;color:var(--leaf);font-weight:900}
+/* camino */
+.path{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(48px,6vw,80px)}
+.path__line{position:absolute;left:12%;right:12%;top:64px;height:2px;background:var(--line)}
+.path__line i{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--leaf),var(--forest));transform-origin:left;transform:scaleX(0);transition:transform 1.8s cubic-bezier(.2,.7,.2,1) .3s}
+.path.in .path__line i,.path:not(.rv) .path__line i{transform:none}
+.step{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:12px;align-content:start;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .4s}
+.step:hover{transform:translateY(-5px);border-color:var(--leaf)}
+.step svg{width:72px;height:72px;background:var(--mint);border-radius:50%;padding:12px;position:relative}
+.step h3{font-size:clamp(22px,2vw,28px)}
+.foot-note{margin-top:clamp(36px,4vw,56px);font-size:clamp(22px,2.6vw,32px);font-weight:800;letter-spacing:-.015em;text-align:center;color:var(--forest);text-wrap:balance}
+:root[data-theme=dark] .foot-note{color:var(--leaf)}
+@media(max-width:820px){.path{grid-template-columns:minmax(0,1fr)}.path__line{left:63px;right:auto;top:64px;bottom:64px;width:2px;height:auto}.path__line i{transform-origin:top;transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){.path__line i{transform:none!important}}
+/* criterios */
+.criteria{background:linear-gradient(rgba(18,63,42,.9),rgba(18,63,42,.95)),url(img/copas.webp) center/cover var(--deep);color:#fff}
+.criteria .lead{color:#cfe2d4}
+.crit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:44px}
+.crit article{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;gap:16px;align-content:start}
+.crit article:nth-child(1){background:var(--leaf);color:#0f2a1b}
+.crit article:nth-child(2){background:#F7F7F5;color:#14231A}
+.crit article:nth-child(3){background:var(--forest);color:#fff;border:1px solid rgba(255,255,255,.2)}
+.crit .big{font-size:clamp(64px,7vw,96px);font-weight:900;line-height:.85;letter-spacing:-.04em}
+.crit h3{font-size:24px}
+.crit h3 small{display:block;font-size:15px;font-weight:500;opacity:.8;margin-top:4px;letter-spacing:0}
+.crit ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.crit article:hover{transform:translateY(-6px);box-shadow:0 22px 40px -18px rgba(0,0,0,.5)}
+.crit li{padding-left:22px;position:relative;font-size:16px;line-height:1.4}
+.crit li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:7px;border-radius:0 100% 0 100%;background:currentColor;opacity:.7}
+.cnmv{margin-top:32px;max-width:80ch;color:#cfe2d4;font-size:16px;border-left:3px solid var(--leaf);padding-left:18px}
+@media(max-width:900px){.crit{grid-template-columns:minmax(0,1fr)}}
+/* programas */
+.prog-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.tabs{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--paper)}
+.tabs button{font:600 15px "Fira Sans",sans-serif;background:none;border:0;color:var(--soft);padding:11px 18px;border-radius:999px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--forest);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px;margin-top:36px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--forest);transform:translateY(-2px)}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--mint);color:var(--forest);white-space:nowrap}
+:root[data-theme=dark] .chip{color:var(--leaf)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip{color:var(--leaf)}}
+.card h3{font-size:20px;line-height:1.2}
+.card p{font-size:15px;color:var(--soft);flex:1}
+.card button,.card a.more{align-self:flex-start;font:600 15px "Fira Sans",sans-serif;background:none;border:0;padding:8px 0;color:var(--forest);cursor:pointer;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+:root[data-theme=dark] .card button,:root[data-theme=dark] .card a.more{color:var(--leaf)}
+dialog{border:0;border-radius:24px;padding:0;max-width:min(760px,calc(100% - 24px));width:100%;max-height:88svh;background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:rgba(8,20,13,.6)}
+.dlg{padding:clamp(24px,4vw,44px);display:grid;gap:20px}
+.dlg header{display:flex;justify-content:space-between;gap:16px;align-items:start}
+.dlg h3{font-size:clamp(24px,3vw,32px)}
+.dlg h4{font-size:17px;margin-bottom:8px;color:var(--forest)}
+:root[data-theme=dark] .dlg h4{color:var(--leaf)}
+.dlg ul,.dlg ol{margin:0;padding-left:20px;display:grid;gap:6px;font-size:16px}
+.x{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;cursor:pointer}
+/* conferencias */
+.talks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.talk{border-radius:20px;overflow:hidden;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
+.talk__art{aspect-ratio:4/3;background:var(--forest);position:relative;display:grid;place-items:center}
+.talk:nth-child(2) .talk__art{background:var(--deep)}
+.talk:nth-child(3) .talk__art{background:#2F8556}
+.talk:nth-child(4) .talk__art{background:#174F35}
+.talk__art svg{width:56%;height:auto}
+.talk__play{position:absolute;right:14px;bottom:14px;width:48px;height:48px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.talk__body{padding:20px;display:grid;gap:6px;flex:1;align-content:start}
+.talk__body span{font-size:14px;color:var(--soft);font-weight:600}
+a.talk{text-decoration:none;color:inherit}
+@media(max-width:1000px){.talks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.talks{grid-template-columns:minmax(0,1fr)}}
+/* valores */
+.values{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;border-top:2px solid var(--forest)}
+.values article{padding:24px 20px 8px 0;display:grid;gap:10px;align-content:start}
+.values article+article{padding-left:20px;border-left:1px solid var(--line)}
+.values h3{font-size:21px}
+.values p{font-size:15px;color:var(--soft)}
+@media(max-width:1000px){.values{grid-template-columns:repeat(2,minmax(0,1fr))}.values article,.values article+article{padding:22px 16px 18px 0;border-left:0;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.values{grid-template-columns:minmax(0,1fr)}}
+/* equipo */
+.team{background:var(--mint)}
+.people{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:24px}
+.person{display:grid;gap:10px;justify-items:start}
+.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;background:var(--forest);color:#fff}
+.people--adv .avatar{background:var(--paper);color:var(--forest);border:2px solid var(--forest)}
+.person b{font-size:17px;line-height:1.2}
+.person span:not(.avatar){font-size:14px;color:var(--soft)}
+.team h3{margin-top:44px;font-size:20px}
+@media(max-width:1000px){.people{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* colaboraciones */
+.collab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch;margin-top:36px}
+.ngo{background:var(--forest);color:#fff;border-radius:24px;padding:clamp(28px,4vw,44px);display:grid;gap:16px;align-content:start}
+.ngo .big{font-size:clamp(40px,5vw,64px);font-weight:900;line-height:.95;letter-spacing:-.03em}
+.ngo .btn{background:#fff;color:var(--forest);border-color:#fff;justify-self:start}
+@media(max-width:860px){.collab{grid-template-columns:minmax(0,1fr)}}
+/* artículos */
+/* contacto */
+.contact{background:linear-gradient(rgba(30,107,69,.9),rgba(18,63,42,.93)),url(img/bosque.webp) center/cover var(--forest);color:#fff}
+.contact .lead{color:#d6ead9}
+.contact__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
+.contact__info{display:grid;gap:22px;align-content:start}
+.mail{font-size:clamp(17px,1.8vw,22px);font-weight:700;overflow-wrap:anywhere;color:#fff}
+.social{display:flex;flex-wrap:wrap;gap:10px}
+.social a{color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:10px 16px;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.social a:hover{background:rgba(255,255,255,.12)}
+form{background:var(--paper);color:var(--ink);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px "Fira Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--forest);border-color:var(--forest)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft)}
+.check input{width:20px;min-height:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--forest)}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+#form [aria-invalid=true]{border-color:#b3261e;box-shadow:0 0 0 2px rgba(179,38,30,.18)}
+.form-msg.err{color:#b3261e}
+.form-msg{grid-column:1/-1;font-size:15px;color:var(--forest);font-weight:600;min-height:1em}
+@media(max-width:860px){.contact__grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+/* pie */
+footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
+.foot{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px}
+.foot svg{height:56px;width:77px}
+.foot h4{font-size:15px;margin-bottom:10px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.foot a{text-decoration:none;color:var(--soft);font-size:15px;display:inline-block;padding:4px 0}
+.foot a:hover{color:var(--forest)}
+.legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--soft)}
+.legal a{color:var(--soft)}
+@media(max-width:760px){.foot{grid-template-columns:minmax(0,1fr)}}
+/* catálogo */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.search{position:relative;flex:0 1 340px}
+.search input{padding-left:44px;border-radius:999px;background:var(--paper)}
+.search::before{content:"";position:absolute;left:16px;top:50%;width:14px;height:14px;margin-top:-9px;border:2px solid var(--soft);border-radius:50%;pointer-events:none}
+.search::after{content:"";position:absolute;left:30px;top:50%;width:7px;height:2px;margin-top:5px;background:var(--soft);transform:rotate(45deg);pointer-events:none}
+#tabs{display:flex;flex-wrap:wrap;gap:4px;margin-top:32px;border-radius:24px}
+#tabs small{font-size:13px;opacity:.75;margin-left:4px}
+.tab-note{margin-top:14px;color:var(--soft);font-size:16px;max-width:80ch}
+.compat{font-size:14px;color:var(--soft);font-weight:500}
+.card__foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.price{font-size:20px;font-weight:800;white-space:nowrap}
+.acts{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.card .acts button,.card .acts a.more{align-self:auto}
+.card .buy{font:600 15px "Fira Sans",sans-serif;background:var(--forest);color:#fff;border-radius:999px;padding:9px 16px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card .buy:hover{background:var(--deep)}
+.dlg__foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;border-top:1px solid var(--line);padding-top:18px}
+.dlg__foot .price{margin-right:auto;font-size:24px}
+.dlg p+p{margin-top:8px}
+/* artículos */
+.arts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.art{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:border-color .2s,transform .2s}
+.art:hover{border-color:var(--forest);transform:translateY(-2px)}
+.art__art{background:var(--forest);aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden}
+.art:nth-child(3n+2) .art__art{background:var(--deep)}
+.art:nth-child(3n) .art__art{background:#2F8556}
+.art__art svg{width:84px;height:auto}
+.art__body{padding:20px;display:grid;gap:8px;align-content:start}
+.art__body b{font-size:19px;line-height:1.25}
+.art__meta{font-size:14px;color:var(--soft);font-weight:500}
+.art__lead{font-size:15px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:1000px){.arts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.arts{grid-template-columns:minmax(0,1fr)}}
+.reader{max-width:min(860px,calc(100% - 16px));max-height:94svh}
+.rd{padding:clamp(22px,5vw,56px);display:grid;gap:18px}
+.rd__top{display:flex;justify-content:flex-end;position:sticky;top:0;margin:-8px -8px 0 0}
+.rd__top .x{background:var(--paper)}
+.rd h2{font-size:clamp(28px,4vw,42px)}
+.rd__lead{font-size:clamp(18px,2vw,21px);line-height:1.5;color:var(--soft);font-weight:500}
+.rd__text{display:grid;gap:14px;font-size:17px;line-height:1.7}
+.rd__text h3{font-size:22px;margin-top:14px;color:var(--forest)}
+:root[data-theme=dark] .rd__text h3{color:var(--leaf)}
+.rd__text ul{margin:0;padding-left:22px;display:grid;gap:6px}
+.rd__text blockquote{margin:0;padding-left:18px;border-left:3px solid var(--leaf);font-style:italic}
+.rd__foot{display:flex;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:22px;margin-top:10px}
+@media(max-width:600px){.prog-head .search{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<path id="leaf" d="M0 0 C 14 -14, 38 -14, 52 0 C 38 14, 14 14, 0 0 Z"/><!-- Iconos: Lucide (ISC) --><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /><path d="M4 22h16" /><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></symbol><symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /><circle cx="12" cy="8" r="6" /></symbol><symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /></symbol><symbol id="i-newspaper" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" /><path d="M18 14h-8" /><path d="M15 18h-5" /><path d="M10 6h8v4h-8V6Z" /></symbol><symbol id="i-presentation" viewBox="0 0 24 24"><path d="M2 3h20" /><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /><path d="m7 21 5-5 5 5" /></symbol><symbol id="i-school" viewBox="0 0 24 24"><path d="M14 22v-4a2 2 0 1 0-4 0v4" /><path d="m18 10 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.382a1 1 0 0 1 .553-.894L6 10" /><path d="M18 5v17" /><path d="m4 6 7.106-3.553a2 2 0 0 1 1.788 0L20 6" /><path d="M6 5v17" /><circle cx="12" cy="9" r="2" /></symbol><symbol id="i-share-2" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /><line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol><symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3" /><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /><path d="m21 3 1 11h-2" /><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /><path d="M3 4h8" /></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><line x1="3" x2="21" y1="22" y2="22" /><line x1="6" x2="6" y1="18" y2="11" /><line x1="10" x2="10" y1="18" y2="11" /><line x1="14" x2="14" y1="18" y2="11" /><line x1="18" x2="18" y1="18" y2="11" /><polygon points="12 2 20 7 4 7" /></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z" /><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3" /></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /><path d="M7 21h10" /><path d="M12 3v18" /><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></symbol><symbol id="i-shapes" viewBox="0 0 24 24"><path d="M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z" /><rect x="3" y="14" width="7" height="7" rx="1" /><circle cx="17.5" cy="17.5" r="3.5" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /><path d="M20 3v4" /><path d="M22 5h-4" /><path d="M4 17v2" /><path d="M5 18H3" /></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></symbol><symbol id="i-users-round" viewBox="0 0 24 24"><path d="M18 21a8 8 0 0 0-16 0" /><circle cx="10" cy="8" r="5" /><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol>
+<symbol id="logo" viewBox="-10 -10 260 190"><text x="0" y="118" font-family="Fira Sans, sans-serif" font-weight="900" font-size="150" letter-spacing="-4" fill="var(--logo-es)">es</text><text x="150" y="118" font-family="Fira Sans, sans-serif" font-weight="900" font-size="150" fill="#7CC47F">g</text><use href="#leaf" fill="var(--logo-es)" transform="translate(160 150) rotate(165) scale(.8)"/></symbol>
+</defs>
+</svg>
+
+<aside class="side" id="side" aria-label="Menú">
+<div class="side__head"><a class="side__brand" href="#inicio" aria-label="Escuela de Sostenibilidad Global, inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span data-i18n="brandSub">Escuela de Sostenibilidad Global</span></a><button class="side__x" type="button" aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+<nav class="side__nav" aria-label="Principal">
+<a href="#inicio"><svg class="ico" aria-hidden="true"><use href="#i-house"/></svg><span data-i18n="nInicio">Inicio</span></a>
+<a href="#escuela"><svg class="ico" aria-hidden="true"><use href="#i-school"/></svg><span data-i18n="nEscuela">La Escuela</span></a>
+<a href="#criterios"><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg><span data-i18n="nCriterios">Criterios ESG</span></a>
+<a href="#programas"><svg class="ico" aria-hidden="true"><use href="#i-graduation-cap"/></svg><span data-i18n="nProgramas">Programas</span></a>
+<a href="#conferencias"><svg class="ico" aria-hidden="true"><use href="#i-presentation"/></svg><span data-i18n="nConf">Conferencias</span></a>
+<a href="#colaboraciones"><svg class="ico" aria-hidden="true"><use href="#i-handshake"/></svg><span data-i18n="nColab">Colaboraciones</span></a>
+<a href="#concursos"><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg><span data-i18n="nConc">Concursos</span></a>
+<a href="#articulos"><svg class="ico" aria-hidden="true"><use href="#i-newspaper"/></svg><span data-i18n="nArt">Artículos</span></a>
+<a href="#contacto"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="nContacto">Contacto</span></a>
+</nav>
+<a class="btn side__cta" href="#contacto" data-i18n="ctaCont">Solicitar información</a>
+<div class="side__foot">
+<p><span data-i18n="iddBy">Una iniciativa de </span><b>IDD Consultoría</b></p>
+<div class="side__social"><a href="https://www.instagram.com/idd_esg/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://www.youtube.com/channel/UCYqSdbExbRcMTDz4PgvcHEg" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></a></div>
+<div class="side__legal"><a href="#aviso-legal" data-i18n="lg1">Aviso legal</a><a href="#privacidad" data-i18n="lg2">Privacidad</a><a href="#cookies" data-i18n="lg3">Cookies</a></div>
+</div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<header class="top">
+<div class="wrap">
+<button class="burger" type="button" aria-expanded="false" aria-controls="side" aria-label="Menú"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<a class="brand" href="#inicio" aria-label="Escuela de Sostenibilidad Global, inicio"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+<p class="where" id="where" aria-hidden="true"></p>
+<div class="tools">
+<div class="langs" role="group" aria-label="Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+<div class="share" id="share">
+<button type="button" class="share__btn" aria-expanded="false" aria-controls="shareMenu"><svg class="ico" aria-hidden="true"><use href="#i-share-2"/></svg><span data-i18n="shBtn">Compartir</span></button>
+<div class="share__menu" id="shareMenu" hidden>
+<p class="share__t" data-i18n="shT">Comparta esta web</p>
+<a data-net="whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.3 20.7l4.4-1.1A8.8 8.8 0 1 0 12 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.1 7.9c.3-.1.6 0 .7.3l.8 1.8c.1.3 0 .5-.2.7l-.6.6c.6 1.2 1.6 2.2 2.9 2.9l.6-.6c.2-.2.5-.3.7-.2l1.8.8c.3.1.4.4.3.7-.3 1-1.2 1.6-2.2 1.5-3.2-.4-5.9-3.1-6.3-6.3-.1-1 .5-1.9 1.5-2.2z" fill="currentColor"/></svg><span>WhatsApp</span></a>
+<a data-net="linkedin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="7" y="10.2" width="2.2" height="6.8" fill="currentColor"/><circle cx="8.1" cy="7.4" r="1.3" fill="currentColor"/><path d="M11.4 17v-6.8h2.1v1c.5-.8 1.3-1.2 2.3-1.2 1.6 0 2.5 1.1 2.5 3V17h-2.2v-3.7c0-1-.4-1.5-1.2-1.5s-1.3.6-1.3 1.6V17z" fill="currentColor"/></svg><span>LinkedIn</span></a>
+<a data-net="telegram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3.5 10.8c-.7.3-.7 1.2 0 1.4l4.3 1.4 1.7 5.2c.2.6 1 .8 1.4.3l2.4-2.5 4.3 3.2c.5.4 1.2.1 1.4-.5L21.9 5c.2-.7-.4-1.2-.9-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m7.8 13.6 9.5-6.3-7.4 7.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Telegram</span></a>
+<a data-net="facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z" fill="currentColor"/></svg><span>Facebook</span></a>
+<a data-net="x" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.6l11.4 16h-4.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M19.4 4l-6.2 7M10.8 13.2 4.6 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>X</span></a>
+<a data-net="email"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="shMail">Correo electrónico</span></a>
+<button type="button" data-net="copy"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg><span data-i18n="shCopy">Copiar enlace</span></button>
+<p class="share__ok" id="shareOk" aria-live="polite"></p>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<main id="inicio">
+<section class="hero" id="hero">
+<div class="hero__bg" id="heroBg" aria-hidden="true"><img src="img/escuela-m.webp" srcset="img/escuela-m.webp 1280w, img/escuela.webp 2560w" sizes="100vw" data-k="escuela" alt="" class="on" fetchpriority="high"><img src="img/sostenibilidad-m.webp" srcset="img/sostenibilidad-m.webp 1280w, img/sostenibilidad.webp 2560w" sizes="100vw" data-k="sostenibilidad" alt="" loading="lazy"><img src="img/global-m.webp" srcset="img/global-m.webp 1280w, img/global.webp 2560w" sizes="100vw" data-k="global" alt="" loading="lazy"><img src="img/ambiental-m.webp" srcset="img/ambiental-m.webp 1280w, img/ambiental.webp 2560w" sizes="100vw" data-k="ambiental" alt="" loading="lazy"><img src="img/social-m.webp" srcset="img/social-m.webp 1280w, img/social.webp 2560w" sizes="100vw" data-k="social" alt="" loading="lazy"><img src="img/gobernanza-m.webp" srcset="img/gobernanza-m.webp 1280w, img/gobernanza.webp 2560w" sizes="100vw" data-k="gobernanza" alt="" loading="lazy"></div>
+<div class="hero__shade" aria-hidden="true"></div>
+<canvas id="leaves" aria-hidden="true"></canvas>
+<div class="hero__in">
+<div class="hero__text">
+<p class="eyebrow"><i aria-hidden="true"></i><span><span data-i18n="iddBy">Una iniciativa de </span><b>IDD Consultoría</b></span></p>
+<h1><span data-i18n="h1a">Escuela de</span><span data-i18n="h1b">Sostenibilidad Global</span></h1>
+<p class="lead just" data-i18n="heroLead">Somos una asociación dedicada a la sensibilización y la formación de las personas y de las instituciones en todos los aspectos que componen la sostenibilidad.</p>
+<p class="lead just" data-i18n="heroLead2">Nuestros programas se centran en los criterios ESG y en la adaptación de la gestión a los Objetivos de Desarrollo Sostenible (ODS), que abarcan el medio ambiente, la responsabilidad social y la gobernanza.</p>
+<div class="hero__cta"><a class="btn" href="#programas" data-i18n="ctaProg">Ver programas</a><a class="btn btn--ghost" href="#contacto" data-i18n="ctaCont">Solicitar información</a></div>
+</div>
+<div class="panel" id="panel">
+<div class="switch" role="group" aria-label="Significado de las siglas">
+<button type="button" data-read="school" aria-pressed="true" data-i18n="swSchool">esg · la Escuela</button>
+<button type="button" data-read="criteria" aria-pressed="false" data-i18n="swCrit">ESG · los criterios</button>
+</div>
+<div class="letters" id="letters" aria-live="polite"></div>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div>
+<p class="panel__note just" id="panelNote"></p>
+</div>
+</div>
+</section>
+<section class="topics" id="topics" aria-label="Temas de nuestros programas"></section>
+
+<section class="band" id="escuela">
+<div class="wrap">
+<header class="pur__head">
+<p class="kicker" data-i18n="nEscuela">La Escuela</p>
+<h2 class="pur__t"><span data-i18n="purT">Propósito de </span><span class="esgw">es<b>g</b></span></h2>
+<p class="lead just" data-i18n="purL">Acompañamos a empresas, instituciones y personas en su camino hacia la sostenibilidad, desde la sensibilización hasta la acreditación.</p>
+</header>
+<ol class="vgrid">
+<li class="vcard"><span class="vnum" aria-hidden="true">01</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-megaphone"/></svg></span><h3 data-i18n="m1">Sensibilizar</h3><p data-i18n="m1d">A empresas e instituciones, con nuestros programas de sostenibilidad.</p></li>
+<li class="vcard"><span class="vnum" aria-hidden="true">02</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-handshake"/></svg></span><h3 data-i18n="m2">Informar y acompañar</h3><p data-i18n="m2d">De forma permanente, a través de nuestra área de consultoría en ESG.</p></li>
+<li class="vcard"><span class="vnum" aria-hidden="true">03</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-target"/></svg></span><h3 data-i18n="m3">Implementar</h3><p data-i18n="m3d">La Agenda 2030 en la empresa y en sus grupos de interés.</p></li>
+<li class="vcard"><span class="vnum" aria-hidden="true">04</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-file-text"/></svg></span><h3 data-i18n="m4">Elaborar</h3><p data-i18n="m4d">Memorias de estados no financieros.</p></li>
+<li class="vcard"><span class="vnum" aria-hidden="true">05</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-graduation-cap"/></svg></span><h3 data-i18n="m5">Formar</h3><p data-i18n="m5d">A través de la Escuela, sensibilizando y acreditando en sostenibilidad a las empresas y a sus empleados.</p></li>
+</ol>
+<figure class="vision" id="vision">
+<img src="img/muro-verde.webp" alt="" loading="lazy">
+<figcaption><small data-i18n="visT">Visión</small><blockquote data-i18n="visD">Ser una escuela de referencia en sostenibilidad, con la finalidad de ayudar a las empresas, a las instituciones y a sus grupos de interés a formar parte de una transformación para construir un mundo mejor.</blockquote></figcaption>
+</figure>
+<div class="path">
+<div class="path__line" aria-hidden="true"><i></i></div>
+<article class="step"><svg viewBox="-4 -30 60 60" aria-hidden="true"><use href="#leaf" fill="#7CC47F" transform="rotate(-40 26 0) scale(.7) translate(10 0)"/></svg><h3 data-i18n="c1">Cambio</h3><p class="just" data-i18n="c1d">Con la formación en ESG impulsamos cambios significativos en las organizaciones a través de las personas que las integran.</p></article>
+<article class="step"><svg viewBox="-4 -30 60 60" aria-hidden="true"><use href="#leaf" fill="#3E9B63" transform="rotate(-40 26 0) scale(.85) translate(4 0)"/></svg><h3 data-i18n="c2">Transformación</h3><p class="just" data-i18n="c2d">Acompañamos procesos de profunda transformación en las organizaciones y en las personas que las integran, mediante nuestros programas de formación y nuestro servicio de consultoría.</p></article>
+<article class="step"><svg viewBox="-4 -30 60 60" aria-hidden="true"><use href="#leaf" fill="#1E6B45" transform="rotate(-40 26 0)"/></svg><h3 data-i18n="c3">Evolución</h3><p class="just" data-i18n="c3d">En un continuo avance hacia un futuro sostenible, la Escuela forma parte de su equipo para que el camino hacia la sostenibilidad sea más eficaz.</p></article>
+</div>
+<p class="foot-note" data-i18n="cNote">Aprendizaje y mejora continua. Vida sostenible.</p>
+</div>
+</section>
+
+<section class="band criteria" id="criterios">
+<div class="wrap">
+<h2 data-i18n="crT">Criterios ESG o empresas de triple impacto</h2>
+<p class="lead just" style="margin-top:18px" data-i18n="crL">Somos un conjunto de profesionales unidos en una asociación sin ánimo de lucro, con el objetivo de aportar un valor sostenible y perdurable en el tiempo. Estos son los ámbitos que trabajamos en cada uno de los tres criterios.</p>
+<div class="crit" id="crit"></div>
+<p class="cnmv just" data-i18n="cnmv">Las empresas cotizadas españolas ya estaban obligadas, por el Código de Buen Gobierno de la CNMV de 2015, a contar con una política de RSC aprobada por el consejo de administración, del que dependía la elaboración de la memoria de RSC.</p>
+</div>
+</section>
+
+<section class="band" id="programas">
+<div class="wrap">
+<div class="prog-head">
+<div style="display:grid;gap:14px"><h2 data-i18n="prT">Programas formativos</h2><p class="lead" data-i18n="prL">Catálogo de formación en sostenibilidad: los programas de la Escuela, los cursos de IDD Consultoría sobre criterios ESG y las píldoras individuales de sostenibilidad.</p></div>
+<label class="search"><span class="sr" data-i18n="srch">Buscar formación</span><input id="q" type="search" autocomplete="off" placeholder="Buscar formación"></label>
+</div>
+<div class="tabs" role="tablist" aria-label="Tipo de formación" id="tabs"></div>
+<p class="tab-note" id="tabNote"></p>
+<div class="cards" id="cards" role="tabpanel"></div>
+</div>
+</section>
+
+<dialog id="dlg" aria-labelledby="dlgT"><div class="dlg" id="dlgBody"></div></dialog>
+
+<section class="band" id="conferencias" style="padding-top:0">
+<div class="wrap">
+<h2 data-i18n="coT">Conferencias de consultores destacados en ESG</h2>
+<div class="talks" id="talks"></div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2 data-i18n="vaT">Nuestros valores</h2>
+<div class="values" id="values"></div>
+</div>
+</section>
+
+<section class="band" id="colaboraciones">
+<div class="wrap">
+<h2 data-i18n="colT">Colaboraciones con ONG</h2>
+<div class="collab">
+<div style="display:grid;gap:16px;align-content:start"><h3 data-i18n="colH">Responsabilidad global sostenible</h3><p class="lead just" data-i18n="colD">Comparta con nosotros su estrategia de responsabilidad social corporativa. Puede donar algún producto de su empresa, patrocinar alguna de nuestras actividades solidarias anuales, regalar alguno de nuestros productos a colaboradores y clientes, implicar a sus equipos con Teaming o apoyar nuestros proyectos en Madagascar, como construir un pozo de agua o apadrinar a un jornalero, entre otras opciones. Con ustedes podemos llegar más lejos.</p></div>
+<article class="ngo"><p class="big">Malaria 40</p><p class="just" data-i18n="ngoD">Organización sin ánimo de lucro cuyo objetivo es mejorar las condiciones de vida de las personas más desfavorecidas de Madagascar, principalmente en los ámbitos de la salud, la educación y el desarrollo social.</p><a class="btn" href="https://www.youtube.com/watch?v=4XEmikwUGJc" target="_blank" rel="noopener" data-i18n="watch">Ver vídeo</a></article>
+</div>
+</div>
+</section>
+
+<section class="band" id="concursos" style="padding-top:0">
+<div class="wrap">
+<h2 data-i18n="cpT">Concursos y premios</h2>
+<p class="lead just" data-i18n="cpL" style="margin-top:14px">Iniciativas de la Escuela para reconocer los proyectos que contribuyen a construir un mundo más sostenible.</p>
+<div class="prizes">
+<article class="prize"><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-trophy"/></svg></span><span class="chip" data-i18n="cp1w">Centros de secundaria</span><h3 data-i18n="cp1">I Concurso «Actúa para conseguir un mundo mejor»</h3><p class="just" data-i18n="cp1d">Dirigido a los centros de educación secundaria, que presentan sus proyectos ESG.</p></article>
+<article class="prize"><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-award"/></svg></span><span class="chip" data-i18n="cp2w">Empresas</span><h3 data-i18n="cp2">I Encuentro «Cultura y Sostenibilidad»</h3><p class="just" data-i18n="cp2d">Dirigido a las empresas.</p></article>
+</div>
+<p style="margin-top:22px"><a class="btn btn--ghost" href="#contacto" data-i18n="cpCta">Solicitar información sobre los concursos</a></p>
+</div>
+</section>
+
+<section class="band" id="articulos" style="padding-top:0">
+<div class="wrap">
+<div class="prog-head"><div style="display:grid;gap:14px"><h2 data-i18n="arT">Artículos de la Escuela</h2><p class="lead" data-i18n="arL">Análisis y divulgación sobre finanzas sostenibles, regulación y criterios ESG.</p></div><a class="btn btn--ghost" href="https://www.youtube.com/channel/UCYqSdbExbRcMTDz4PgvcHEg?sub_confirmation=1" target="_blank" rel="noopener" data-i18n="yt">Canal de YouTube</a></div>
+<div class="arts" id="arts"></div>
+</div>
+</section>
+<dialog id="reader" class="reader" aria-labelledby="rdT"><article class="rd" id="rdBody"></article></dialog>
+
+<section class="band contact" id="contacto">
+<div class="wrap contact__grid">
+<div class="contact__info">
+<h2 data-i18n="ctT">Contacte con la Escuela</h2>
+<p class="lead just" data-i18n="ctL">Cuéntenos qué necesita su organización y le propondremos el programa más adecuado.</p>
+<div><p data-i18n="ctMail" style="font-size:15px;color:#d6ead9">Correo electrónico</p><a class="mail" href="mailto:info@escueladesostenibilidadglobal.com">info@escueladesostenibilidadglobal.com</a></div>
+<div class="social"><a href="https://www.instagram.com/idd_esg/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCYqSdbExbRcMTDz4PgvcHEg" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/iddconsultoria/" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/iddconsultoria" target="_blank" rel="noopener">X</a></div>
+</div>
+<form id="form" novalidate>
+<label><span data-i18n="fName">Nombre y apellidos</span><input id="f-name" name="name" autocomplete="name" required></label>
+<label><span data-i18n="fOrg">Empresa o institución</span><input id="f-org" name="org" autocomplete="organization"></label>
+<label><span data-i18n="fMail">Correo electrónico</span><input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+<label><span data-i18n="fPhone">Teléfono</span><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+<label><span data-i18n="fDni">DNI, NIE o NIF</span><input id="f-dni" name="dni" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="12345678Z" required></label>
+<label><span data-i18n="fProg">Programa de interés</span><select id="f-prog" name="prog"></select></label>
+<label class="hp" aria-hidden="true">Web<input name="website" tabindex="-1" autocomplete="off"></label>
+<label class="full"><span data-i18n="fMsg">Mensaje</span><textarea id="f-msg" name="msg"></textarea></label>
+<label class="check full"><input id="f-ok" type="checkbox" required><span><span data-i18n="fOk1">He leído y acepto la </span><a href="#privacidad" data-i18n="fOk2">política de privacidad</a>.</span></label>
+<div class="full"><button class="btn" type="submit" data-i18n="fSend">Enviar solicitud</button></div>
+<p class="form-msg" id="formMsg" role="status"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="foot">
+<div style="display:grid;gap:14px;align-content:start"><svg role="img" aria-label="Escuela de Sostenibilidad Global"><use href="#logo"/></svg><p style="color:var(--soft);font-size:15px;max-width:40ch" data-i18n="ftAbout">Escuela de Sostenibilidad Global, una iniciativa de IDD Consultoría dedicada a la sensibilización y formación en sostenibilidad.</p></div>
+<div><h4 data-i18n="ftSchool">La Escuela</h4><ul><li><a href="#escuela" data-i18n="nEscuela">La Escuela</a></li><li><a href="#colaboraciones" data-i18n="nColab">Colaboraciones</a></li><li><a href="#concursos" data-i18n="nConc">Concursos</a></li><li><a href="#contacto" data-i18n="nContacto">Contacto</a></li></ul></div>
+<div><h4 data-i18n="ftMore">Formación</h4><ul><li><a href="#programas" data-i18n="nProgramas">Programas</a></li><li><a href="#conferencias" data-i18n="nConf">Conferencias</a></li><li><a href="#articulos" data-i18n="nArt">Artículos</a></li><li><a href="https://iddconsultoria.com" target="_blank" rel="noopener">IDD Consultoría</a></li></ul></div>
+</div>
+<div class="legal"><span>© 2026 IDD Consultoría · <span class="credits" data-i18n="credits">Fotografías: Unsplash · Iconos: Lucide</span></span><span><a href="#aviso-legal" data-i18n="lg1">Aviso legal</a> · <a href="#privacidad" data-i18n="lg2">Privacidad</a> · <a href="#cookies" data-i18n="lg3">Cookies</a></span></div>
+</div>
+</footer>
+
+<script src="catalogo-idd.js"></script>
+<script src="articulos.js"></script><script src="programas.js"></script><script src="legal.js"></script>
+<script>
+{
+const T={
+brandSub:["Escola de Sostenibilitat Global","Global Sustainability School"],
+nEscuela:["L'Escola","The School"],nCriterios:["Criteris ESG","ESG criteria"],nProgramas:["Programes","Programmes"],nConf:["Conferències","Talks"],nEquipo:["Equip","Team"],nColab:["Col·laboracions","Partnerships"],nArt:["Articles","Articles"],nContacto:["Contacte","Contact"],
+h1a:["Escola de","Global"],h1b:["Sostenibilitat Global","Sustainability School"],
+heroLead:["Som una associació dedicada a la sensibilització i la formació de les persones i de les institucions en tots els aspectes que componen la sostenibilitat.","We are an association dedicated to raising awareness and training people and institutions in every aspect of sustainability."],
+heroLead2:["Els nostres programes se centren en els criteris ESG i en l'adaptació de la gestió als Objectius de Desenvolupament Sostenible (ODS), que abasten el medi ambient, la responsabilitat social i la governança.","Our programmes focus on ESG criteria and on aligning management with the Sustainable Development Goals (SDGs), covering the environment, social responsibility and governance."],
+ctaProg:["Veure programes","View programmes"],ctaCont:["Sol·licitar informació","Request information"],credits:["Fotografies: Unsplash · Icones: Lucide","Photos: Unsplash · Icons: Lucide"],nInicio:["Inici","Home"],shBtn:["Compartir","Share"],shT:["Comparteixi aquest web","Share this website"],shMail:["Correu electrònic","Email"],shCopy:["Copiar l'enllaç","Copy link"],iddBy:["Una iniciativa d'","An initiative of "],
+swSchool:["esg · l'Escola","esg · the School"],swCrit:["ESG · els criteris","ESG · the criteria"],
+purT:["Propòsit d'","The purpose of "],purL:["Acompanyem empreses, institucions i persones en el seu camí cap a la sostenibilitat, des de la sensibilització fins a l'acreditació.","We support companies, institutions and people on their path to sustainability, from awareness to accreditation."],
+m1:["Sensibilitzar","Raise awareness"],m1d:["Empreses i institucions, amb els nostres programes de sostenibilitat.","Among companies and institutions, through our sustainability programmes."],
+m2:["Informar i acompanyar","Inform and support"],m2d:["De manera permanent, a través de la nostra àrea de consultoria en ESG.","On an ongoing basis, through our ESG consultancy area."],
+m3:["Implementar","Implement"],m3d:["L'Agenda 2030 a l'empresa i en els seus grups d'interès.","The 2030 Agenda in the company and among its stakeholders."],
+m4:["Elaborar","Prepare"],m4d:["Memòries d'estats no financers.","Non-financial information statements."],
+m5:["Formar","Train"],m5d:["A través de l'Escola, sensibilitzant i acreditant en sostenibilitat les empreses i els seus empleats.","Through the School, raising awareness and accrediting companies and their employees in sustainability."],
+visT:["Visió","Vision"],visD:["Ser una escola de referència en sostenibilitat, amb la finalitat d'ajudar les empreses, les institucions i els seus grups d'interès a formar part d'una transformació per construir un món millor.","To be a leading school in sustainability, helping companies, institutions and their stakeholders take part in a transformation to build a better world."],
+c1:["Canvi","Change"],c1d:["Amb la formació en ESG impulsem canvis significatius a les organitzacions a través de les persones que les integren.","Through ESG training we drive meaningful change in organisations through the people who form them."],
+c2:["Transformació","Transformation"],c2d:["Acompanyem processos de profunda transformació a les organitzacions i a les persones que les integren, mitjançant els nostres programes de formació i el nostre servei de consultoria.","We support deep transformation processes in organisations and their people through our training programmes and our consultancy service."],
+c3:["Evolució","Evolution"],c3d:["En un avanç continu cap a un futur sostenible, l'Escola forma part del seu equip perquè el camí cap a la sostenibilitat sigui més eficaç.","Moving steadily towards a sustainable future, the School becomes part of your team so the journey to sustainability is more effective."],
+cNote:["Aprenentatge i millora contínua. Vida sostenible.","Learning and continuous improvement. Sustainable living."],
+crT:["Criteris ESG o empreses de triple impacte","ESG criteria, or triple-impact companies"],
+crL:["Som un conjunt de professionals units en una associació sense ànim de lucre, amb l'objectiu d'aportar un valor sostenible i perdurable en el temps. Aquests són els àmbits que treballem en cadascun dels tres criteris.","We are a group of professionals united in a non-profit association, aiming to create sustainable value that lasts over time. These are the areas we work on within each of the three criteria."],
+cnmv:["Les empreses cotitzades espanyoles ja estaven obligades, pel Codi de Bon Govern de la CNMV de 2015, a tenir una política de RSC aprovada pel consell d'administració, del qual depenia l'elaboració de la memòria de RSC.","Under the 2015 CNMV Good Governance Code, Spanish listed companies were already required to have a CSR policy approved by the board of directors, which was responsible for the CSR report."],
+prT:["Programes formatius","Training programmes"],prL:["Catàleg de formació en sostenibilitat: els programes de l'Escola, els cursos d'IDD Consultoria sobre criteris ESG i les píndoles individuals de sostenibilitat.","A catalogue of sustainability training: the School's programmes, IDD Consultoría courses on ESG criteria and individual sustainability pills."],srch:["Cercar formació","Search courses"],arL:["Anàlisi i divulgació sobre finances sostenibles, regulació i criteris ESG.","Analysis and insight on sustainable finance, regulation and ESG criteria."],tabPr:["Presencial","Classroom"],
+coT:["Conferències de consultors destacats en ESG","Talks by leading ESG consultants"],vaT:["Els nostres valors","Our values"],
+teT:["Equip","Team"],teJ:["Junta directiva · Socis fundadors","Board of directors · Founding partners"],teC:["Consell assessor","Advisory board"],
+colT:["Col·laboracions amb ONG","Partnerships with NGOs"],colH:["Responsabilitat global sostenible","Sustainable global responsibility"],
+colD:["Comparteixi amb nosaltres la seva estratègia de responsabilitat social corporativa. Pot donar algun producte de la seva empresa, patrocinar alguna de les nostres activitats solidàries anuals, regalar algun dels nostres productes a col·laboradors i clients, implicar els seus equips amb Teaming o donar suport als nostres projectes a Madagascar, com construir un pou d'aigua o apadrinar un jornaler, entre altres opcions. Amb vostès podem arribar més lluny.","Share your corporate social responsibility strategy with us. You can donate a product from your company, sponsor one of our annual charity activities, give our products to partners and clients, involve your teams through Teaming or support our projects in Madagascar, such as building a water well or sponsoring a day labourer, among other options. Together we can go further."],
+ngoD:["Organització sense ànim de lucre que té com a objectiu millorar les condicions de vida de les persones més desfavorides de Madagascar, principalment en els àmbits de la salut, l'educació i el desenvolupament social.","A non-profit organisation that aims to improve the living conditions of the most disadvantaged people in Madagascar, mainly in health, education and social development."],
+watch:["Veure vídeo","Watch video"],arT:["Articles de l'Escola","Articles from the School"],yt:["Canal de YouTube","YouTube channel"],
+ctT:["Contacti amb l'Escola","Contact the School"],ctL:["Expliqui'ns què necessita la seva organització i li proposarem el programa més adequat.","Tell us what your organisation needs and we will suggest the most suitable programme."],ctMail:["Correu electrònic","Email"],
+fName:["Nom i cognoms","Full name"],fPhone:["Telèfon","Phone"],fDni:["DNI, NIE o NIF","ID number (DNI, NIE or NIF)"],fOrg:["Empresa o institució","Company or institution"],fMail:["Correu electrònic","Email"],fProg:["Programa d'interès","Programme of interest"],fMsg:["Missatge","Message"],fOk:["He llegit i accepto la política de privacitat.","I have read and accept the privacy policy."],fSend:["Enviar sol·licitud","Send request"],
+ftAbout:["Escola de Sostenibilitat Global, una iniciativa d'IDD Consultoria dedicada a la sensibilització i formació en sostenibilitat.","Global Sustainability School, an IDD Consultoría initiative dedicated to sustainability awareness and training."],
+ftSchool:["L'Escola","The School"],ftMore:["Formació","Training"],lg1:["Avís legal","Legal notice"],lg2:["Privadesa","Privacy"],lg3:["Galetes","Cookies"],fOk1:["He llegit i accepto la ","I have read and accept the "],fOk2:["política de privadesa","privacy policy"],nConc:["Concursos","Competitions"],cpT:["Concursos i premis","Competitions and awards"],cpL:["Iniciatives de l'Escola per reconèixer els projectes que contribueixen a construir un món més sostenible.","School initiatives to recognise projects that help build a more sustainable world."],cp1w:["Centres de secundària","Secondary schools"],cp1:["I Concurs «Actua per aconseguir un món millor»","1st «Act for a better world» Competition"],cp1d:["Adreçat als centres d'educació secundària, que hi presenten els seus projectes ESG.","For secondary schools, which present their ESG projects."],cp2w:["Empreses","Companies"],cp2:["I Trobada «Cultura i Sostenibilitat»","1st «Culture and Sustainability» Meeting"],cp2d:["Adreçada a les empreses.","For companies."],cpCta:["Sol·licitar informació sobre els concursos","Request information about the competitions"],sylT:["Temari complet","Full syllabus"]
+};
+const L={es:0,ca:1,en:2};let lang='es';
+const t=(a)=>Array.isArray(a)?(a[L[lang]]??a[0]):a;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const U={
+other:["Otro / no lo sé","Un altre / no ho sé","Other / not sure"],choose:["Seleccione…","Seleccioni…","Select…"],
+watch:["Ver vídeo","Veure vídeo","Watch video"],pres:["Presencial","Presencial","Classroom"],
+view:["Ver programa","Veure programa","View programme"],info:["Solicitar información","Sol·licitar informació","Request information"],
+online:["Online","En línia","Online"],aud:["A quién va dirigido","A qui s'adreça","Who it is for"],obj:["Objetivos","Objectius","Objectives"],idx:["Contenidos","Continguts","Contents"],met:["Metodología","Metodologia","Methodology"],close:["Cerrar","Tancar","Close"],
+ask:["Consultar programa","Consultar programa","Ask about this programme"],
+noteSchool:["esg, en minúscula, es nuestra Escuela: el nombre que reúne la sensibilización y la formación en sostenibilidad de IDD Consultoría.","esg, en minúscula, és la nostra Escola: el nom que reuneix la sensibilització i la formació en sostenibilitat d'IDD Consultoria.","esg, in lower case, is our School: the name that brings together IDD Consultoría's sustainability awareness and training."],
+noteCrit:["ESG, en mayúscula, son las siglas con las que se conocen en todo el mundo los criterios ambientales, sociales y de gobernanza. Son lo que enseñamos.","ESG, en majúscula, són les sigles amb què es coneixen a tot el món els criteris ambientals, socials i de governança. És el que ensenyem.","ESG, in capitals, is the worldwide acronym for environmental, social and governance criteria. It is what we teach."],
+sent:["Solicitud enviada. La hemos recibido y le responderemos lo antes posible.","Sol·licitud enviada. L'hem rebuda i li respondrem al més aviat possible.","Request sent. We have received it and will reply as soon as possible."],sending:["Enviando…","Enviant…","Sending…"],fail:["No hemos podido enviarla en este momento. Vuelva a intentarlo en unos minutos; sus datos siguen escritos.","No l'hem pogut enviar en aquest moment. Torni-ho a provar d'aquí a uns minuts; les seves dades continuen escrites.","We could not send it right now. Please try again in a few minutes; your details are still filled in."],dniEmpty:["Indique su DNI, NIE o NIF.","Indiqui el seu DNI, NIE o NIF.","Please enter your ID number (DNI, NIE or NIF)."],dniBad:["Revise el documento: 8 números y la letra (por ejemplo, 12345678Z), o una letra, 7 números y una letra.","Revisi el document: 8 xifres i la lletra (per exemple, 12345678Z), o una lletra, 7 xifres i una lletra.","Please check your ID number: 8 digits and a letter (e.g. 12345678Z), or a letter, 7 digits and a letter."],
+shMsg:["Escuela de Sostenibilidad Global · formación en sostenibilidad y criterios ESG","Escola de Sostenibilitat Global · formació en sostenibilitat i criteris ESG","Global Sustainability School · training in sustainability and ESG criteria"],shOk:["Enlace copiado","Enllaç copiat","Link copied"],
+topics:["Temas de nuestros programas","Temes dels nostres programes","Topics in our programmes"],
+talk:["Conferencia","Conferència","Talk"],file:["Ver ficha","Veure fitxa","Details"],buy:["Comprar","Comprar","Buy"],valid:["Válida para la recertificación:","Vàlida per a la recertificació:","Counts towards recertification:"],ins:["Seguros","Assegurances","Insurance"],pill:["Píldora","Píndola","Pill"],course:["Curso","Curs","Course"],found:["{n} formaciones encontradas.","{n} formacions trobades.","{n} courses found."],none:["No hay formaciones con ese término. Pruebe con otra palabra o escríbanos.","No hi ha formacions amb aquest terme. Provi amb una altra paraula o escrigui'ns.","No courses match that term. Try another word or contact us."],search:["Buscar formación","Cercar formació","Search courses"],school:["Escuela de Sostenibilidad Global","Escola de Sostenibilitat Global","Global Sustainability School"],seeProg:["Ver programas formativos","Veure programes formatius","View training programmes"],back:["Volver a los artículos","Tornar als articles","Back to articles"],
+missing:["Complete el nombre, un correo válido, el DNI, NIE o NIF y acepte la política de privacidad.","Completi el nom, un correu vàlid, el DNI, NIE o NIF i accepti la política de privacitat.","Please enter your name, a valid email and your ID number, and accept the privacy policy."]
+};
+const READ={school:[["e",["Escuela","Escola","School"],["Un espacio de aprendizaje","Un espai d'aprenentatge","A place to learn"]],["s",["de Sostenibilidad","de Sostenibilitat","of Sustainability"],["Personas e instituciones","Persones i institucions","People and institutions"]],["g",["Global","Global","Global"],["Con la Agenda 2030 y los ODS","Amb l'Agenda 2030 i els ODS","With the 2030 Agenda and SDGs"]]],
+criteria:[["E",["Environmental","Environmental","Environmental"],["Ambiental","Ambiental","Environment"]],["S",["Social","Social","Social"],["Personas y sociedad","Persones i societat","Society and people"]],["G",["Governance","Governance","Governance"],["Gobernanza","Governança","Corporate governance"]]]};
+let read='school';
+const CRIT=[["E",["Ambientales","Ambientals","Environmental"],["Environmental","Environmental","Ambiental"],[["Contaminación ambiental","Contaminació ambiental","Pollution"],["Gestión de residuos","Gestió de residus","Waste management"],["Eficiencia energética","Eficiència energètica","Energy efficiency"],["Utilización de los recursos hídricos","Utilització dels recursos hídrics","Use of water resources"],["Biodiversidad","Biodiversitat","Biodiversity"],["Deforestación","Desforestació","Deforestation"],["Cambio climático y emisiones de carbono","Canvi climàtic i emissions de carboni","Climate change and carbon emissions"]]],
+["S",["Sociales","Socials","Social"],["Social","Social","Social"],[["Satisfacción de clientes","Satisfacció de clients","Customer satisfaction"],["Protección de datos y privacidad","Protecció de dades i privacitat","Data protection and privacy"],["Género y diversidad","Gènere i diversitat","Gender and diversity"],["Relación con la comunidad","Relació amb la comunitat","Community relations"],["Relaciones con los trabajadores","Relacions amb els treballadors","Employee relations"],["Derechos humanos","Drets humans","Human rights"],["Estándares laborales","Estàndards laborals","Labour standards"]]],
+["G",["Gobierno corporativo","Govern corporatiu","Corporate governance"],["Governance","Governance","Gobernanza"],[["Composición del consejo","Composició del consell","Board composition"],["Auditorías","Auditories","Audits"],["Comités","Comitès","Committees"],["Corrupción y prevención de delitos","Corrupció i prevenció de delictes","Corruption and crime prevention"],["Lobby","Lobby","Lobbying"],["Financiación política","Finançament polític","Political financing"],["Canales de denuncia","Canals de denúncia","Whistleblowing channels"]]]];
+const OIASE=[["Hacer que todas las sociedades del mundo mejoren su futuro","Fer que totes les societats del món millorin el seu futur","Help every society in the world improve its future"],["Que los profesionales aspiren a los niveles más altos","Que els professionals aspirin als nivells més alts","Encourage professionals to aim for the highest standards"],["Identificar a expertos competentes en sostenibilidad y ESG","Identificar experts competents en sostenibilitat i ESG","Identify competent sustainability and ESG experts"],["Acceder a trayectorias académicas para la profesión de sostenibilidad","Accedir a trajectòries acadèmiques per a la professió de sostenibilitat","Access academic pathways into the sustainability profession"],["Solucionar y tomar medidas para que los problemas ESG sean prioritarios","Solucionar i prendre mesures perquè els problemes ESG siguin prioritaris","Act so that ESG issues become a priority"],["Garantizar las buenas prácticas y los estándares de certificación establecidos a nivel mundial","Garantir les bones pràctiques i els estàndards de certificació establerts a nivell mundial","Ensure the best practices and certification standards set worldwide"]];
+const IDX15=[["Medio ambiente, social y gobierno corporativo (ESG): historia y antecedentes, Agenda 2030, Acuerdo de París y Pacto Mundial","Medi ambient, social i govern corporatiu (ESG): història i antecedents, Agenda 2030, Acord de París i Pacte Mundial","Environmental, social and governance (ESG): history and background, 2030 Agenda, Paris Agreement and Global Compact"],["Cambio climático y huella de carbono","Canvi climàtic i petjada de carboni","Climate change and carbon footprint"],["La eficiencia energética","L'eficiència energètica","Energy efficiency"],["La economía circular","L'economia circular","The circular economy"],["Mercados de carbono","Mercats de carboni","Carbon markets"]];
+const P=[
+{m:"el",h:"",t:["ESG – Sustainable Finance","ESG – Sustainable Finance","ESG – Sustainable Finance"],tag:["Certificación ISF® Nivel 1 · IASE","Certificació ISF® Nivell 1 · IASE","ISF® Level 1 certification · IASE"],s:["Curso preparatorio para la certificación International Sustainable Finance® (ISF®) Nivel 1 de IASE.","Curs preparatori per a la certificació International Sustainable Finance® (ISF®) Nivell 1 d'IASE.","Preparatory course for IASE's International Sustainable Finance® (ISF®) Level 1 certification."],
+i:["IDD Consultoría presenta este curso preparatorio para la certificación International Sustainable Finance® (ISF®) Nivel 1, que pertenece a IASE (International Association for Sustainable Economy). El programa de finanzas sostenibles se adapta a las necesidades regulatorias y de negocio del mercado, necesarias para las funciones de los asesores financieros y de seguros y de todo el personal de las entidades, que deberá incrementar sus conocimientos y su sensibilidad hacia un nuevo enfoque estratégico.","IDD Consultoria presenta aquest curs preparatori per a la certificació International Sustainable Finance® (ISF®) Nivell 1, que pertany a IASE (International Association for Sustainable Economy). El programa de finances sostenibles s'adapta a les necessitats regulatòries i de negoci del mercat, necessàries per a les funcions dels assessors financers i d'assegurances i de tot el personal de les entitats, que haurà d'incrementar els seus coneixements i la seva sensibilitat cap a un nou enfocament estratègic.","IDD Consultoría presents this preparatory course for the International Sustainable Finance® (ISF®) Level 1 certification awarded by IASE (International Association for Sustainable Economy). The sustainable finance programme is adapted to the market's regulatory and business needs for financial and insurance advisers and all staff of financial institutions, who will need to broaden their knowledge of and sensitivity to a new strategic approach."],
+o:[...OIASE,["Preparar a los participantes para la certificación ISF Nivel 1 de IASE","Preparar els participants per a la certificació ISF Nivell 1 d'IASE","Prepare participants for IASE's ISF Level 1 certification"]],
+x:[["Introducción: medio ambiente, social y gobierno corporativo (ESG)","Introducció: medi ambient, social i govern corporatiu (ESG)","Introduction: environmental, social and governance (ESG)"],["Medio ambiente, cambio climático, transición verde y finanzas sostenibles","Medi ambient, canvi climàtic, transició verda i finances sostenibles","Environment, climate change, green transition and sustainable finance"]]},
+{m:"el",h:"",t:["ESG – Sustainable Business","ESG – Sustainable Business","ESG – Sustainable Business"],tag:["Certificación ISB® Nivel 1 · IASE","Certificació ISB® Nivell 1 · IASE","ISB® Level 1 certification · IASE"],s:["Curso preparatorio para la certificación International Sustainable Business® (ISB®) Nivel 1, para profesionales de todo tipo de empresas.","Curs preparatori per a la certificació International Sustainable Business® (ISB®) Nivell 1, per a professionals de tota mena d'empreses.","Preparatory course for the International Sustainable Business® (ISB®) Level 1 certification, for professionals in all types of companies."],
+i:["IDD Consultoría presenta este curso preparatorio para la certificación International Sustainable Business® (ISB®) Nivel 1, que pertenece a IASE (International Association for Sustainable Economy). Es adecuado para los profesionales que trabajan en todo tipo de empresas.","IDD Consultoria presenta aquest curs preparatori per a la certificació International Sustainable Business® (ISB®) Nivell 1, que pertany a IASE (International Association for Sustainable Economy). És adequat per als professionals que treballen en tota mena d'empreses.","IDD Consultoría presents this preparatory course for the International Sustainable Business® (ISB®) Level 1 certification awarded by IASE (International Association for Sustainable Economy). It is suitable for professionals working in all types of companies."],
+o:[...OIASE,["Preparar a los participantes para la certificación ISB Nivel 1 de IASE","Preparar els participants per a la certificació ISB Nivell 1 d'IASE","Prepare participants for IASE's ISB Level 1 certification"]],
+x:[["Introducción a la gobernanza ambiental, social y ESG","Introducció a la governança ambiental, social i ESG","Introduction to environmental, social and ESG governance"],["Medio ambiente, cambio climático, transición verde y finanzas sostenibles","Medi ambient, canvi climàtic, transició verda i finances sostenibles","Environment, climate change, green transition and sustainable finance"]]},
+{m:"el",h:"15 h",t:["Programa de Sostenibilidad ESG","Programa de Sostenibilitat ESG","ESG Sustainability Programme"],tag:["Directivos y empleados","Directius i empleats","Managers and employees"],s:["Medio ambiente, responsabilidad social y gobierno corporativo para directivos y empleados de las empresas.","Medi ambient, responsabilitat social i govern corporatiu per a directius i empleats de les empreses.","Environment, social responsibility and corporate governance for company managers and employees."],
+i:["Contenidos sobre sostenibilidad ESG, medio ambiente, responsabilidad social y gobierno corporativo, adaptados a las necesidades regulatorias y de negocio del mercado, para potenciar la sensibilidad y los conocimientos de los directivos y empleados de las empresas hacia un nuevo enfoque estratégico.","Continguts sobre sostenibilitat ESG, medi ambient, responsabilitat social i govern corporatiu, adaptats a les necessitats regulatòries i de negoci del mercat, per potenciar la sensibilitat i els coneixements dels directius i empleats de les empreses cap a un nou enfocament estratègic.","Content on ESG sustainability, environment, social responsibility and corporate governance, adapted to the market's regulatory and business needs, to strengthen the awareness and knowledge of company managers and employees towards a new strategic approach."],x:IDX15},
+{m:"el",h:"20 h",t:["ESG Finanzas Sostenibles","ESG Finances Sostenibles","ESG Sustainable Finance"],tag:["Asesores financieros","Assessors financers","Financial advisers"],s:["Finanzas sostenibles para asesores financieros y para todo el personal de la entidad.","Finances sostenibles per a assessors financers i per a tot el personal de l'entitat.","Sustainable finance for financial advisers and all staff of the institution."],
+i:["Contenidos sobre finanzas sostenibles, medio ambiente, responsabilidad social y gobierno corporativo, adaptados a las necesidades regulatorias y de negocio del mercado, necesarios para las funciones de los asesores financieros y de todo el personal de la entidad.","Continguts sobre finances sostenibles, medi ambient, responsabilitat social i govern corporatiu, adaptats a les necessitats regulatòries i de negoci del mercat, necessaris per a les funcions dels assessors financers i de tot el personal de l'entitat.","Content on sustainable finance, environment, social responsibility and corporate governance, adapted to the market's regulatory and business needs, for financial advisers and all staff of the institution."],x:[...IDX15,["Finanzas sostenibles","Finances sostenibles","Sustainable finance"]]},
+{m:"el",h:"2 h",t:["Introducción a la ESG","Introducció a l'ESG","Introduction to ESG"],tag:["Toda la plantilla","Tota la plantilla","All staff"],s:["Una primera visión de los criterios ESG para todo el personal de la empresa. 100 % online.","Una primera visió dels criteris ESG per a tot el personal de l'empresa. 100 % en línia.","A first look at ESG criteria for all company staff. 100% online."],
+i:["Contenidos sobre medio ambiente, responsabilidad social y gobierno corporativo para que todo el personal de la empresa incremente sus conocimientos y su sensibilidad hacia un nuevo enfoque estratégico basado en la sostenibilidad. El curso se imparte 100 % online, con una duración estimada de 2 horas. Coste a consultar.","Continguts sobre medi ambient, responsabilitat social i govern corporatiu perquè tot el personal de l'empresa incrementi els seus coneixements i la seva sensibilitat cap a un nou enfocament estratègic basat en la sostenibilitat. El curs s'imparteix 100 % en línia, amb una durada estimada de 2 hores. Cost a consultar.","Content on environment, social responsibility and corporate governance so that all staff broaden their knowledge of and sensitivity to a new strategic approach based on sustainability. The course is 100% online, with an estimated length of 2 hours. Price on request."],
+o:OIASE.filter((_,k)=>k!==3),x:[["Introducción: historia y antecedentes; sostenibilidad y transición ecológica","Introducció: història i antecedents; sostenibilitat i transició ecològica","Introduction: history and background; sustainability and ecological transition"],["Medio ambiente: taxonomía verde y nueva economía verde","Medi ambient: taxonomia verda i nova economia verda","Environment: green taxonomy and the new green economy"],["Inclusión social e igualdad de género","Inclusió social i igualtat de gènere","Social inclusion and gender equality"],["Gobernanza: criterios ASG en el gobierno corporativo","Governança: criteris ASG en el govern corporatiu","Governance: ESG criteria in corporate governance"]]},
+{m:"el",h:"",t:["Gestión del Riesgo ESG","Gestió del Risc ESG","ESG Risk Management"],tag:["Entidades financieras","Entitats financeres","Financial institutions"],s:["Formación técnica en identificación y valoración de riesgos ESG, primera obligación normativa del BCE en la gobernanza de riesgos.","Formació tècnica en identificació i valoració de riscos ESG, primera obligació normativa del BCE en la governança de riscos.","Technical training in identifying and assessing ESG risks, the ECB's first regulatory requirement in risk governance."],
+i:["IDD Consultoría está homologada por la CNMV, el Banco de España y la DGSFP, y el área de Riesgos es una de sus mayores especialidades. Este programa ofrece formación técnica en identificación y valoración de riesgos ESG, la primera obligación normativa que ha impuesto el BCE para integrar estos criterios en la gobernanza de riesgos de las entidades financieras.","IDD Consultoria està homologada per la CNMV, el Banc d'Espanya i la DGSFP, i l'àrea de Riscos és una de les seves especialitats principals. Aquest programa ofereix formació tècnica en identificació i valoració de riscos ESG, la primera obligació normativa que ha imposat el BCE per integrar aquests criteris en la governança de riscos de les entitats financeres.","IDD Consultoría is approved by the CNMV, the Bank of Spain and the DGSFP, and Risk is one of its main specialities. This programme offers technical training in identifying and assessing ESG risks, the first regulatory requirement imposed by the ECB to integrate these criteria into financial institutions' risk governance."],
+a:[["Técnicos de las áreas de riesgo","Tècnics de les àrees de risc","Risk department specialists"],["Analistas de admisión de crédito","Analistes d'admissió de crèdit","Credit approval analysts"],["Personal de primera línea de negocio que debe incorporar estos factores en sus propuestas de crédito","Personal de primera línia de negoci que ha d'incorporar aquests factors en les seves propostes de crèdit","Front-line business staff who must include these factors in their credit proposals"]],
+o:[["Conocer el origen y el contenido de las iniciativas internacionales sobre sostenibilidad","Conèixer l'origen i el contingut de les iniciatives internacionals sobre sostenibilitat","Understand the origin and content of international sustainability initiatives"],["Valorar el manifiesto sobre finanzas sostenibles en banca, seguros e inversión socialmente responsable","Valorar el manifest sobre finances sostenibles en banca, assegurances i inversió socialment responsable","Assess the sustainable finance manifesto for banking, insurance and socially responsible investment"],["Comprender el carácter sistémico del riesgo climático: riesgos físicos y de transición","Comprendre el caràcter sistèmic del risc climàtic: riscos físics i de transició","Understand the systemic nature of climate risk: physical and transition risks"],["Considerar los riesgos sociales y de gobernanza","Considerar els riscos socials i de governança","Consider social and governance risks"],["Conocer la estrategia de la Comisión Europea y la normativa de la UE, en especial la Taxonomía","Conèixer l'estratègia de la Comissió Europea i la normativa de la UE, especialment la Taxonomia","Know the European Commission's strategy and EU regulation, especially the Taxonomy"],["Conocer las metodologías de ratings ESG y de informes de sostenibilidad","Conèixer les metodologies de ràtings ESG i d'informes de sostenibilitat","Know ESG rating and sustainability reporting methodologies"],["Conocer las recomendaciones y el Plan de Acción de la Autoridad Bancaria Europea","Conèixer les recomanacions i el Pla d'Acció de l'Autoritat Bancària Europea","Know the European Banking Authority's recommendations and Action Plan"],["Integrar las variables ESG en la gestión del riesgo de clientes","Integrar les variables ESG en la gestió del risc de clients","Integrate ESG variables into client risk management"],["Profundizar en el Green Asset Ratio (GAR) y su cálculo","Aprofundir en el Green Asset Ratio (GAR) i el seu càlcul","Explore the Green Asset Ratio (GAR) and how it is calculated"],["Desarrollar e interpretar los criterios de riesgo ESG de la entidad","Desenvolupar i interpretar els criteris de risc ESG de l'entitat","Develop and interpret the institution's ESG risk criteria"]]},
+{m:"el",h:"6 h",t:["Construye un mundo sostenible","Construeix un món sostenible","Build a sustainable world"],tag:["Placa de empresa comprometida","Placa d'empresa compromesa","Committed company plaque"],s:["Incluye la entrega de una placa de Empresa comprometida con la sostenibilidad.","Inclou el lliurament d'una placa d'Empresa compromesa amb la sostenibilitat.","Includes a Company committed to sustainability plaque."],
+i:["Contenidos sobre medio ambiente, responsabilidad social y buen gobierno para que el personal de la empresa incremente sus conocimientos y su sensibilidad hacia un nuevo enfoque estratégico basado en la sostenibilidad. Incluye la entrega de una placa de Empresa comprometida con la sostenibilidad.","Continguts sobre medi ambient, responsabilitat social i bon govern perquè el personal de l'empresa incrementi els seus coneixements i la seva sensibilitat cap a un nou enfocament estratègic basat en la sostenibilitat. Inclou el lliurament d'una placa d'Empresa compromesa amb la sostenibilitat.","Content on environment, social responsibility and good governance so that company staff broaden their knowledge of and sensitivity to a new strategic approach based on sustainability. Includes a Company committed to sustainability plaque."],
+x:[["Historia y antecedentes: criterios ESG, Acuerdo de París y ODS","Història i antecedents: criteris ESG, Acord de París i ODS","History and background: ESG criteria, Paris Agreement and SDGs"],["El Acuerdo de París y las conferencias COP","L'Acord de París i les conferències COP","The Paris Agreement and the COP conferences"],["Contexto internacional ESG: la empresa y los ODS","Context internacional ESG: l'empresa i els ODS","International ESG context: companies and the SDGs"],["Sostenibilidad y transición ecológica desde la empresa","Sostenibilitat i transició ecològica des de l'empresa","Sustainability and ecological transition from a business perspective"],["La eficiencia energética y su importancia","L'eficiència energètica i la seva importància","Energy efficiency and why it matters"],["La economía circular y el impacto ESG","L'economia circular i l'impacte ESG","The circular economy and ESG impact"]]},
+{m:"el",h:"12 h",t:["Sostenibilidad para alumnos de secundaria","Sostenibilitat per a alumnes de secundària","Sustainability for secondary students"],tag:["3.º-4.º ESO y Bachillerato","3r-4t ESO i Batxillerat","Ages 14 to 18"],s:["Programa online para alumnos de 3.º y 4.º de ESO y de 1.º y 2.º de Bachillerato.","Programa en línia per a alumnes de 3r i 4t d'ESO i de 1r i 2n de Batxillerat.","Online programme for students in the last four years of secondary school."],
+i:["La Escuela nace también con la visión de dar soporte a los alumnos, para que apliquen en su vida personal los criterios fundamentales ESG, con el foco en el cuidado del medio ambiente y la responsabilidad social, y para formar líderes que, una vez terminada su formación, pongan en práctica un gobierno corporativo efectivo y responsable. Programa online de 12 horas para que los alumnos se impliquen por convencimiento y sean el hilo conductor para construir un mundo sostenible y mejor.","L'Escola neix també amb la visió de donar suport als alumnes, perquè apliquin en la seva vida personal els criteris fonamentals ESG, amb el focus en la cura del medi ambient i la responsabilitat social, i per formar líders que, un cop acabada la seva formació, posin en pràctica un govern corporatiu efectiu i responsable. Programa en línia de 12 hores perquè els alumnes s'impliquin per convicció i siguin el fil conductor per construir un món sostenible i millor.","The School also aims to support students so they apply core ESG criteria in their personal lives, focusing on caring for the environment and social responsibility, and to develop leaders who, once trained, put effective and responsible corporate governance into practice. A 12-hour online programme so students get involved out of conviction and help build a better, sustainable world."],
+o:[["Conocer la historia y los antecedentes de las acciones ESG","Conèixer la història i els antecedents de les accions ESG","Learn the history and background of ESG action"],["Conocer los fundamentos y estrategias para aplicar medidas ESG","Conèixer els fonaments i estratègies per aplicar mesures ESG","Learn the foundations and strategies for applying ESG measures"],["Conocer la implantación de ESG en el entorno internacional","Conèixer la implantació d'ESG en l'entorn internacional","Understand how ESG is applied internationally"],["Desarrollar conocimientos y sensibilidad para una adecuada transición ecológica","Desenvolupar coneixements i sensibilitat per a una transició ecològica adequada","Build knowledge and awareness for a sound ecological transition"],["Conocer la importancia de la eficiencia energética y de la economía circular","Conèixer la importància de l'eficiència energètica i de l'economia circular","Understand the importance of energy efficiency and the circular economy"],["Ver cómo realizar la transición verde a través de la tecnología","Veure com fer la transició verda a través de la tecnologia","See how technology enables the green transition"]],
+me:[["Diseño gráfico de contenidos","Disseny gràfic de continguts","Graphic content design"],["Vídeos locutados con avatares","Vídeos locutats amb avatars","Narrated videos with avatars"],["Anuncios de televisión vinculados a cada temática","Anuncis de televisió vinculats a cada temàtica","TV adverts linked to each topic"],["Cuestionarios gamificados","Qüestionaris gamificats","Gamified quizzes"],["PDF descargables de cada módulo","PDF descarregables de cada mòdul","Downloadable PDF for each module"]]},
+...[["Empresas sensibles ESG","Empreses sensibles ESG","ESG-aware companies"],["Juntos hacia la sostenibilidad","Junts cap a la sostenibilitat","Together towards sustainability"]].map(t=>({m:"pr",t}))
+];
+const TALKS=[["La nueva economía y el medioambiente","La nova economia i el medi ambient","The new economy and the environment","","https://youtu.be/2ypTyrZnueE"],["Hazte sostenible","Fes-te sostenible","Become sustainable","","https://youtu.be/zTGx_RUPQ0o"],["Liderazgo sostenible","Lideratge sostenible","Sustainable leadership","","https://www.youtube.com/watch?v=TeHCqJ_bymI"],["Prospectiva estratégica","Prospectiva estratègica","Strategic foresight","","https://www.youtube.com/watch?v=wizkRUtoiO8"]];
+const VALUES=[[["Pasión","Passió","Passion"],["Ponemos emoción y sentimiento en todo lo que tiene que ver con la relación humana y con la sostenibilidad.","Posem emoció i sentiment en tot allò que té a veure amb la relació humana i amb la sostenibilitat.","We bring emotion and feeling to everything involving human relationships and sustainability."]],[["Colaboración","Col·laboració","Collaboration"],["Priorizamos la colaboración entre las personas de la Escuela y con nuestros clientes y asociados: el trabajo en equipo es la clave del éxito.","Prioritzem la col·laboració entre les persones de l'Escola i amb els nostres clients i associats: el treball en equip és la clau de l'èxit.","We prioritise collaboration within the School and with our clients and partners: teamwork is the key to success."]],[["Entusiasmo","Entusiasme","Enthusiasm"],["Todo proyecto requiere entusiasmo, y nos gusta transmitirlo a nuestro entorno con un optimismo inspirador.","Tot projecte requereix entusiasme, i ens agrada transmetre'l al nostre entorn amb un optimisme inspirador.","Every project needs enthusiasm, and we like to pass it on with inspiring optimism."]],[["Diversidad","Diversitat","Diversity"],["La diversidad es clave en la responsabilidad social: social, de género, funcional y multicultural, incorporada al ADN de las empresas.","La diversitat és clau en la responsabilitat social: social, de gènere, funcional i multicultural, incorporada a l'ADN de les empreses.","Diversity is key to social responsibility: social, gender, functional and multicultural, built into a company's DNA."]],[["Honestidad","Honestedat","Honesty"],["La ética y la honradez son imprescindibles para gestionar cualquier institución y clave para cumplir nuestra misión.","L'ètica i l'honradesa són imprescindibles per gestionar qualsevol institució i clau per complir la nostra missió.","Ethics and integrity are essential to running any institution and key to fulfilling our mission."]]];
+const leafSvg=(fill,rot)=>`<svg viewBox="-6 -30 64 60" aria-hidden="true"><use href="#leaf" fill="${fill}" transform="rotate(${rot} 26 0)"/></svg>`;
+let mode='el';
+const $=id=>document.getElementById(id);
+const PH={school:['escuela','sostenibilidad','global'],criteria:['ambiental','social','gobernanza']};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let act=0;
+function showPhoto(){
+const k=PH[read][act];
+document.querySelectorAll('#heroBg img').forEach(im=>{if(im.dataset.k===k){im.loading='eager';im.classList.add('on')}else im.classList.remove('on')});
+document.querySelectorAll('#letters .letter').forEach((b,i)=>{b.classList.toggle('on',i===act);b.setAttribute('aria-pressed',i===act)});
+}
+function runBar(){const i=$('bar');i.classList.remove('run');if(calm)return;void i.offsetWidth;i.classList.add('run')}
+function pick(k){if(k===act)return;act=k;showPhoto();runBar()}
+function renderLetters(){
+const R=READ[read];
+$('letters').innerHTML=R.map((r,k)=>`<button type="button" class="letter" data-k="${k}" aria-pressed="false"><b>${esc(r[0])}</b><svg class="leafmark" style="visibility:${k===2?"visible":"hidden"}" viewBox="-4 -16 60 32" aria-hidden="true"><use href="#leaf" fill="#fff" transform="rotate(165 26 0)"/></svg><strong>${esc(t(r[1]))}</strong><span>${esc(t(r[2]))}</span></button>`).join('');
+$('panelNote').textContent=t(read==='school'?U.noteSchool:U.noteCrit);
+document.querySelectorAll('[data-read]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.read===read));
+showPhoto();runBar();
+}
+function setRead(r){if(r===read)return;const p=$('panel');p.classList.add('swap');setTimeout(()=>{read=r;act=0;renderLetters();p.classList.remove('swap')},calm?0:220)}
+// la barra marca el ritmo: E, S, G y cambio de lectura (esg ↔ ESG)
+$('bar').addEventListener('animationend',()=>{if(act<2){act++;showPhoto();runBar()}else setRead(read==='school'?'criteria':'school')});
+$('letters').addEventListener('pointerover',e=>{const b=e.target.closest('.letter');if(b&&e.pointerType==='mouse')pick(+b.dataset.k)});
+$('letters').addEventListener('focusin',e=>{const b=e.target.closest('.letter');if(b)pick(+b.dataset.k)});
+$('letters').addEventListener('click',e=>{const b=e.target.closest('.letter');if(b){act=-1;pick(+b.dataset.k)}});
+// hojas que flotan y se apartan del cursor
+(function(){
+const c=$('leaves'),hero=$('hero');if(calm||!c.getContext)return;
+const x=c.getContext('2d'),P=new Path2D('M0 0 C 14 -14, 38 -14, 52 0 C 38 14, 14 14, 0 0 Z');
+let W=0,H=0,dpr=1,mx=-999,my=-999,on=true;const L=[];
+const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr};
+const mk=y=>({x:Math.random()*W,y:y==null?Math.random()*H:y,s:.35+Math.random()*.75,r:Math.random()*6.28,sp:(Math.random()-.5)*.012,vr:0,vx:(Math.random()-.5)*.3,vy:-(.18+Math.random()*.5),a:.16+Math.random()*.34,c:Math.random()<.7?'124,196,127':'255,255,255',ph:Math.random()*6.28});
+size();for(let i=0;i<(W<700?10:20);i++)L.push(mk());
+function frame(t){
+if(!on)return;
+x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
+for(const l of L){
+const dx=l.x-mx,dy=l.y-my,d=Math.hypot(dx,dy)||1;
+if(d<170){const k=(170-d)/170*2.2;l.x+=dx/d*k;l.y+=dy/d*k;l.vr+=.004*k}
+l.x+=l.vx+Math.sin(t/1700+l.ph)*.4;l.y+=l.vy;l.vr*=.96;l.r+=l.sp+l.vr;
+if(l.y<-60||l.x<-90||l.x>W+90)Object.assign(l,mk(H+40));
+x.save();x.translate(l.x,l.y);x.rotate(l.r);x.scale(l.s,l.s);x.translate(-26,0);x.fillStyle=`rgba(${l.c},${l.a})`;x.fill(P);x.restore();
+}
+requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+addEventListener('resize',size);
+hero.addEventListener('pointermove',e=>{const b=c.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top});
+hero.addEventListener('pointerleave',()=>{mx=my=-999});
+new IntersectionObserver(([e])=>{hero.classList.toggle('paused',!e.isIntersecting);const was=on;on=e.isIntersecting;if(on&&!was)requestAnimationFrame(frame)}).observe(hero);
+})();
+const IDD=window.ESG_IDD||{pildoras:[],programas:[]};
+const ITEMS={};P.forEach((p,i)=>ITEMS['p'+i]=p);IDD.programas.forEach(x=>ITEMS[x.id]=x);IDD.pildoras.forEach(x=>ITEMS[x.id]=x);
+const TABS=[
+{k:'esc',l:["Programas de la Escuela","Programes de l'Escola","School programmes"],n:["Programas propios de la Escuela, en formato e-learning. Para precios y fechas, solicite información.","Programes propis de l'Escola, en format e-learning. Per a preus i dates, sol·liciti informació.","The School's own e-learning programmes. For prices and dates, please request information."],ids:()=>P.map((p,i)=>p.m==='el'?'p'+i:null).filter(Boolean)},
+{k:'idd',l:["Cursos ESG de IDD","Cursos ESG d'IDD","IDD ESG courses"],n:["Cursos online de IDD Consultoría sobre gobernanza, finanzas sostenibles, normativa europea y transición ecológica.","Cursos en línia d'IDD Consultoria sobre governança, finances sostenibles, normativa europea i transició ecològica.","IDD Consultoría online courses on governance, sustainable finance, EU regulation and the green transition."],ids:()=>IDD.programas.map(x=>x.id)},
+{k:'pil',l:["Píldoras de sostenibilidad","Píndoles de sostenibilitat","Sustainability pills"],n:["Píldoras IDD en formato individual: una hora de formación online sobre un tema concreto de sostenibilidad. Muchas son válidas también para la recertificación MiFID II, LCCI o Seguros.","Píndoles IDD en format individual: una hora de formació en línia sobre un tema concret de sostenibilitat. Moltes també són vàlides per a la recertificació MiFID II, LCCI o Assegurances.","Individual IDD pills: one hour of online training on a specific sustainability topic. Many also count towards MiFID II, LCCI or Insurance recertification."],ids:()=>IDD.pildoras.map(x=>x.id)},
+{k:'pr',l:["Presencial","Presencial","Classroom"],n:["Formación presencial en su organización. Solicite información para adaptarla a su equipo.","Formació presencial a la seva organització. Sol·liciti informació per adaptar-la al seu equip.","Classroom training at your organisation. Request information to tailor it to your team."],ids:()=>P.map((p,i)=>p.m==='pr'?'p'+i:null).filter(Boolean)}];
+let q='';
+const SHOP='https://iddconsultoria.com/products/';
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const compatTxt=c=>c&&c.length?t(U.valid)+' '+c.map(x=>x==='MiFID'?'MiFID II':x==='Seguros'?t(U.ins):x).join(' · '):'';
+function card(id){
+const x=ITEMS[id];if(!x)return'';
+if(x.kind){
+const meta=t(x.meta)||'';
+return `<article class="card"><div class="meta">${meta?`<span class="chip">${esc(meta)}</span>`:''}<span class="chip">${esc(t(U.online))}</span></div><h3>${esc(t(x.t))}</h3><p>${x.d?esc(t(x.d)):''}</p>${x.compat?`<span class="compat">${esc(compatTxt(x.compat))}</span>`:''}<div class="card__foot"><b class="price">${esc(x.price||'')}</b><span class="acts"><button type="button" data-open="${id}">${esc(t(U.file))}</button>${x.shop?`<a class="buy" href="${SHOP+encodeURIComponent(x.shop.h)}" target="_blank" rel="noopener">${esc(t(U.buy))}</a>`:''}</span></div></article>`}
+if(x.m==='el')return `<article class="card"><div class="meta">${x.h?`<span class="chip">${esc(x.h)}</span>`:''}<span class="chip">${esc(t(U.online))}</span></div><h3>${esc(t(x.t))}</h3><p>${esc(t(x.s))}</p><span class="compat">${esc(t(x.tag))}</span><div class="card__foot"><span></span><span class="acts"><button type="button" data-open="${id}">${esc(t(U.view))}</button></span></div></article>`;
+return `<article class="card"><div class="meta"><span class="chip">${esc(t(U.pres))}</span></div><h3>${esc(t(x.t))}</h3><p></p><div class="card__foot"><span></span><span class="acts"><a class="more" href="#contacto" data-ask="${id}">${esc(t(U.info))}</a></span></div></article>`;
+}
+function renderCards(){
+$('tabs').innerHTML=TABS.map(b=>`<button type="button" role="tab" aria-selected="${!q&&b.k===mode}" data-mode="${b.k}" tabindex="${b.k===mode?0:-1}">${esc(t(b.l))} <small>${b.ids().length}</small></button>`).join('');
+let ids;
+if(q){const n=norm(q);ids=TABS.flatMap(b=>b.ids()).filter(id=>{const x=ITEMS[id];return norm([t(x.t),t(x.d||x.s),t(x.meta||x.tag)].join(' ')).includes(n)});$('tabNote').textContent=ids.length?t(U.found).replace('{n}',ids.length):t(U.none)}
+else{const b=TABS.find(b=>b.k===mode);ids=b.ids();$('tabNote').textContent=t(b.n)}
+$('cards').innerHTML=ids.map(card).join('');
+}
+const li=a=>a.map(x=>`<li>${esc(t(x))}</li>`).join('');
+// temario completo (programas.js, generado con herramientas/montar-programas.js)
+function syl(id){const n=+String(id).replace(/^p/,'');const PR=window.ESG_PROG;if(!PR||isNaN(n))return'';const g=(PR[lang]||PR.es)[n];if(!g||!g.blocks.length)return'';
+let h='',ul='';const fl=()=>{if(ul){h+='<ul>'+ul+'</ul>';ul=''}};
+g.blocks.forEach(b=>{if(b.li!=null){const d=(String(b.li).match(/^(\d+(?:\.\d+)*)/)||['',''])[1].split('.').length;ul+=`<li class="d${d}">${esc(b.li)}</li>`;return}fl();h+=b.h!=null?`<h4>${esc(b.h)}</h4>`:`<p class="just">${esc(b.p)}</p>`});fl();
+return `<div class="syl"><h4 class="syl__t">${esc(T.sylT?(lang==='es'?'Temario completo':T.sylT[L[lang]-1]):'Temario completo')}</h4>${h}</div>`}
+function openProg(id){
+const p=ITEMS[id];if(!p)return;
+const close=`<button class="x" type="button" data-close aria-label="${esc(t(U.close))}">×</button>`;
+if(p.kind){
+$('dlgBody').innerHTML=`<header><div style="display:grid;gap:10px"><div class="meta" style="display:flex;gap:6px;flex-wrap:wrap">${t(p.meta)?`<span class="chip">${esc(t(p.meta))}</span>`:''}<span class="chip">${esc(t(U.online))}</span><span class="chip">${esc(p.kind==='pill'?t(U.pill):t(U.course))}</span></div><h3 id="dlgT">${esc(t(p.t))}</h3></div>${close}</header>
+${p.d?`<p class="just">${esc(t(p.d))}</p>`:''}
+${p.compat?`<p class="compat">${esc(compatTxt(p.compat))}</p>`:''}
+${(p.sec||[]).map(s=>`<div><h4>${esc(t(s.h))}</h4>${(s.p||[]).map(x=>`<p class="just">${esc(t(x))}</p>`).join('')}${s.b&&s.b.length?`<ul>${li(s.b)}</ul>`:''}</div>`).join('')}
+<div class="dlg__foot"><b class="price">${esc(p.price||'')}</b>${p.shop?`<a class="btn" href="${SHOP+encodeURIComponent(p.shop.h)}" target="_blank" rel="noopener">${esc(t(U.buy))}</a>`:''}<a class="btn btn--ghost" href="#contacto" data-ask="${id}">${esc(t(U.ask))}</a></div>`;
+}else{
+$('dlgBody').innerHTML=`<header><div style="display:grid;gap:10px"><div class="meta" style="display:flex;gap:6px;flex-wrap:wrap">${p.h?`<span class="chip">${esc(p.h)}</span>`:''}<span class="chip">${esc(t(U.online))}</span><span class="chip">${esc(t(p.tag))}</span></div><h3 id="dlgT">${esc(t(p.t))}</h3></div>${close}</header>
+<p class="just">${esc(t(p.i))}</p>
+${p.a?`<div><h4>${esc(t(U.aud))}</h4><ul>${li(p.a)}</ul></div>`:''}
+${syl(id)||((p.o?`<div><h4>${esc(t(U.obj))}</h4><ul>${li(p.o)}</ul></div>`:'')+(p.x?`<div><h4>${esc(t(U.idx))}</h4><ol>${li(p.x)}</ol></div>`:''))}
+${p.me?`<div><h4>${esc(t(U.met))}</h4><ul>${li(p.me)}</ul></div>`:''}
+<div class="dlg__foot"><a class="btn" href="#contacto" data-ask="${id}">${esc(t(U.ask))}</a></div>`;
+}
+if(!$('dlg').open)$('dlg').showModal();
+}
+// Artículos: window.ESG_ART = {es:[...], ca:[...], en:[...]} (articulos.js, generado con herramientas/montar-articulos.js)
+const ART=window.ESG_ART||{es:[]};
+const arts=()=>ART[lang]&&ART[lang].length?ART[lang]:ART.es;
+const fdate=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString(lang==='en'?'en-GB':lang==='ca'?'ca-ES':'es-ES',{day:'numeric',month:'long',year:'numeric'})}catch(e){return d}};
+const mins=a=>Math.max(1,Math.round(a.blocks.reduce((s,b)=>s+String(b.p||b.li||b.h||b.q||'').split(/\s+/).length,0)/200));
+const ico=(n,c='')=>`<svg class="ico ${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+// portadas de los artículos (Unsplash, licencia libre)
+const ART_IMG={'descubre-el-nuevo-canal-de-youtube-que-te-ensena-como-las-empresas-pueden-contribuir-a-un-mundo-mas-sostenible':'youtube','el-comite-de-basilea-de-supervision-bancaria-y-el-riesgo-climatico-i':'basilea','introduccion-a-los-bonos-verdes-sociales-y-sostenibles':'bonos','psi-principios-para-la-sostenibilidad-en-seguros':'psi','espana-se-situa-como-septimo-pais-de-la-ue-en-finanzas-sostenibles':'espana','inversion-socialmente-responsable-criterios-asg':'isr','capitalismo-social':'social','las-entidades-financieras-y-el-desarrollo-sostenible':'entidades','prospectiva-estrategica':'prospectiva'};
+const artImg=(slug,big)=>{const k=ART_IMG[slug];return k?(big?`<img src="img/art/${k}.webp" alt="" width="1200" height="800">`:`<img src="img/art/${k}-m.webp" srcset="img/art/${k}-m.webp 640w, img/art/${k}.webp 1200w" sizes="(max-width:700px) 92vw, 400px" alt="" loading="lazy" width="640" height="427">`):''};
+function renderArts(){
+$('arts').innerHTML=arts().map((a,n)=>`<a class="art" href="#art-${esc(a.slug)}"><span class="art__art" aria-hidden="true">${artImg(a.slug)||leafSvg(['#7CC47F','#E7F3E8','#3E9B63'][n%3],-40+n*13)}</span><span class="art__body"><span class="art__meta">${esc(fdate(a.date))} · ${mins(a)} min</span><b>${esc(a.title)}</b><span class="art__lead">${esc(a.lead||'')}</span></span></a>`).join('');
+}
+function openArt(slug){
+const a=arts().find(x=>x.slug===slug);if(!a)return;
+let html='',list=null;
+const flush=()=>{if(list){html+=`<ul>${list}</ul>`;list=null}};
+a.blocks.forEach(b=>{if(b.li){list=(list||'')+`<li>${esc(b.li)}</li>`;return}flush();if(b.h)html+=`<h3>${esc(b.h)}</h3>`;else if(b.p)html+=`<p>${esc(b.p)}</p>`;else if(b.q)html+=`<blockquote>${esc(b.q)}</blockquote>`});flush();
+$('rdBody').innerHTML=`<header class="rd__top"><button class="x" type="button" data-close-reader aria-label="${esc(t(U.close))}">×</button></header><p class="art__meta">${esc(fdate(a.date))} · ${mins(a)} min · ${esc(t(U.school))}</p><h2 id="rdT">${esc(a.title)}</h2>${ART_IMG[a.slug]?`<figure class="rd__ph">${artImg(a.slug,1)}</figure>`:''}${a.lead?`<p class="rd__lead">${esc(a.lead)}</p>`:''}<div class="rd__text just">${html}</div><footer class="rd__foot"><a class="btn" href="#programas" data-close-reader>${esc(t(U.seeProg))}</a><button class="btn btn--ghost" type="button" data-close-reader>${esc(t(U.back))}</button></footer>`;
+if(!$('reader').open)$('reader').showModal();
+$('reader').scrollTop=0;
+}
+function closeReader(){if($('reader').open)$('reader').close();if(location.hash.startsWith('#art-'))history.replaceState(null,'',location.pathname+location.search+'#articulos');else if(LEGAL[location.hash.slice(1)])history.replaceState(null,'',location.pathname+location.search)}
+const LEGAL=window.ESG_LEGAL||{};
+function openLegal(k){const d=LEGAL[k]&&(LEGAL[k][lang]||LEGAL[k].es);if(!d)return;
+$('rdBody').innerHTML=`<header class="rd__top"><button class="x" type="button" data-close-reader aria-label="${esc(t(U.close))}">×</button></header><p class="art__meta">${esc(d.u)}</p><h2 id="rdT">${esc(d.t)}</h2><div class="rd__text legal-doc">${d.b.map(b=>b.h?`<h3>${esc(b.h)}</h3>`:`<p>${esc(b.p)}</p>`).join('')}</div><footer class="rd__foot"><button class="btn btn--ghost" type="button" data-close-reader>${esc(t(U.close))}</button></footer>`;
+if(!$('reader').open)$('reader').showModal();$('reader').scrollTop=0}
+function route(){const h=location.hash;if(h.startsWith('#art-'))openArt(h.slice(5));else if(LEGAL[h.slice(1)])openLegal(h.slice(1));else if($('reader').open)$('reader').close()}
+function renderStatic(){
+$('crit').innerHTML=CRIT.map((c,n)=>`<article>${ico(['leaf','users-round','landmark'][n],'crit__ico')}<span class="big">${c[0]}</span><h3>${esc(t(c[1]))}<small>${esc(t(c[2]))}</small></h3><ul>${li(c[3])}</ul></article>`).join('');
+const TOP=["esg-15","esg-20","esg-21","pil-17","esg-22","pil26-12","esg-23","esg-14","pil-9","esg-5","pil26-46","esg-7","pil-18","esg-10","pil-32","esg-19","pil-13","esg-8"];
+const row=TOP.filter(id=>ITEMS[id]).map(id=>{const ti=t(ITEMS[id].t);return `<button type="button" data-open="${id}">${esc((x=>x.charAt(0).toUpperCase()+x.slice(1))(ITEMS[id].kind==='prog'&&ti.includes(': ')?ti.split(': ').slice(1).join(': '):ti))}</button>`}).join('');
+$('topics').innerHTML=`<div class="topics__track">${row}</div><div class="topics__track" aria-hidden="true">${row.replace(/<button /g,'<button tabindex="-1" ')}</div>`;
+$('topics').setAttribute('aria-label',t(U.topics));
+$('talks').innerHTML=TALKS.map((k,n)=>`<a class="talk" href="${k[4]}" target="_blank" rel="noopener"><div class="talk__art">${leafSvg(n%2?'#7CC47F':'#E7F3E8',-30+n*20)}<span class="talk__play" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M5 3l10 6-10 6z" fill="#1E6B45"/></svg></span></div><div class="talk__body"><span>${esc(t(U.talk))}</span><h3>${esc(t(k.slice(0,3)))}</h3><p style="font-size:15px;color:var(--soft)">${esc(t(U.watch))} ↗</p></div></a>`).join('');
+$('values').innerHTML=VALUES.map((v,n)=>`<article><span class="ib" aria-hidden="true">${ico(['heart','users','sparkles','shapes','scale'][n])}</span><h3>${esc(t(v[0]))}</h3><p class="just">${esc(t(v[1]))}</p></article>`).join('');
+renderArts();
+const sel=$('f-prog'),cur=sel.value;
+sel.innerHTML=`<option value="">${esc(t(U.choose))}</option>`+TABS.map(b=>`<optgroup label="${esc(t(b.l))}">${b.ids().map(id=>`<option value="${id}">${esc(t(ITEMS[id].t))}</option>`).join('')}</optgroup>`).join('')+`<option value="x">${esc(t(U.other))}</option>`;
+sel.value=cur;
+$('q').placeholder=t(U.search);
+}
+function setLang(l){
+lang=l;document.documentElement.lang=l;
+document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(!el.dataset.es)el.dataset.es=el.textContent;el.textContent=l==='es'?el.dataset.es:(T[k]?T[k][L[l]-1]:el.dataset.es)});
+document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+renderLetters();renderCards();renderStatic();
+if($('reader').open&&location.hash.startsWith('#art-'))openArt(location.hash.slice(5));else if($('reader').open&&LEGAL[location.hash.slice(1)])openLegal(location.hash.slice(1));
+try{localStorage.setItem('esg-lang',l)}catch(e){}
+spy();
+}
+document.addEventListener('click',e=>{
+const o=e.target.closest('[data-open]');if(o){openProg(o.dataset.open);return}
+const a=e.target.closest('[data-ask]');if(a){$('f-prog').value=a.dataset.ask;if($('dlg').open)$('dlg').close()}
+if(e.target.closest('[data-close]'))$('dlg').close();
+if(e.target.closest('[data-close-reader]')){closeReader();return}
+const r=e.target.closest('[data-read]');if(r)setRead(r.dataset.read);
+const m=e.target.closest('[data-mode]');if(m){mode=m.dataset.mode;q='';$('q').value='';renderCards()}
+const lk=e.target.closest('a[href^="#"]');if(lk&&LEGAL[lk.getAttribute('href').slice(1)]&&location.hash===lk.getAttribute('href')){e.preventDefault();openLegal(location.hash.slice(1))}
+const lg=e.target.closest('[data-lang]');if(lg)setLang(lg.dataset.lang);
+});
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('reader').addEventListener('click',e=>{if(e.target===$('reader'))closeReader()});
+$('reader').addEventListener('cancel',e=>{e.preventDefault();closeReader()});
+addEventListener('hashchange',route);
+$('q').addEventListener('input',e=>{q=e.target.value.trim();renderCards()});
+$('tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const i=TABS.findIndex(b=>b.k===mode),n=(i+(e.key==='ArrowRight'?1:TABS.length-1))%TABS.length;mode=TABS[n].k;q='';$('q').value='';renderCards();document.querySelector(`[data-mode=${mode}]`).focus()});
+// Formulario (10-12-2026): igual que Diversidd. La solicitud va al formulario de contacto de la tienda de IDD en Shopify
+// (llega al correo de la tienda, como las de iddconsultoria.com), marcada como «SOLICITUD DE LA ESCUELA DE SOSTENIBILIDAD GLOBAL».
+// DNI obligatorio, comprobado como en IDD: solo el formato (8 números + letra, o letra + 7 números + letra).
+const SHOP_CONTACT='https://www.iddconsultoria.com/contact';
+const dniIn=$('f-dni'),dniClean=v=>v.toUpperCase().replace(/[\s.-]/g,''),dniOk=v=>/^\d{8}[A-Z]$/.test(v)||/^[A-Z]\d{7}[A-Z]$/.test(v);
+function dniCheck(show){const v=dniClean(dniIn.value);if(dniIn.value!==v)dniIn.value=v;const msg=!v?t(U.dniEmpty):dniOk(v)?'':t(U.dniBad);dniIn.setCustomValidity(msg);if(show||!msg)dniIn.setAttribute('aria-invalid',msg?'true':'false');return msg}
+dniIn.addEventListener('input',()=>dniCheck(false));dniIn.addEventListener('blur',()=>{if(dniIn.value)dniCheck(true)});
+let sending=false;
+$('form').addEventListener('submit',async e=>{
+e.preventDefault();
+if(sending)return;
+const fm=$('formMsg'),say=(m,bad)=>{fm.textContent=m;fm.classList.toggle('err',!!bad)};
+if($('form').website.value)return; // antispam
+const n=$('f-name').value.trim(),m=$('f-mail').value.trim(),dm=dniCheck(true);
+const mailOk=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m);
+$('f-name').setAttribute('aria-invalid',n?'false':'true');$('f-mail').setAttribute('aria-invalid',mailOk?'false':'true');
+if(!n||!mailOk||!$('f-ok').checked){say(t(U.missing),1);(!n?$('f-name'):!mailOk?$('f-mail'):dm?dniIn:$('f-ok')).focus();return}
+if(dm){say(dm,1);dniIn.focus();return}
+const pi=$('f-prog').value,progEs=pi===''?'':pi==='x'?U.other[0]:([].concat(ITEMS[pi].t)[0]);
+const org=$('f-org').value.trim(),ph=$('f-phone').value.trim(),dni=dniClean(dniIn.value);
+const rows=[['Nombre y apellidos',n],['DNI, NIE o NIF',dni],['Empresa o institución',org],['Correo electrónico',m],['Teléfono',ph],['Programa de interés',progEs],['Mensaje',$('f-msg').value.trim()],['Idioma',['Español','Català','English'][L[lang]]]].filter(r=>r[1]);
+const subject='Solicitud Escuela de Sostenibilidad Global'+(progEs?' · '+progEs:'')+(org?' · '+org:'');
+sending=true;const btn=$('form').querySelector('[type=submit]');btn.disabled=true;btn.setAttribute('aria-busy','true');say(t(U.sending));
+// Se envía por debajo (iframe oculto) para no sacar a la persona de la web; Shopify no deja leer su respuesta desde otra web,
+// así que se da por enviada cuando el iframe termina de cargar (sin conexión no carga y sale el aviso).
+const ok=await new Promise(res=>{try{
+ if(!navigator.onLine){res(false);return}
+ const old=document.getElementById('esg-shopify');if(old)old.remove();
+ const fr=document.createElement('iframe');fr.id=fr.name='esg-shopify';fr.title='';fr.setAttribute('aria-hidden','true');fr.tabIndex=-1;fr.style.cssText='position:absolute;width:1px;height:1px;border:0;left:-9999px';
+ let done=false;const fin=v=>{if(!done){done=true;clearTimeout(tm);res(v)}};const tm=setTimeout(()=>fin(false),20000);
+ document.body.append(fr);fr.addEventListener('load',()=>fin(true));
+ const sf=document.createElement('form');sf.method='POST';sf.target='esg-shopify';sf.action=SHOP_CONTACT;sf.acceptCharset='UTF-8';sf.style.display='none';
+ const add=(k,v)=>{const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;sf.append(i)};
+ add('form_type','contact');add('utf8','✓');add('contact[name]',n);add('contact[email]',m);add('contact[phone]',ph);add('contact[telefono]',ph);add('contact[dni]',dni);add('contact[empresa]',org);
+ add('contact[Origen]','Web Escuela de Sostenibilidad Global (escueladesostenibilidadglobal.com)');
+ add('contact[body]','SOLICITUD DE LA ESCUELA DE SOSTENIBILIDAD GLOBAL · web escueladesostenibilidadglobal.com\n'+subject+'\n\n'+rows.map(r=>r[0]+': '+r[1]).join('\n'));
+ document.body.append(sf);sf.submit();setTimeout(()=>sf.remove(),5000);
+}catch(err){res(false)}});
+sending=false;btn.disabled=false;btn.removeAttribute('aria-busy');
+if(ok){say(t(U.sent));$('form').reset();$('form').querySelectorAll('[aria-invalid]').forEach(x=>x.removeAttribute('aria-invalid'))}else say(t(U.fail),1);
+});
+// menú lateral (cajón en móvil) y sección activa
+const side=$('side'),scrim=$('scrim'),burger=document.querySelector('.burger'),deskQ=matchMedia('(min-width:1081px)');
+function sideOpen(o){if(deskQ.matches)o=false;side.classList.toggle('open',o);scrim.classList.toggle('open',o);document.body.classList.toggle('side-open',o);burger.setAttribute('aria-expanded',o);if(o)side.querySelector('.side__nav a').focus()}
+burger.addEventListener('click',()=>sideOpen(true));
+scrim.addEventListener('click',()=>sideOpen(false));
+side.addEventListener('click',e=>{if(e.target.closest('.side__x')){sideOpen(false);return}const l=e.target.closest('a[href^="#"]');if(!l||!side.classList.contains('open'))return;e.preventDefault();sideOpen(false);const h=l.getAttribute('href'),tg=h==='#inicio'?null:document.querySelector(h);requestAnimationFrame(()=>{if(tg)tg.scrollIntoView();else scrollTo(0,0);history.replaceState(null,'',h)})});
+deskQ.addEventListener('change',()=>sideOpen(false));
+const navL=[...side.querySelectorAll('.side__nav a')];
+function spy(){let cur=navL[0];for(const a of navL){const sc=document.querySelector(a.getAttribute('href'));if(sc&&a!==navL[0]&&sc.getBoundingClientRect().top<innerHeight*.35)cur=a}navL.forEach(a=>a===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$('where').textContent=cur===navL[0]?'':cur.textContent}
+let spyT=false;addEventListener('scroll',()=>{if(!spyT){spyT=true;requestAnimationFrame(()=>{spyT=false;spy()})}},{passive:true});
+// compartir: en el móvil, el menú del teléfono; en el ordenador, un menú con redes, correo y copiar enlace
+const shareBox=$('share'),shareBtn=shareBox.querySelector('.share__btn'),shareMenu=$('shareMenu'),shareOk=$('shareOk');
+const shareURL=()=>{let h=location.href;try{const p=window.parent;if(p&&p!==window&&/^https?:$/.test(p.location.protocol))h=p.location.href}catch(e){}return h.split('#')[0]};
+const shareClose=()=>{shareMenu.hidden=true;shareBtn.setAttribute('aria-expanded','false');shareOk.textContent=''};
+shareBtn.addEventListener('click',async e=>{
+e.stopPropagation();if(!shareMenu.hidden){shareClose();return}
+const m=t(U.shMsg),u=shareURL();
+if(matchMedia('(pointer:coarse)').matches&&navigator.share){try{await navigator.share({title:m,text:m,url:u});return}catch(err){if(err&&err.name==='AbortError')return}}
+const E=encodeURIComponent,H={whatsapp:'https://wa.me/?text='+E(m+' '+u),linkedin:'https://www.linkedin.com/sharing/share-offsite/?url='+E(u),telegram:'https://t.me/share/url?url='+E(u)+'&text='+E(m),facebook:'https://www.facebook.com/sharer/sharer.php?u='+E(u),x:'https://twitter.com/intent/tweet?url='+E(u)+'&text='+E(m),email:'mailto:?subject='+E(m)+'&body='+E(u)};
+for(const k in H)shareMenu.querySelector('[data-net="'+k+'"]').href=H[k];
+shareMenu.hidden=false;shareBtn.setAttribute('aria-expanded','true');shareMenu.querySelector('[data-net]').focus();
+});
+shareMenu.addEventListener('click',async e=>{
+const a=e.target.closest('[data-net]');if(!a)return;
+if(a.dataset.net!=='copy'){setTimeout(shareClose,300);return}
+e.preventDefault();const u=shareURL();let done=false;
+try{await navigator.clipboard.writeText(u);done=true}catch(err){}
+if(!done){try{const ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px';document.body.append(ta);ta.select();done=document.execCommand('copy');ta.remove()}catch(err){}}
+shareOk.textContent=done?t(U.shOk):u;
+});
+document.addEventListener('click',e=>{if(!shareMenu.hidden&&!shareBox.contains(e.target))shareClose()});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!shareMenu.hidden){shareClose();shareBtn.focus()}else if(side.classList.contains('open')){sideOpen(false);burger.focus()}});
+let start='es';try{start=localStorage.getItem('esg-lang')||'es'}catch(e){}
+mode='esc';
+setLang(L[start]!==undefined?start:'es');
+if(!calm&&'IntersectionObserver' in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('main .band h2,main .band>.wrap>.lead,.pur__head>*,.vcard,.vision,.path,.step,.crit article,.talk,#values article,.art,#cards .card').forEach(el=>{
+const n=[...el.parentNode.children].indexOf(el);el.style.setProperty('--d',Math.min(n,5)*.08+'s');el.classList.add('rv');io.observe(el)});
+const vis=$('vision'),vimg=vis.querySelector('img');let tick=false;
+const par=()=>{tick=false;const r=vis.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(innerHeight-r.top)/(innerHeight+r.height);vimg.style.setProperty('--py',((p-.5)*r.height*.16).toFixed(1)+'px')};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par();
+}
+route();
+}
+</script>
+</body>
+</html>
