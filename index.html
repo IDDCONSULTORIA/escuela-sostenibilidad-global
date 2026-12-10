@@ -207,7 +207,10 @@ body.side-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.hero *,.hero__bg img,.topics__track{animation:none!important}.topics{overflow-x:auto}.topics__track+.topics__track{display:none}.hero__bg img{transform:none}}
 /* propósito */
 .test{background:linear-gradient(160deg,var(--deep),#0c2c1d);color:#fff}
-.test h2{color:#fff}.test .lead{color:#cfe3d3}.test .kicker{color:var(--leaf)}
+.test h2{color:#fff}.test .lead{color:#cfe3d3}.test .kicker,.criteria .kicker,.contact .kicker{color:var(--leaf)}
+.band.sep>.wrap{border-top:1px solid var(--line);padding-top:clamp(40px,5vw,72px)}
+.band.sep{padding-top:0}
+.band.sep>.wrap>h2,.band.sep>.wrap>.kicker+h2{margin-top:14px}
 .test__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
 .test__intro{display:grid;gap:16px;position:sticky;top:96px}
 .test__eg{list-style:none;margin:6px 0 0;padding:0;display:flex;gap:12px}
@@ -350,6 +353,7 @@ a.talk{text-decoration:none;color:inherit}
 @media(max-width:1000px){.talks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.talks{grid-template-columns:minmax(0,1fr)}}
 /* valores */
+.values__t{font-size:clamp(26px,2.6vw,36px);margin-top:clamp(56px,7vw,96px)}
 .values{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;border-top:2px solid var(--forest)}
 .values article{padding:24px 20px 8px 0;display:grid;gap:10px;align-content:start}
 .values article+article{padding-left:20px;border-left:1px solid var(--line)}
@@ -541,7 +545,7 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <li class="vcard"><span class="vnum" aria-hidden="true">02</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-handshake"/></svg></span><h3 data-i18n="m2">Informar y acompañar</h3><p data-i18n="m2d">De forma permanente, a través de nuestra área de consultoría en ESG.</p></li>
 <li class="vcard"><span class="vnum" aria-hidden="true">03</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-target"/></svg></span><h3 data-i18n="m3">Implementar</h3><p data-i18n="m3d">La Agenda 2030 en la empresa y en sus grupos de interés.</p></li>
 <li class="vcard"><span class="vnum" aria-hidden="true">04</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-file-text"/></svg></span><h3 data-i18n="m4">Elaborar</h3><p data-i18n="m4d">Memorias de estados no financieros.</p></li>
-<li class="vcard"><span class="vnum" aria-hidden="true">05</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-graduation-cap"/></svg></span><h3 data-i18n="m5">Formar</h3><p data-i18n="m5d">A través de la Escuela, sensibilizando y acreditando en sostenibilidad a las empresas y a sus empleados.</p></li>
+<li class="vcard"><span class="vnum" aria-hidden="true">05</span><span class="ib" aria-hidden="true"><svg class="ico"><use href="#i-graduation-cap"/></svg></span><h3 data-i18n="m5">Formar</h3><p data-i18n="m5d">Acreditando en sostenibilidad a las empresas y a sus empleados.</p></li>
 </ol>
 <figure class="vision" id="vision">
 <img src="img/muro-verde.webp" alt="" loading="lazy">
@@ -554,13 +558,16 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <article class="step"><svg viewBox="-4 -30 60 60" aria-hidden="true"><use href="#leaf" fill="#1E6B45" transform="rotate(-40 26 0)"/></svg><h3 data-i18n="c3">Evolución</h3><p class="just" data-i18n="c3d">En un continuo avance hacia un futuro sostenible, la Escuela forma parte de su equipo para que el camino hacia la sostenibilidad sea más eficaz.</p></article>
 </div>
 <p class="foot-note" data-i18n="cNote">Aprendizaje y mejora continua. Vida sostenible.</p>
+<h3 class="values__t" data-i18n="vaT">Nuestros valores</h3>
+<div class="values" id="values"></div>
 </div>
 </section>
 
 <section class="band criteria" id="criterios">
 <div class="wrap">
-<h2 data-i18n="crT">Criterios ESG o empresas de triple impacto</h2>
-<p class="lead just" style="margin-top:18px" data-i18n="crL">Somos un equipo de profesionales de IDD Consultoría con el objetivo de aportar un valor sostenible y perdurable en el tiempo. Estos son los ámbitos que trabajamos en cada uno de los tres criterios.</p>
+<p class="kicker" data-i18n="nCriterios">Criterios ESG</p>
+<h2 data-i18n="crT" style="margin-top:14px">Criterios ESG o empresas de triple impacto</h2>
+<p class="lead just" style="margin-top:18px" data-i18n="crL">Estos son los ámbitos que trabajamos en cada uno de los tres criterios, con el objetivo de aportar un valor sostenible y perdurable en el tiempo.</p>
 <div class="crit" id="crit"></div>
 <p class="cnmv just" data-i18n="cnmv">Las empresas cotizadas españolas ya estaban obligadas, por el Código de Buen Gobierno de la CNMV de 2015, a contar con una política de RSC aprobada por el consejo de administración, del que dependía la elaboración de la memoria de RSC.</p>
 </div>
@@ -582,7 +589,7 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <section class="band" id="programas">
 <div class="wrap">
 <div class="prog-head">
-<div style="display:grid;gap:14px"><h2 data-i18n="prT">Programas formativos</h2><p class="lead" data-i18n="prL">Catálogo de formación en sostenibilidad: los programas de la Escuela, los cursos de IDD Consultoría sobre criterios ESG y las píldoras individuales de sostenibilidad.</p></div>
+<div style="display:grid;gap:14px"><p class="kicker" data-i18n="nProgramas">Programas</p><h2 data-i18n="prT">Programas formativos</h2><p class="lead" data-i18n="prL">Catálogo de formación en sostenibilidad: los programas de la Escuela, los cursos de IDD Consultoría sobre criterios ESG y las píldoras individuales de sostenibilidad.</p></div>
 <label class="search"><span class="sr" data-i18n="srch">Buscar formación</span><input id="q" type="search" autocomplete="off" placeholder="Buscar formación"></label>
 </div>
 <div class="tabs" role="tablist" aria-label="Tipo de formación" id="tabs"></div>
@@ -593,32 +600,28 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 
 <dialog id="dlg" aria-labelledby="dlgT"><div class="dlg" id="dlgBody"></div></dialog>
 
-<section class="band" id="conferencias" style="padding-top:0">
+<section class="band sep" id="conferencias">
 <div class="wrap">
-<h2 data-i18n="coT">Conferencias de consultores destacados en ESG</h2>
+<p class="kicker" data-i18n="nConf">Conferencias</p>
+<h2 data-i18n="coT">Conferencias sobre sostenibilidad y ESG</h2>
 <div class="talks" id="talks"></div>
 </div>
 </section>
 
-<section class="band" style="padding-top:0">
+<section class="band sep" id="colaboraciones">
 <div class="wrap">
-<h2 data-i18n="vaT">Nuestros valores</h2>
-<div class="values" id="values"></div>
-</div>
-</section>
-
-<section class="band" id="colaboraciones">
-<div class="wrap">
+<p class="kicker" data-i18n="nColab">Colaboraciones</p>
 <h2 data-i18n="colT">Colaboraciones con ONG</h2>
 <div class="collab">
-<div style="display:grid;gap:16px;align-content:start"><h3 data-i18n="colH">Responsabilidad global sostenible</h3><p class="lead just" data-i18n="colD">Comparta con nosotros su estrategia de responsabilidad social corporativa. Puede donar algún producto de su empresa, patrocinar alguna de nuestras actividades solidarias anuales, regalar alguno de nuestros productos a colaboradores y clientes, implicar a sus equipos con Teaming o apoyar nuestros proyectos en Madagascar, como construir un pozo de agua o apadrinar a un jornalero, entre otras opciones. Con ustedes podemos llegar más lejos.</p></div>
+<div style="display:grid;gap:16px;align-content:start"><h3 data-i18n="colH">Responsabilidad global sostenible</h3><p class="lead just" data-i18n="colD">Comparta con nosotros su estrategia de responsabilidad social corporativa. Su empresa puede colaborar con Malaria 40 donando algún producto, patrocinando sus actividades solidarias anuales, regalando sus productos a colaboradores y clientes, implicando a sus equipos con Teaming o apoyando sus proyectos en Madagascar, como construir un pozo de agua o apadrinar a un jornalero, entre otras opciones. Juntos podemos llegar más lejos.</p></div>
 <article class="ngo"><p class="big">Malaria 40</p><p class="just" data-i18n="ngoD">Organización sin ánimo de lucro cuyo objetivo es mejorar las condiciones de vida de las personas más desfavorecidas de Madagascar, principalmente en los ámbitos de la salud, la educación y el desarrollo social.</p><a class="btn" href="https://www.youtube.com/watch?v=4XEmikwUGJc" target="_blank" rel="noopener" data-i18n="watch">Ver vídeo</a></article>
 </div>
 </div>
 </section>
 
-<section class="band" id="concursos" style="padding-top:0">
+<section class="band sep" id="concursos">
 <div class="wrap">
+<p class="kicker" data-i18n="nConc">Concursos</p>
 <h2 data-i18n="cpT">Concursos y premios</h2>
 <p class="lead just" data-i18n="cpL" style="margin-top:14px">Iniciativas de la Escuela para reconocer los proyectos que contribuyen a construir un mundo más sostenible.</p>
 <div class="prizes">
@@ -629,8 +632,9 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 </div>
 </section>
 
-<section class="band" id="articulos" style="padding-top:0">
+<section class="band sep" id="articulos">
 <div class="wrap">
+<p class="kicker" data-i18n="nArt">Artículos</p>
 <div class="prog-head"><div style="display:grid;gap:14px"><h2 data-i18n="arT">Artículos de la Escuela</h2><p class="lead" data-i18n="arL">Análisis y divulgación sobre finanzas sostenibles, regulación y criterios ESG.</p></div><a class="btn btn--ghost" href="https://www.youtube.com/channel/UCYqSdbExbRcMTDz4PgvcHEg?sub_confirmation=1" target="_blank" rel="noopener" data-i18n="yt">Canal de YouTube</a></div>
 <div class="arts" id="arts"></div>
 </div>
@@ -640,7 +644,8 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <section class="band contact" id="contacto">
 <div class="wrap contact__grid">
 <div class="contact__info">
-<h2 data-i18n="ctT">Contacte con la Escuela</h2>
+<p class="kicker" data-i18n="nContacto">Contacto</p>
+<h2 data-i18n="ctT">Contáctenos y resolveremos sus dudas</h2>
 <p class="lead just" data-i18n="ctL">Cuéntenos qué necesita su organización y le propondremos el programa más adecuado.</p>
 <div><p data-i18n="ctMail" style="font-size:15px;color:#d6ead9">Correo electrónico</p><a class="mail" href="mailto:info@escueladesostenibilidadglobal.com">info@escueladesostenibilidadglobal.com</a></div>
 <div class="social"><a href="https://www.instagram.com/idd_esg/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCYqSdbExbRcMTDz4PgvcHEg" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/iddconsultoria/" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/iddconsultoria" target="_blank" rel="noopener">X</a></div>
@@ -690,23 +695,23 @@ m1:["Sensibilitzar","Raise awareness"],m1d:["Empreses i institucions, amb els no
 m2:["Informar i acompanyar","Inform and support"],m2d:["De manera permanent, a través de la nostra àrea de consultoria en ESG.","On an ongoing basis, through our ESG consultancy area."],
 m3:["Implementar","Implement"],m3d:["L'Agenda 2030 a l'empresa i en els seus grups d'interès.","The 2030 Agenda in the company and among its stakeholders."],
 m4:["Elaborar","Prepare"],m4d:["Memòries d'estats no financers.","Non-financial information statements."],
-m5:["Formar","Train"],m5d:["A través de l'Escola, sensibilitzant i acreditant en sostenibilitat les empreses i els seus empleats.","Through the School, raising awareness and accrediting companies and their employees in sustainability."],
+m5:["Formar","Train"],m5d:["Acreditant en sostenibilitat les empreses i els seus empleats.","Accrediting companies and their employees in sustainability."],
 visT:["Visió","Vision"],visD:["Ser una escola de referència en sostenibilitat, amb la finalitat d'ajudar les empreses, les institucions i els seus grups d'interès a formar part d'una transformació per construir un món millor.","To be a leading school in sustainability, helping companies, institutions and their stakeholders take part in a transformation to build a better world."],
 c1:["Canvi","Change"],c1d:["Amb la formació en ESG impulsem canvis significatius a les organitzacions a través de les persones que les integren.","Through ESG training we drive meaningful change in organisations through the people who form them."],
 c2:["Transformació","Transformation"],c2d:["Acompanyem processos de profunda transformació a les organitzacions i a les persones que les integren, mitjançant els nostres programes de formació i el nostre servei de consultoria.","We support deep transformation processes in organisations and their people through our training programmes and our consultancy service."],
 c3:["Evolució","Evolution"],c3d:["En un avanç continu cap a un futur sostenible, l'Escola forma part del seu equip perquè el camí cap a la sostenibilitat sigui més eficaç.","Moving steadily towards a sustainable future, the School becomes part of your team so the journey to sustainability is more effective."],
 cNote:["Aprenentatge i millora contínua. Vida sostenible.","Learning and continuous improvement. Sustainable living."],
 crT:["Criteris ESG o empreses de triple impacte","ESG criteria, or triple-impact companies"],
-crL:["Som un equip de professionals d'IDD Consultoría amb l'objectiu d'aportar un valor sostenible i perdurable en el temps. Aquests són els àmbits que treballem en cadascun dels tres criteris.","We are a team of IDD Consultoría professionals aiming to create sustainable value that lasts over time. These are the areas we work on within each of the three criteria."],
+crL:["Aquests són els àmbits que treballem en cadascun dels tres criteris, amb l'objectiu d'aportar un valor sostenible i perdurable en el temps.","These are the areas we work on within each of the three criteria, with the aim of creating sustainable value that lasts over time."],
 cnmv:["Les empreses cotitzades espanyoles ja estaven obligades, pel Codi de Bon Govern de la CNMV de 2015, a tenir una política de RSC aprovada pel consell d'administració, del qual depenia l'elaboració de la memòria de RSC.","Under the 2015 CNMV Good Governance Code, Spanish listed companies were already required to have a CSR policy approved by the board of directors, which was responsible for the CSR report."],
 prT:["Programes formatius","Training programmes"],prL:["Catàleg de formació en sostenibilitat: els programes de l'Escola, els cursos d'IDD Consultoria sobre criteris ESG i les píndoles individuals de sostenibilitat.","A catalogue of sustainability training: the School's programmes, IDD Consultoría courses on ESG criteria and individual sustainability pills."],srch:["Cercar formació","Search courses"],arL:["Anàlisi i divulgació sobre finances sostenibles, regulació i criteris ESG.","Analysis and insight on sustainable finance, regulation and ESG criteria."],tabPr:["Presencial","Classroom"],
-coT:["Conferències de consultors destacats en ESG","Talks by leading ESG consultants"],vaT:["Els nostres valors","Our values"],
+coT:["Conferències sobre sostenibilitat i ESG","Talks on sustainability and ESG"],vaT:["Els nostres valors","Our values"],
 teT:["Equip","Team"],teJ:["Junta directiva · Socis fundadors","Board of directors · Founding partners"],teC:["Consell assessor","Advisory board"],
 colT:["Col·laboracions amb ONG","Partnerships with NGOs"],colH:["Responsabilitat global sostenible","Sustainable global responsibility"],
-colD:["Comparteixi amb nosaltres la seva estratègia de responsabilitat social corporativa. Pot donar algun producte de la seva empresa, patrocinar alguna de les nostres activitats solidàries anuals, regalar algun dels nostres productes a col·laboradors i clients, implicar els seus equips amb Teaming o donar suport als nostres projectes a Madagascar, com construir un pou d'aigua o apadrinar un jornaler, entre altres opcions. Amb vostès podem arribar més lluny.","Share your corporate social responsibility strategy with us. You can donate a product from your company, sponsor one of our annual charity activities, give our products to partners and clients, involve your teams through Teaming or support our projects in Madagascar, such as building a water well or sponsoring a day labourer, among other options. Together we can go further."],
+colD:["Comparteixi amb nosaltres la seva estratègia de responsabilitat social corporativa. La seva empresa pot col·laborar amb Malaria 40 donant algun producte, patrocinant les seves activitats solidàries anuals, regalant els seus productes a col·laboradors i clients, implicant els seus equips amb Teaming o donant suport als seus projectes a Madagascar, com construir un pou d'aigua o apadrinar un jornaler, entre altres opcions. Junts podem arribar més lluny.","Share your corporate social responsibility strategy with us. Your company can support Malaria 40 by donating a product, sponsoring its annual charity activities, giving its products to partners and clients, involving your teams through Teaming or supporting its projects in Madagascar, such as building a water well or sponsoring a day labourer, among other options. Together we can go further."],
 ngoD:["Organització sense ànim de lucre que té com a objectiu millorar les condicions de vida de les persones més desfavorides de Madagascar, principalment en els àmbits de la salut, l'educació i el desenvolupament social.","A non-profit organisation that aims to improve the living conditions of the most disadvantaged people in Madagascar, mainly in health, education and social development."],
 watch:["Veure vídeo","Watch video"],arT:["Articles de l'Escola","Articles from the School"],yt:["Canal de YouTube","YouTube channel"],
-ctT:["Contacti amb l'Escola","Contact the School"],ctL:["Expliqui'ns què necessita la seva organització i li proposarem el programa més adequat.","Tell us what your organisation needs and we will suggest the most suitable programme."],ctMail:["Correu electrònic","Email"],
+ctT:["Contacti'ns i resoldrem els seus dubtes","Contact us and we will answer your questions"],ctL:["Expliqui'ns què necessita la seva organització i li proposarem el programa més adequat.","Tell us what your organisation needs and we will suggest the most suitable programme."],ctMail:["Correu electrònic","Email"],
 nTest:["Test ESG","ESG test"],ctaTest:["Fer el test ESG","Take the ESG test"],tsK:["Test ESG · 2 minuts","ESG test · 2 minutes"],tsT:["En quin punt és la seva organització?","Where does your organisation stand?"],tsL:["Respongui deu preguntes ràpides i conegui el nivell de la seva organització en cada criteri, amb la formació que li recomanem per avançar.","Answer ten quick questions to find out your organisation's level in each criterion, with the training we recommend to move forward."],tsP:["És orientatiu, no és una auditoria. Les seves respostes no es desen ni s'envien, tret que vostè sol·liciti una proposta.","This is a guide, not an audit. Your answers are not stored or sent anywhere unless you request a proposal."],fName:["Nom i cognoms","Full name"],fPhone:["Telèfon","Phone"],fDni:["DNI, NIE o NIF","ID number (DNI, NIE or NIF)"],fOrg:["Empresa o institució","Company or institution"],fMail:["Correu electrònic","Email"],fProg:["Programa d'interès","Programme of interest"],fMsg:["Missatge","Message"],fOk:["He llegit i accepto la política de privacitat.","I have read and accept the privacy policy."],fSend:["Enviar sol·licitud","Send request"],
 ftAbout:["Escola de Sostenibilitat Global, l'àrea d'IDD Consultoría dedicada a la sensibilització i la formació en sostenibilitat.","Global Sustainability School, the IDD Consultoría area dedicated to sustainability awareness and training."],
 ftSchool:["L'Escola","The School"],ftMore:["Formació","Training"],lg1:["Avís legal","Legal notice"],lg2:["Privadesa","Privacy"],lg3:["Galetes","Cookies"],fOk1:["He llegit i accepto la ","I have read and accept the "],fOk2:["política de privadesa","privacy policy"],nConc:["Concursos","Competitions"],cpT:["Concursos i premis","Competitions and awards"],cpL:["Iniciatives de l'Escola per reconèixer els projectes que contribueixen a construir un món més sostenible.","School initiatives to recognise projects that help build a more sustainable world."],cp1w:["Centres de secundària","Secondary schools"],cp1:["I Concurs «Actua per aconseguir un món millor»","1st «Act for a better world» Competition"],cp1d:["Adreçat als centres d'educació secundària, que hi presenten els seus projectes ESG.","For secondary schools, which present their ESG projects."],cp2w:["Empreses","Companies"],cp2:["I Trobada «Cultura i Sostenibilitat»","1st «Culture and Sustainability» Meeting"],cp2d:["Adreçada a les empreses.","For companies."],cpCta:["Sol·licitar informació sobre els concursos","Request information about the competitions"],sylT:["Temari complet","Full syllabus"]
@@ -884,7 +889,7 @@ const row=TOP.filter(id=>ITEMS[id]).map(id=>{const ti=t(ITEMS[id].t);return `<bu
 $('topics').innerHTML=`<div class="topics__track">${row}</div><div class="topics__track" aria-hidden="true">${row.replace(/<button /g,'<button tabindex="-1" ')}</div>`;
 $('topics').setAttribute('aria-label',t(U.topics));
 $('talks').innerHTML=TALKS.map((k,n)=>`<a class="talk" href="${k[4]}" target="_blank" rel="noopener"><div class="talk__art">${leafSvg(n%2?'#7CC47F':'#E7F3E8',-30+n*20)}<span class="talk__play" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M5 3l10 6-10 6z" fill="#1E6B45"/></svg></span></div><div class="talk__body"><span>${esc(t(U.talk))}</span><h3>${esc(t(k.slice(0,3)))}</h3><p style="font-size:15px;color:var(--soft)">${esc(t(U.watch))} ↗</p></div></a>`).join('');
-$('values').innerHTML=VALUES.map((v,n)=>`<article><span class="ib" aria-hidden="true">${ico(['heart','users','sparkles','shapes','scale'][n])}</span><h3>${esc(t(v[0]))}</h3><p class="just">${esc(t(v[1]))}</p></article>`).join('');
+$('values').innerHTML=VALUES.map((v,n)=>`<article><span class="ib" aria-hidden="true">${ico(['heart','users','sparkles','shapes','scale'][n])}</span><h3>${esc(t(v[0]))}</h3><p>${esc(t(v[1]))}</p></article>`).join('');
 renderArts();
 const sel=$('f-prog'),cur=sel.value;
 sel.innerHTML=`<option value="">${esc(t(U.choose))}</option>`+TABS.map(b=>`<optgroup label="${esc(t(b.l))}">${b.ids().map(id=>`<option value="${id}">${esc(t(ITEMS[id].t))}</option>`).join('')}</optgroup>`).join('')+`<option value="x">${esc(t(U.other))}</option>`;
