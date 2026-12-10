@@ -113,8 +113,8 @@ body.side-open{overflow:hidden}
 .hero__bg img.on{opacity:1;transform:scale(1)}
 .hero__shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(8,28,18,.88) 0%,rgba(8,28,18,.6) 48%,rgba(8,28,18,.3) 100%),linear-gradient(0deg,rgba(8,28,18,.8),transparent 60%)}
 #leaves{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.hero__in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;padding:clamp(56px,8vw,120px) max(5vw,16px) clamp(36px,4.5vw,60px);max-width:1480px;margin:0 auto;width:100%}
-.hero__text{display:flex;flex-direction:column;gap:22px}
+.hero__in{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;padding:clamp(56px,8vw,120px) max(5vw,16px) clamp(36px,4.5vw,60px);max-width:1480px;margin:0 auto;width:100%}
+.hero__text{display:flex;flex-direction:column;gap:22px;max-width:860px}
 .eyebrow{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:14px;font-weight:500;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.24);padding:8px 16px 8px 12px;border-radius:999px}
 .eyebrow b{font-weight:700}
 .eyebrow i{width:9px;height:9px;border-radius:50%;background:var(--leaf);margin-right:6px;animation:pulse 2.4s infinite}
@@ -480,7 +480,6 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <a href="#articulos"><svg class="ico" aria-hidden="true"><use href="#i-newspaper"/></svg><span data-i18n="nArt">Artículos</span></a>
 <a href="#contacto"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="nContacto">Contacto</span></a>
 </nav>
-<a class="btn side__cta" href="#contacto" data-i18n="ctaCont">Solicitar información</a>
 <div class="side__foot">
 <p><span data-i18n="iddBy">Un área de </span><b>IDD Consultoría</b></p>
 <div class="side__social"><a href="https://www.instagram.com/idd_esg/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://www.youtube.com/channel/UCYqSdbExbRcMTDz4PgvcHEg" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ico" aria-hidden="true"><use href="#i-youtube"/></svg></a></div>
@@ -525,12 +524,6 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <p class="lead just" data-i18n="heroLead">Somos el área de IDD Consultoría dedicada a la sensibilización y la formación de las personas y de las instituciones en todos los aspectos que componen la sostenibilidad.</p>
 <p class="lead just" data-i18n="heroLead2">Nuestros programas se centran en los criterios ESG y en la adaptación de la gestión a los Objetivos de Desarrollo Sostenible (ODS), que abarcan el medio ambiente, la responsabilidad social y la gobernanza.</p>
 <div class="hero__cta"><a class="btn" href="#programas" data-i18n="ctaProg">Ver programas</a><a class="btn btn--ghost" href="#test" data-i18n="ctaTest">Hacer el test ESG</a></div>
-</div>
-<div class="panel" id="panel">
-<p class="panel__k"><span data-i18n="hcT">Los tres criterios que enseñamos</span></p>
-<div class="letters" id="letters" aria-live="polite"></div>
-<div class="bar" aria-hidden="true"><i id="bar"></i></div>
-<p class="panel__note just" id="panelNote"></p>
 </div>
 </div>
 </section>
@@ -777,23 +770,9 @@ const $=id=>document.getElementById(id);
 const PH=['ambiental','social','gobernanza'];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let act=0;
-function showPhoto(){
-const k=PH[act];
-document.querySelectorAll('#heroBg img').forEach(im=>{if(im.dataset.k===k){im.loading='eager';im.classList.add('on')}else im.classList.remove('on')});
-document.querySelectorAll('#letters .letter').forEach((b,i)=>{b.classList.toggle('on',i===act);b.setAttribute('aria-pressed',i===act)});
-if(act>=0){const r=READ[act];$('panelNote').innerHTML=(lang==='en'?'':'<b>'+esc(t(r[1]))+'.</b> ')+esc(t(r[3]))}
-}
-function runBar(){const i=$('bar');i.classList.remove('run');if(calm)return;void i.offsetWidth;i.classList.add('run')}
-function pick(k){if(k===act)return;act=k;showPhoto();runBar()}
-function renderLetters(){
-$('letters').innerHTML=READ.map((r,k)=>`<button type="button" class="letter" data-k="${k}" aria-pressed="false"><b>${r[0]}</b><svg class="leafmark" style="visibility:${k===2?"visible":"hidden"}" viewBox="-4 -16 60 32" aria-hidden="true"><use href="#leaf" fill="#fff" transform="rotate(165 26 0)"/></svg><strong lang="en">${r[1][2]}</strong><span>${esc(t(r[2]))}</span></button>`).join('');
-showPhoto();runBar();
-}
-// la barra marca el ritmo: E, S, G y vuelta a empezar
-$('bar').addEventListener('animationend',()=>{act=(act+1)%3;showPhoto();runBar()});
-$('letters').addEventListener('pointerover',e=>{const b=e.target.closest('.letter');if(b&&e.pointerType==='mouse')pick(+b.dataset.k)});
-$('letters').addEventListener('focusin',e=>{const b=e.target.closest('.letter');if(b)pick(+b.dataset.k)});
-$('letters').addEventListener('click',e=>{const b=e.target.closest('.letter');if(b){act=-1;pick(+b.dataset.k)}});
+function showPhoto(){const k=PH[act];document.querySelectorAll('#heroBg img').forEach(im=>{if(im.dataset.k===k){im.loading='eager';im.classList.add('on')}else im.classList.remove('on')})}
+// las tres fotos de la portada (ambiental, social, gobernanza) pasan despacio; quietas si se pide menos movimiento
+if(!calm)setInterval(()=>{if(document.hidden||$('hero').classList.contains('paused'))return;act=(act+1)%PH.length;showPhoto()},7000);
 // hojas que flotan y se apartan del cursor
 (function(){
 const c=$('leaves'),hero=$('hero');if(calm||!c.getContext)return;
@@ -916,7 +895,7 @@ function setLang(l){
 lang=l;document.documentElement.lang=l;
 document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(!el.dataset.es)el.dataset.es=el.textContent;el.textContent=l==='es'?el.dataset.es:(T[k]?T[k][L[l]-1]:el.dataset.es)});
 document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
-renderLetters();renderCards();renderStatic();if(typeof tRender==="function")tRender(false);
+renderCards();renderStatic();if(typeof tRender==="function")tRender(false);
 if($('reader').open&&location.hash.startsWith('#art-'))openArt(location.hash.slice(5));else if($('reader').open&&LEGAL[location.hash.slice(1)])openLegal(location.hash.slice(1));
 try{localStorage.setItem('esg-lang',l)}catch(e){}
 spy();
