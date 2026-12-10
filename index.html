@@ -131,7 +131,8 @@ body.side-open{overflow:hidden}
 .hero .btn--ghost:hover{background:rgba(255,255,255,.2);border-color:#fff}
 @keyframes rise{from{opacity:0;transform:translateY(30px)}}
 .panel{display:flex;flex-direction:column;gap:18px;background:rgba(10,34,22,.42);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.2);border-radius:28px;padding:clamp(20px,2.6vw,32px);animation:rise 1s .5s cubic-bezier(.2,.7,.2,1) both}
-.switch{display:inline-flex;align-self:flex-start;background:rgba(0,0,0,.28);border-radius:999px;padding:4px;flex-wrap:wrap}
+.panel__k{margin:0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--leaf)}
+.switch{display:none;align-self:flex-start;background:rgba(0,0,0,.28);border-radius:999px;padding:4px;flex-wrap:wrap}
 .switch button{font:600 15px "Fira Sans",sans-serif;color:#d8eadb;background:none;border:0;border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px;transition:background .25s,color .25s}
 .switch button[aria-pressed=true]{background:#fff;color:var(--forest)}
 .letters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,16px)}
@@ -142,7 +143,7 @@ body.side-open{overflow:hidden}
 .letter strong{font-size:clamp(15px,1.3vw,19px);font-weight:700;line-height:1.15}
 .letter span{font-size:14px;color:#cfe6d2;line-height:1.35}
 .panel.swap .letter b{opacity:0;transform:translateY(12px)}
-.panel__note{max-width:56ch;color:#e3f1e5;font-size:15px}
+.panel__note{max-width:56ch;color:#e3f1e5;font-size:clamp(15px,1.2vw,17px);min-height:3em}
 .leafmark{width:clamp(40px,4.4vw,64px);height:auto;margin-top:-4px}
 .bar{height:3px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--leaf);transform-origin:left;transform:scaleX(0)}
@@ -464,7 +465,7 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 
 <main id="inicio">
 <section class="hero" id="hero">
-<div class="hero__bg" id="heroBg" aria-hidden="true"><img src="img/escuela-m.webp" srcset="img/escuela-m.webp 1280w, img/escuela.webp 2560w" sizes="100vw" data-k="escuela" alt="" class="on" fetchpriority="high"><img src="img/sostenibilidad-m.webp" srcset="img/sostenibilidad-m.webp 1280w, img/sostenibilidad.webp 2560w" sizes="100vw" data-k="sostenibilidad" alt="" loading="lazy"><img src="img/global-m.webp" srcset="img/global-m.webp 1280w, img/global.webp 2560w" sizes="100vw" data-k="global" alt="" loading="lazy"><img src="img/ambiental-m.webp" srcset="img/ambiental-m.webp 1280w, img/ambiental.webp 2560w" sizes="100vw" data-k="ambiental" alt="" loading="lazy"><img src="img/social-m.webp" srcset="img/social-m.webp 1280w, img/social.webp 2560w" sizes="100vw" data-k="social" alt="" loading="lazy"><img src="img/gobernanza-m.webp" srcset="img/gobernanza-m.webp 1280w, img/gobernanza.webp 2560w" sizes="100vw" data-k="gobernanza" alt="" loading="lazy"></div>
+<div class="hero__bg" id="heroBg" aria-hidden="true"><img src="img/ambiental-m.webp" srcset="img/ambiental-m.webp 1280w, img/ambiental.webp 2560w" sizes="100vw" data-k="ambiental" alt="" class="on" fetchpriority="high"><img src="img/social-m.webp" srcset="img/social-m.webp 1280w, img/social.webp 2560w" sizes="100vw" data-k="social" alt="" loading="lazy"><img src="img/gobernanza-m.webp" srcset="img/gobernanza-m.webp 1280w, img/gobernanza.webp 2560w" sizes="100vw" data-k="gobernanza" alt="" loading="lazy"></div>
 <div class="hero__shade" aria-hidden="true"></div>
 <canvas id="leaves" aria-hidden="true"></canvas>
 <div class="hero__in">
@@ -476,10 +477,7 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <div class="hero__cta"><a class="btn" href="#programas" data-i18n="ctaProg">Ver programas</a><a class="btn btn--ghost" href="#contacto" data-i18n="ctaCont">Solicitar información</a></div>
 </div>
 <div class="panel" id="panel">
-<div class="switch" role="group" aria-label="Significado de las siglas">
-<button type="button" data-read="school" aria-pressed="true" data-i18n="swSchool">esg · la Escuela</button>
-<button type="button" data-read="criteria" aria-pressed="false" data-i18n="swCrit">ESG · los criterios</button>
-</div>
+<p class="panel__k"><span data-i18n="hcT">Los tres criterios que enseñamos</span></p>
 <div class="letters" id="letters" aria-live="polite"></div>
 <div class="bar" aria-hidden="true"><i id="bar"></i></div>
 <p class="panel__note just" id="panelNote"></p>
@@ -630,7 +628,7 @@ h1a:["Escola de","Global"],h1b:["Sostenibilitat Global","Sustainability School"]
 heroLead:["Som l'àrea d'IDD Consultoría dedicada a la sensibilització i la formació de les persones i de les institucions en tots els aspectes que componen la sostenibilitat.","We are the IDD Consultoría area dedicated to raising awareness and training people and institutions in every aspect of sustainability."],
 heroLead2:["Els nostres programes se centren en els criteris ESG i en l'adaptació de la gestió als Objectius de Desenvolupament Sostenible (ODS), que abasten el medi ambient, la responsabilitat social i la governança.","Our programmes focus on ESG criteria and on aligning management with the Sustainable Development Goals (SDGs), covering the environment, social responsibility and governance."],
 ctaProg:["Veure programes","View programmes"],ctaCont:["Sol·licitar informació","Request information"],credits:["Fotografies: Unsplash · Icones: Lucide","Photos: Unsplash · Icons: Lucide"],nInicio:["Inici","Home"],shBtn:["Compartir","Share"],shT:["Comparteixi aquest web","Share this website"],shMail:["Correu electrònic","Email"],shCopy:["Copiar l'enllaç","Copy link"],iddBy:["Una àrea d'","An area of "],
-swSchool:["esg · l'Escola","esg · the School"],swCrit:["ESG · els criteris","ESG · the criteria"],
+hcT:["Els tres criteris que ensenyem","The three criteria we teach"],
 purT:["Propòsit d'","The purpose of "],purL:["Acompanyem empreses, institucions i persones en el seu camí cap a la sostenibilitat, des de la sensibilització fins a l'acreditació.","We support companies, institutions and people on their path to sustainability, from awareness to accreditation."],
 m1:["Sensibilitzar","Raise awareness"],m1d:["Empreses i institucions, amb els nostres programes de sostenibilitat.","Among companies and institutions, through our sustainability programmes."],
 m2:["Informar i acompanyar","Inform and support"],m2d:["De manera permanent, a través de la nostra àrea de consultoria en ESG.","On an ongoing basis, through our ESG consultancy area."],
@@ -666,17 +664,14 @@ watch:["Ver vídeo","Veure vídeo","Watch video"],pres:["Presencial","Presencial
 view:["Ver programa","Veure programa","View programme"],info:["Solicitar información","Sol·licitar informació","Request information"],
 online:["Online","En línia","Online"],aud:["A quién va dirigido","A qui s'adreça","Who it is for"],obj:["Objetivos","Objectius","Objectives"],idx:["Contenidos","Continguts","Contents"],met:["Metodología","Metodologia","Methodology"],close:["Cerrar","Tancar","Close"],
 ask:["Consultar programa","Consultar programa","Ask about this programme"],
-noteSchool:["esg, en minúscula, es nuestra Escuela: el nombre que reúne la sensibilización y la formación en sostenibilidad de IDD Consultoría.","esg, en minúscula, és la nostra Escola: el nom que reuneix la sensibilització i la formació en sostenibilitat d'IDD Consultoria.","esg, in lower case, is our School: the name that brings together IDD Consultoría's sustainability awareness and training."],
-noteCrit:["ESG, en mayúscula, son las siglas con las que se conocen en todo el mundo los criterios ambientales, sociales y de gobernanza. Son lo que enseñamos.","ESG, en majúscula, són les sigles amb què es coneixen a tot el món els criteris ambientals, socials i de governança. És el que ensenyem.","ESG, in capitals, is the worldwide acronym for environmental, social and governance criteria. It is what we teach."],
 sent:["Solicitud enviada. La hemos recibido y le responderemos lo antes posible.","Sol·licitud enviada. L'hem rebuda i li respondrem al més aviat possible.","Request sent. We have received it and will reply as soon as possible."],sending:["Enviando…","Enviant…","Sending…"],fail:["No hemos podido enviarla en este momento. Vuelva a intentarlo en unos minutos; sus datos siguen escritos.","No l'hem pogut enviar en aquest moment. Torni-ho a provar d'aquí a uns minuts; les seves dades continuen escrites.","We could not send it right now. Please try again in a few minutes; your details are still filled in."],dniEmpty:["Indique su DNI, NIE o NIF.","Indiqui el seu DNI, NIE o NIF.","Please enter your ID number (DNI, NIE or NIF)."],dniBad:["Revise el documento: 8 números y la letra (por ejemplo, 12345678Z), o una letra, 7 números y una letra.","Revisi el document: 8 xifres i la lletra (per exemple, 12345678Z), o una lletra, 7 xifres i una lletra.","Please check your ID number: 8 digits and a letter (e.g. 12345678Z), or a letter, 7 digits and a letter."],
 shMsg:["Escuela de Sostenibilidad Global · formación en sostenibilidad y criterios ESG","Escola de Sostenibilitat Global · formació en sostenibilitat i criteris ESG","Global Sustainability School · training in sustainability and ESG criteria"],shOk:["Enlace copiado","Enllaç copiat","Link copied"],
 topics:["Temas de nuestros programas","Temes dels nostres programes","Topics in our programmes"],
 talk:["Conferencia","Conferència","Talk"],file:["Ver ficha","Veure fitxa","Details"],buy:["Comprar","Comprar","Buy"],valid:["Válida para la recertificación:","Vàlida per a la recertificació:","Counts towards recertification:"],ins:["Seguros","Assegurances","Insurance"],pill:["Píldora","Píndola","Pill"],course:["Curso","Curs","Course"],found:["{n} formaciones encontradas.","{n} formacions trobades.","{n} courses found."],none:["No hay formaciones con ese término. Pruebe con otra palabra o escríbanos.","No hi ha formacions amb aquest terme. Provi amb una altra paraula o escrigui'ns.","No courses match that term. Try another word or contact us."],search:["Buscar formación","Cercar formació","Search courses"],school:["Escuela de Sostenibilidad Global","Escola de Sostenibilitat Global","Global Sustainability School"],seeProg:["Ver programas formativos","Veure programes formatius","View training programmes"],back:["Volver a los artículos","Tornar als articles","Back to articles"],
 missing:["Complete el nombre, un correo válido, el DNI, NIE o NIF y acepte la política de privacidad.","Completi el nom, un correu vàlid, el DNI, NIE o NIF i accepti la política de privacitat.","Please enter your name, a valid email and your ID number, and accept the privacy policy."]
 };
-const READ={school:[["e",["Escuela","Escola","School"],["Un espacio de aprendizaje","Un espai d'aprenentatge","A place to learn"]],["s",["de Sostenibilidad","de Sostenibilitat","of Sustainability"],["Personas e instituciones","Persones i institucions","People and institutions"]],["g",["Global","Global","Global"],["Con la Agenda 2030 y los ODS","Amb l'Agenda 2030 i els ODS","With the 2030 Agenda and SDGs"]]],
-criteria:[["E",["Environmental","Environmental","Environmental"],["Ambiental","Ambiental","Environment"]],["S",["Social","Social","Social"],["Personas y sociedad","Persones i societat","Society and people"]],["G",["Governance","Governance","Governance"],["Gobernanza","Governança","Corporate governance"]]]};
-let read='school';
+const READ=[["E",["Ambiental","Ambiental","Environmental"],["Clima y recursos","Clima i recursos","Climate and resources"],["El impacto de la actividad en el medio ambiente: clima, energía, agua, recursos y residuos.","L'impacte de l'activitat en el medi ambient: clima, energia, aigua, recursos i residus.","The impact of business activity on the environment: climate, energy, water, resources and waste."]],["S",["Social","Social","Social"],["Personas y comunidad","Persones i comunitat","People and community"],["La relación con las personas: condiciones laborales, igualdad, diversidad, comunidad y derechos humanos.","La relació amb les persones: condicions laborals, igualtat, diversitat, comunitat i drets humans.","Relationships with people: working conditions, equality, diversity, community and human rights."]],["G",["Gobernanza","Governança","Governance"],["Ética y transparencia","Ètica i transparència","Ethics and transparency"],["Cómo se dirige la organización: ética, transparencia, gestión de riesgos y buen gobierno.","Com es dirigeix l'organització: ètica, transparència, gestió de riscos i bon govern.","How the organisation is run: ethics, transparency, risk management and good governance."]]];
+
 const CRIT=[["E",["Ambientales","Ambientals","Environmental"],["Environmental","Environmental","Ambiental"],[["Contaminación ambiental","Contaminació ambiental","Pollution"],["Gestión de residuos","Gestió de residus","Waste management"],["Eficiencia energética","Eficiència energètica","Energy efficiency"],["Utilización de los recursos hídricos","Utilització dels recursos hídrics","Use of water resources"],["Biodiversidad","Biodiversitat","Biodiversity"],["Deforestación","Desforestació","Deforestation"],["Cambio climático y emisiones de carbono","Canvi climàtic i emissions de carboni","Climate change and carbon emissions"]]],
 ["S",["Sociales","Socials","Social"],["Social","Social","Social"],[["Satisfacción de clientes","Satisfacció de clients","Customer satisfaction"],["Protección de datos y privacidad","Protecció de dades i privacitat","Data protection and privacy"],["Género y diversidad","Gènere i diversitat","Gender and diversity"],["Relación con la comunidad","Relació amb la comunitat","Community relations"],["Relaciones con los trabajadores","Relacions amb els treballadors","Employee relations"],["Derechos humanos","Drets humans","Human rights"],["Estándares laborales","Estàndards laborals","Labour standards"]]],
 ["G",["Gobierno corporativo","Govern corporatiu","Corporate governance"],["Governance","Governance","Gobernanza"],[["Composición del consejo","Composició del consell","Board composition"],["Auditorías","Auditories","Audits"],["Comités","Comitès","Committees"],["Corrupción y prevención de delitos","Corrupció i prevenció de delictes","Corruption and crime prevention"],["Lobby","Lobby","Lobbying"],["Financiación política","Finançament polític","Political financing"],["Canales de denuncia","Canals de denúncia","Whistleblowing channels"]]]];
@@ -716,26 +711,23 @@ const VALUES=[[["Pasión","Passió","Passion"],["Ponemos emoción y sentimiento 
 const leafSvg=(fill,rot)=>`<svg viewBox="-6 -30 64 60" aria-hidden="true"><use href="#leaf" fill="${fill}" transform="rotate(${rot} 26 0)"/></svg>`;
 let mode='el';
 const $=id=>document.getElementById(id);
-const PH={school:['escuela','sostenibilidad','global'],criteria:['ambiental','social','gobernanza']};
+const PH=['ambiental','social','gobernanza'];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let act=0;
 function showPhoto(){
-const k=PH[read][act];
+const k=PH[act];
 document.querySelectorAll('#heroBg img').forEach(im=>{if(im.dataset.k===k){im.loading='eager';im.classList.add('on')}else im.classList.remove('on')});
 document.querySelectorAll('#letters .letter').forEach((b,i)=>{b.classList.toggle('on',i===act);b.setAttribute('aria-pressed',i===act)});
+if(act>=0)$('panelNote').textContent=t(READ[act][3]);
 }
 function runBar(){const i=$('bar');i.classList.remove('run');if(calm)return;void i.offsetWidth;i.classList.add('run')}
 function pick(k){if(k===act)return;act=k;showPhoto();runBar()}
 function renderLetters(){
-const R=READ[read];
-$('letters').innerHTML=R.map((r,k)=>`<button type="button" class="letter" data-k="${k}" aria-pressed="false"><b>${esc(r[0])}</b><svg class="leafmark" style="visibility:${k===2?"visible":"hidden"}" viewBox="-4 -16 60 32" aria-hidden="true"><use href="#leaf" fill="#fff" transform="rotate(165 26 0)"/></svg><strong>${esc(t(r[1]))}</strong><span>${esc(t(r[2]))}</span></button>`).join('');
-$('panelNote').textContent=t(read==='school'?U.noteSchool:U.noteCrit);
-document.querySelectorAll('[data-read]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.read===read));
+$('letters').innerHTML=READ.map((r,k)=>`<button type="button" class="letter" data-k="${k}" aria-pressed="false"><b>${r[0]}</b><svg class="leafmark" style="visibility:${k===2?"visible":"hidden"}" viewBox="-4 -16 60 32" aria-hidden="true"><use href="#leaf" fill="#fff" transform="rotate(165 26 0)"/></svg><strong>${esc(t(r[1]))}</strong><span>${esc(t(r[2]))}</span></button>`).join('');
 showPhoto();runBar();
 }
-function setRead(r){if(r===read)return;const p=$('panel');p.classList.add('swap');setTimeout(()=>{read=r;act=0;renderLetters();p.classList.remove('swap')},calm?0:220)}
-// la barra marca el ritmo: E, S, G y cambio de lectura (esg ↔ ESG)
-$('bar').addEventListener('animationend',()=>{if(act<2){act++;showPhoto();runBar()}else setRead(read==='school'?'criteria':'school')});
+// la barra marca el ritmo: E, S, G y vuelta a empezar
+$('bar').addEventListener('animationend',()=>{act=(act+1)%3;showPhoto();runBar()});
 $('letters').addEventListener('pointerover',e=>{const b=e.target.closest('.letter');if(b&&e.pointerType==='mouse')pick(+b.dataset.k)});
 $('letters').addEventListener('focusin',e=>{const b=e.target.closest('.letter');if(b)pick(+b.dataset.k)});
 $('letters').addEventListener('click',e=>{const b=e.target.closest('.letter');if(b){act=-1;pick(+b.dataset.k)}});
@@ -871,7 +863,6 @@ const o=e.target.closest('[data-open]');if(o){openProg(o.dataset.open);return}
 const a=e.target.closest('[data-ask]');if(a){$('f-prog').value=a.dataset.ask;if($('dlg').open)$('dlg').close()}
 if(e.target.closest('[data-close]'))$('dlg').close();
 if(e.target.closest('[data-close-reader]')){closeReader();return}
-const r=e.target.closest('[data-read]');if(r)setRead(r.dataset.read);
 const m=e.target.closest('[data-mode]');if(m){mode=m.dataset.mode;q='';$('q').value='';renderCards()}
 const lk=e.target.closest('a[href^="#"]');if(lk&&LEGAL[lk.getAttribute('href').slice(1)]&&location.hash===lk.getAttribute('href')){e.preventDefault();openLegal(location.hash.slice(1))}
 const lg=e.target.closest('[data-lang]');if(lg)setLang(lg.dataset.lang);
