@@ -318,6 +318,27 @@ body.side-open{overflow:hidden}
 .tabs{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--paper)}
 .tabs button{font:600 15px "Fira Sans",sans-serif;background:none;border:0;color:var(--soft);padding:11px 18px;border-radius:999px;cursor:pointer;min-height:44px}
 .tabs button[aria-selected=true]{background:var(--forest);color:#fff}
+.cartb{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px 0 12px;border-radius:999px;border:0;background:var(--forest);color:#fff;font:600 14px "Fira Sans",sans-serif;cursor:pointer;flex:none}
+.cartb[hidden]{display:none}.cartb b{min-width:22px;height:22px;border-radius:11px;background:#fff;color:var(--forest);display:grid;place-items:center;font-size:13px;padding:0 6px}
+.cartb:hover{background:var(--deep)}
+.card .add{font:600 15px "Fira Sans",sans-serif;background:transparent;color:var(--forest);border:2px solid var(--forest);border-radius:999px;padding:7px 14px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card .add:hover,.card .add.is-added{background:var(--mint)}
+.cartd{max-width:min(560px,calc(100% - 24px))}
+.cart{padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+.cart__top{display:flex;justify-content:space-between;align-items:center;gap:12px}.cart__top h2{font-size:clamp(24px,2.4vw,30px)}
+.cart .x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:24px;line-height:1;cursor:pointer;color:var(--ink)}
+.cart__lines{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cart__lines li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.cart__lines strong{display:block;line-height:1.25}.cart__lines small{color:var(--soft);font-size:14px}
+.cart__qty{display:flex;align-items:center;gap:6px}.cart__qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:18px;cursor:pointer;color:var(--ink)}.cart__qty span{min-width:20px;text-align:center;font-weight:700}
+.cart__tot{display:flex;justify-content:space-between;font-size:18px;margin:0}
+.cart__dni{display:grid;gap:6px}.cart__dni label{display:block;font-weight:700}.cart__dni input{font:500 17px "Fira Sans",sans-serif;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px}
+.cart__dni input:focus{outline:none;border-color:var(--forest)}.cart__dni input[aria-invalid=true]{border-color:#b3261e}
+.cart__dni small{color:var(--soft);font-size:14px}.cart__err,.cart__msg{color:#b3261e;font-size:14px;margin:0}.cart__err:empty,.cart__msg:empty{display:none}
+.cart__pay{justify-content:center;width:100%}.cart__note{font-size:14px;color:var(--soft);margin:0}.cart__empty{margin:0;color:var(--soft)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:600px){.cartb span{display:none}.cartb{width:42px;padding:0;justify-content:center;position:relative}.cartb b{position:absolute;top:-5px;right:-5px;border:2px solid var(--bg)}.cart__lines li{grid-template-columns:minmax(0,1fr) auto;}.cart__lines li>b{grid-column:2}.cart__qty{grid-column:1}}
+@media(max-width:400px){.top .wrap{gap:6px;padding-left:12px;padding-right:12px}.tools{gap:5px}.langs button{min-width:30px;padding:8px 5px}.cartb,.share__btn{width:38px;height:38px}.burger{width:40px}}
 .cards__h{grid-column:1/-1;display:grid;gap:4px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}.cards__h:first-child{margin-top:0;padding-top:0;border-top:0}
 .cards__h h3{font-size:clamp(20px,2vw,24px)}.cards__h small{font-size:14px;color:var(--soft);font-weight:600;margin-left:4px}.cards__h p{margin:0;color:var(--soft);font-size:15px;max-width:80ch}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px;margin-top:36px}
@@ -503,6 +524,7 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <a class="brand" href="#inicio" aria-label="Escuela de Sostenibilidad Global, inicio"><svg aria-hidden="true"><use href="#logo"/></svg></a>
 <p class="where" id="where" aria-hidden="true"></p>
 <div class="tools">
+<button type="button" class="cartb" id="cartBtn" hidden aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><span data-i18n="cBtn">Cesta</span><b id="cartN">0</b></button>
 <div class="langs" role="group" aria-label="Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="ca" aria-pressed="false">CA</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
 <div class="share" id="share">
 <button type="button" class="share__btn" aria-expanded="false" aria-controls="shareMenu"><svg class="ico" aria-hidden="true"><use href="#i-share-2"/></svg><span data-i18n="shBtn">Compartir</span></button>
@@ -595,7 +617,7 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <section class="band" id="programas">
 <div class="wrap">
 <div class="prog-head">
-<div style="display:grid;gap:14px"><p class="kicker" data-i18n="ftMore">Formación</p><h2 data-i18n="prT">Catálogo de formación</h2><p class="lead" data-i18n="prL">Formación en sostenibilidad en dos bloques: certificación y recertificación profesional, y programas formativos de la Escuela y de IDD Consultoría.</p></div>
+<div style="display:grid;gap:14px"><p class="kicker" data-i18n="ftMore">Formación</p><h2 data-i18n="prT">Catálogo de formación</h2><p class="lead" data-i18n="prL">Formación en sostenibilidad en dos bloques: certificación y recertificación profesional, y cursos y programas formativos.</p></div>
 <label class="search"><span class="sr" data-i18n="srch">Buscar formación</span><input id="q" type="search" autocomplete="off" placeholder="Buscar formación"></label>
 </div>
 <div class="tabs" role="tablist" aria-label="Tipo de formación" id="tabs"></div>
@@ -605,6 +627,8 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 </section>
 
 <dialog id="dlg" aria-labelledby="dlgT"><div class="dlg" id="dlgBody"></div></dialog>
+<dialog id="cartDlg" class="cartd" aria-labelledby="cartT"><div class="cart" id="cartBody"></div></dialog>
+<p class="sr" id="cartLive" role="status" aria-live="polite"></p>
 
 <section class="band sep" id="conferencias">
 <div class="wrap">
@@ -709,7 +733,7 @@ cNote:["Aprenentatge i millora contínua. Vida sostenible.","Learning and contin
 crT:["Criteris ESG o empreses de triple impacte","ESG criteria, or triple-impact companies"],
 crL:["Aquests són els àmbits que treballem en cadascun dels tres criteris, amb l'objectiu d'aportar un valor sostenible i perdurable en el temps.","These are the areas we work on within each of the three criteria, with the aim of creating sustainable value that lasts over time."],
 cnmv:["Les empreses cotitzades espanyoles ja estaven obligades, pel Codi de Bon Govern de la CNMV de 2015, a tenir una política de RSC aprovada pel consell d'administració, del qual depenia l'elaboració de la memòria de RSC.","Under the 2015 CNMV Good Governance Code, Spanish listed companies were already required to have a CSR policy approved by the board of directors, which was responsible for the CSR report."],
-prT:["Catàleg de formació","Training catalogue"],prL:["Formació en sostenibilitat en dos blocs: certificació i recertificació professional, i programes formatius de l'Escola i d'IDD Consultoria.","Sustainability training in two blocks: professional certification and recertification, and training programmes from the School and IDD Consultoría."],srch:["Cercar formació","Search courses"],arL:["Anàlisi i divulgació sobre finances sostenibles, regulació i criteris ESG.","Analysis and insight on sustainable finance, regulation and ESG criteria."],tabPr:["Presencial","Classroom"],
+prT:["Catàleg de formació","Training catalogue"],prL:["Formació en sostenibilitat en dos blocs: certificació i recertificació professional, i cursos i programes formatius.","Sustainability training in two blocks: professional certification and recertification, and training courses and programmes."],srch:["Cercar formació","Search courses"],arL:["Anàlisi i divulgació sobre finances sostenibles, regulació i criteris ESG.","Analysis and insight on sustainable finance, regulation and ESG criteria."],tabPr:["Presencial","Classroom"],
 coT:["Conferències sobre sostenibilitat i ESG","Talks on sustainability and ESG"],vaT:["Els nostres valors","Our values"],
 teT:["Equip","Team"],teJ:["Junta directiva · Socis fundadors","Board of directors · Founding partners"],teC:["Consell assessor","Advisory board"],
 colT:["Col·laboracions amb ONG","Partnerships with NGOs"],colH:["Responsabilitat global sostenible","Sustainable global responsibility"],
@@ -717,7 +741,7 @@ colD:["Comparteixi amb nosaltres la seva estratègia de responsabilitat social c
 ngoD:["Organització sense ànim de lucre que té com a objectiu millorar les condicions de vida de les persones més desfavorides de Madagascar, principalment en els àmbits de la salut, l'educació i el desenvolupament social.","A non-profit organisation that aims to improve the living conditions of the most disadvantaged people in Madagascar, mainly in health, education and social development."],
 watch:["Veure vídeo","Watch video"],arT:["Articles de l'Escola","Articles from the School"],yt:["Canal de YouTube","YouTube channel"],
 ctT:["Contacti'ns i resoldrem els seus dubtes","Contact us and we will answer your questions"],ctL:["Expliqui'ns què necessita la seva organització i li proposarem el programa més adequat.","Tell us what your organisation needs and we will suggest the most suitable programme."],ctMail:["Correu electrònic","Email"],
-nTest:["Test ESG","ESG test"],nCert:["Certificacions","Certifications"],nPil:["Píndoles IDD","IDD pills"],nProg:["Programes formatius","Training programmes"],ctaTest:["Fer el test ESG","Take the ESG test"],tsK:["Test ESG · 2 minuts","ESG test · 2 minutes"],tsT:["En quin punt és la seva organització?","Where does your organisation stand?"],tsL:["Respongui deu preguntes ràpides i conegui el nivell de la seva organització en cada criteri, amb la formació que li recomanem per avançar.","Answer ten quick questions to find out your organisation's level in each criterion, with the training we recommend to move forward."],tsP:["És orientatiu, no és una auditoria. Les seves respostes no es desen ni s'envien, tret que vostè sol·liciti una proposta.","This is a guide, not an audit. Your answers are not stored or sent anywhere unless you request a proposal."],fName:["Nom i cognoms","Full name"],fPhone:["Telèfon","Phone"],fDni:["DNI, NIE o NIF","ID number (DNI, NIE or NIF)"],fOrg:["Empresa o institució","Company or institution"],fMail:["Correu electrònic","Email"],fProg:["Programa d'interès","Programme of interest"],fMsg:["Missatge","Message"],fOk:["He llegit i accepto la política de privacitat.","I have read and accept the privacy policy."],fSend:["Enviar sol·licitud","Send request"],
+nTest:["Test ESG","ESG test"],cBtn:["Cistella","Basket"],nCert:["Certificacions","Certifications"],nPil:["Píndoles IDD","IDD pills"],nProg:["Programes formatius","Training programmes"],ctaTest:["Fer el test ESG","Take the ESG test"],tsK:["Test ESG · 2 minuts","ESG test · 2 minutes"],tsT:["En quin punt és la seva organització?","Where does your organisation stand?"],tsL:["Respongui deu preguntes ràpides i conegui el nivell de la seva organització en cada criteri, amb la formació que li recomanem per avançar.","Answer ten quick questions to find out your organisation's level in each criterion, with the training we recommend to move forward."],tsP:["És orientatiu, no és una auditoria. Les seves respostes no es desen ni s'envien, tret que vostè sol·liciti una proposta.","This is a guide, not an audit. Your answers are not stored or sent anywhere unless you request a proposal."],fName:["Nom i cognoms","Full name"],fPhone:["Telèfon","Phone"],fDni:["DNI, NIE o NIF","ID number (DNI, NIE or NIF)"],fOrg:["Empresa o institució","Company or institution"],fMail:["Correu electrònic","Email"],fProg:["Programa d'interès","Programme of interest"],fMsg:["Missatge","Message"],fOk:["He llegit i accepto la política de privacitat.","I have read and accept the privacy policy."],fSend:["Enviar sol·licitud","Send request"],
 ftAbout:["Escola de Sostenibilitat Global, l'àrea d'IDD Consultoría dedicada a la sensibilització i la formació en sostenibilitat.","Global Sustainability School, the IDD Consultoría area dedicated to sustainability awareness and training."],
 ftSchool:["L'Escola","The School"],ftMore:["Formació","Training"],lg1:["Avís legal","Legal notice"],lg2:["Privadesa","Privacy"],lg3:["Galetes","Cookies"],fOk1:["He llegit i accepto la ","I have read and accept the "],fOk2:["política de privadesa","privacy policy"],nConc:["Concursos","Competitions"],cpT:["Concursos i premis","Competitions and awards"],cpL:["Iniciatives de l'Escola per reconèixer els projectes que contribueixen a construir un món més sostenible.","School initiatives to recognise projects that help build a more sustainable world."],cp1w:["Centres de secundària","Secondary schools"],cp1:["I Concurs «Actua per aconseguir un món millor»","1st «Act for a better world» Competition"],cp1d:["Adreçat als centres d'educació secundària, que hi presenten els seus projectes ESG.","For secondary schools, which present their ESG projects."],cp2w:["Empreses","Companies"],cp2:["I Trobada «Cultura i Sostenibilitat»","1st «Culture and Sustainability» Meeting"],cp2d:["Adreçada a les empreses.","For companies."],cpCta:["Sol·licitar informació sobre els concursos","Request information about the competitions"],sylT:["Temari complet","Full syllabus"]
 };
@@ -728,7 +752,7 @@ const U={
 other:["Otro / no lo sé","Un altre / no ho sé","Other / not sure"],choose:["Seleccione…","Seleccioni…","Select…"],
 watch:["Ver vídeo","Veure vídeo","Watch video"],pres:["Presencial","Presencial","Classroom"],
 view:["Ver programa","Veure programa","View programme"],info:["Solicitar información","Sol·licitar informació","Request information"],
-online:["Online","En línia","Online"],aud:["A quién va dirigido","A qui s'adreça","Who it is for"],obj:["Objetivos","Objectius","Objectives"],idx:["Contenidos","Continguts","Contents"],met:["Metodología","Metodologia","Methodology"],close:["Cerrar","Tancar","Close"],
+online:["Online","En línia","Online"],aud:["A quién va dirigido","A qui s'adreça","Who it is for"],obj:["Objetivos","Objectius","Objectives"],idx:["Contenidos","Continguts","Contents"],met:["Metodología","Metodologia","Methodology"],close:["Cerrar","Tancar","Close"],add:["Añadir","Afegir","Add"],addL:["Añadir a la cesta","Afegir a la cistella","Add to basket"],added:["Añadido a la cesta: ","Afegit a la cistella: ","Added to basket: "],cartT:["Su cesta","La seva cistella","Your basket"],cartEmpty:["Su cesta está vacía.","La seva cistella és buida.","Your basket is empty."],cartOpen:["Abrir la cesta","Obrir la cistella","Open basket"],total:["Total","Total","Total"],qMinus:["Quitar uno","Treure'n un","Remove one"],qPlus:["Añadir uno","Afegir-ne un","Add one"],dniL:["DNI, NIE o NIF del alumno","DNI, NIE o NIF de l'alumne","Student's ID number (DNI, NIE or NIF)"],dniH:["Lo necesitamos para darle acceso al curso y emitir su certificado.","El necessitem per donar-li accés al curs i emetre el seu certificat.","We need it to give you access to the course and issue your certificate."],pay:["Finalizar compra","Finalitzar la compra","Checkout"],paying:["Abriendo el pago…","Obrint el pagament…","Opening checkout…"],payOk:["Abriendo el pago en una pestaña nueva","Obrint el pagament en una pestanya nova","Opening checkout in a new tab"],payFail:["No hemos podido abrir el pago ahora mismo. Vuelva a intentarlo en unos minutos o solicite la formación con el formulario.","No hem pogut obrir el pagament ara mateix. Torni-ho a provar d'aquí a uns minuts o sol·liciti la formació amb el formulari.","We could not open checkout right now. Please try again in a few minutes or request the training using the form."],payNote:["El pago se realiza de forma segura en la tienda online de IDD Consultoría (Shopify). Tras la compra recibirá un correo de confirmación y sus claves de acceso al Aula Virtual de IDD.","El pagament es fa de manera segura a la botiga en línia d'IDD Consultoría (Shopify). Després de la compra rebrà un correu de confirmació i les seves claus d'accés a l'Aula Virtual d'IDD.","Payment is made securely in the IDD Consultoría online shop (Shopify). After purchase you will receive a confirmation email and your login details for the IDD Virtual Classroom."],more:["Seguir viendo formación","Continuar veient formació","Keep browsing"],
 ask:["Consultar programa","Consultar programa","Ask about this programme"],
 sent:["Solicitud enviada. La hemos recibido y le responderemos lo antes posible.","Sol·licitud enviada. L'hem rebuda i li respondrem al més aviat possible.","Request sent. We have received it and will reply as soon as possible."],sending:["Enviando…","Enviant…","Sending…"],fail:["No hemos podido enviarla en este momento. Vuelva a intentarlo en unos minutos; sus datos siguen escritos.","No l'hem pogut enviar en aquest moment. Torni-ho a provar d'aquí a uns minuts; les seves dades continuen escrites.","We could not send it right now. Please try again in a few minutes; your details are still filled in."],dniEmpty:["Indique su DNI, NIE o NIF.","Indiqui el seu DNI, NIE o NIF.","Please enter your ID number (DNI, NIE or NIF)."],dniBad:["Revise el documento: 8 números y la letra (por ejemplo, 12345678Z), o una letra, 7 números y una letra.","Revisi el document: 8 xifres i la lletra (per exemple, 12345678Z), o una lletra, 7 xifres i una lletra.","Please check your ID number: 8 digits and a letter (e.g. 12345678Z), or a letter, 7 digits and a letter."],
 shMsg:["Escuela de Sostenibilidad Global · formación en sostenibilidad y criterios ESG","Escola de Sostenibilitat Global · formació en sostenibilitat i criteris ESG","Global Sustainability School · training in sustainability and ESG criteria"],shOk:["Enlace copiado","Enllaç copiat","Link copied"],
@@ -818,8 +842,9 @@ const GROUPS=[
 {k:'esc',l:["Programas de la Escuela","Programes de l'Escola","School programmes"],n:["Programas propios de la Escuela, en formato e-learning. Para precios y fechas, solicite información.","Programes propis de l'Escola, en format e-learning. Per a preus i dates, sol·liciti informació.","The School's own e-learning programmes. For prices and dates, please request information."],ids:()=>P.map((p,i)=>p.m==='el'&&!CERT.includes(i)?'p'+i:null).filter(Boolean)},
 {k:'idd',l:["Cursos ESG de IDD","Cursos ESG d'IDD","IDD ESG courses"],n:["Cursos online de IDD Consultoría sobre gobernanza, finanzas sostenibles, normativa europea y transición ecológica.","Cursos en línia d'IDD Consultoria sobre governança, finances sostenibles, normativa europea i transició ecològica.","IDD Consultoría online courses on governance, sustainable finance, EU regulation and the green transition."],ids:()=>IDD.programas.map(x=>x.id)},
 {k:'pr',l:["Presencial","Presencial","Classroom"],n:["Formación presencial en su organización. Solicite información para adaptarla a su equipo.","Formació presencial a la seva organització. Sol·liciti informació per adaptar-la al seu equip.","Classroom training at your organisation. Request information to tailor it to your team."],ids:()=>P.map((p,i)=>p.m==='pr'?'p'+i:null).filter(Boolean)}];
+GROUPS.push({k:'onl',l:['Cursos y programas online','Cursos i programes en línia','Online courses and programmes'],n:['Formación online en sostenibilidad y criterios ESG: gobernanza, igualdad, finanzas sostenibles, normativa europea y transición ecológica.',"Formació en línia en sostenibilitat i criteris ESG: governança, igualtat, finances sostenibles, normativa europea i transició ecològica.",'Online training in sustainability and ESG criteria: governance, equality, sustainable finance, EU regulation and the green transition.'],ids:()=>[...GROUPS.find(g=>g.k==='esc').ids(),...GROUPS.find(g=>g.k==='idd').ids()]});
 const GK=k=>GROUPS.find(g=>g.k===k);
-const TABS=[GK('cert'),GK('pil'),{k:'prog',l:['Programas formativos','Programes formatius','Training programmes'],n:['Programas de la Escuela, cursos online de IDD Consultoría sobre criterios ESG y formación presencial.',"Programes de l'Escola, cursos en línia d'IDD Consultoria sobre criteris ESG i formació presencial.","School programmes, IDD Consultoría online courses on ESG criteria and classroom training."],sub:['esc','idd','pr'],ids:()=>['esc','idd','pr'].flatMap(k=>GK(k).ids())}];
+const TABS=[GK('cert'),GK('pil'),{k:'prog',l:['Programas formativos','Programes formatius','Training programmes'],n:['Cursos y programas de sostenibilidad y criterios ESG, online y presenciales.',"Cursos i programes de sostenibilitat i criteris ESG, en línia i presencials.",'Sustainability and ESG courses and programmes, online and in the classroom.'],sub:['onl','pr'],ids:()=>['onl','pr'].flatMap(k=>GK(k).ids())}];
 let q='';
 const SHOP='https://www.iddconsultoria.com/products/';
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -828,7 +853,7 @@ function card(id){
 const x=ITEMS[id];if(!x)return'';
 if(x.kind){
 const meta=t(x.meta)||'';
-return `<article class="card"><div class="meta">${meta?`<span class="chip">${esc(meta)}</span>`:''}<span class="chip">${esc(t(U.online))}</span></div><h3>${esc(t(x.t))}</h3><p>${x.d?esc(t(x.d)):''}</p>${x.compat?`<span class="compat">${esc(compatTxt(x.compat))}</span>`:''}<div class="card__foot"><b class="price">${esc(x.price||'')}</b><span class="acts"><button type="button" data-open="${id}">${esc(t(U.file))}</button>${x.shop?`<a class="buy" href="${SHOP+encodeURIComponent(x.shop.h)}" target="_blank" rel="noopener">${esc(t(U.buy))}</a>`:''}</span></div></article>`}
+return `<article class="card"><div class="meta">${meta?`<span class="chip">${esc(meta)}</span>`:''}<span class="chip">${esc(t(U.online))}</span></div><h3>${esc(t(x.t))}</h3><p>${x.d?esc(t(x.d)):''}</p>${x.compat?`<span class="compat">${esc(compatTxt(x.compat))}</span>`:''}<div class="card__foot"><b class="price">${esc(x.price||'')}</b><span class="acts"><button type="button" data-open="${id}">${esc(t(U.file))}</button>${x.shop?`<button type="button" class="add" data-add="${id}" aria-label="${esc(t(U.addL)+': '+t(x.t))}">${esc(t(U.add))}</button><button type="button" class="buy" data-buy="${id}">${esc(t(U.buy))}</button>`:''}</span></div></article>`}
 if(x.m==='el')return `<article class="card"><div class="meta">${x.h?`<span class="chip">${esc(x.h)}</span>`:''}<span class="chip">${esc(t(U.online))}</span></div><h3>${esc(t(x.t))}</h3><p>${esc(t(x.s))}</p><span class="compat">${esc(t(x.tag))}</span><div class="card__foot"><span></span><span class="acts"><button type="button" data-open="${id}">${esc(t(U.view))}</button></span></div></article>`;
 return `<article class="card"><div class="meta"><span class="chip">${esc(t(U.pres))}</span>${x.dur?`<span class="chip">${esc(t(x.dur))}</span>`:""}</div><h3>${esc(t(x.t))}</h3><p>${x.d?esc(t(x.d)):""}</p><div class="card__foot"><span></span><span class="acts"><a class="more" href="#contacto" data-ask="${id}">${esc(t(U.info))}</a></span></div></article>`;
 }
@@ -853,7 +878,7 @@ $('dlgBody').innerHTML=`<header><div style="display:grid;gap:10px"><div class="m
 ${p.d?`<p class="just">${esc(t(p.d))}</p>`:''}
 ${p.compat?`<p class="compat">${esc(compatTxt(p.compat))}</p>`:''}
 ${(p.sec||[]).map(s=>`<div><h4>${esc(t(s.h))}</h4>${(s.p||[]).map(x=>`<p class="just">${esc(t(x))}</p>`).join('')}${s.b&&s.b.length?`<ul>${li(s.b)}</ul>`:''}</div>`).join('')}
-<div class="dlg__foot"><b class="price">${esc(p.price||'')}</b>${p.shop?`<a class="btn" href="${SHOP+encodeURIComponent(p.shop.h)}" target="_blank" rel="noopener">${esc(t(U.buy))}</a>`:''}<a class="btn btn--ghost" href="#contacto" data-ask="${id}">${esc(t(U.ask))}</a></div>`;
+<div class="dlg__foot"><b class="price">${esc(p.price||'')}</b>${p.shop?`<button type="button" class="btn" data-buy="${id}">${esc(t(U.buy))}</button><button type="button" class="btn btn--ghost" data-add="${id}">${esc(t(U.addL))}</button>`:''}<a class="btn btn--ghost" href="#contacto" data-ask="${id}">${esc(t(U.ask))}</a></div>`;
 }else{
 $('dlgBody').innerHTML=`<header><div style="display:grid;gap:10px"><div class="meta" style="display:flex;gap:6px;flex-wrap:wrap">${p.h?`<span class="chip">${esc(p.h)}</span>`:''}<span class="chip">${esc(t(U.online))}</span><span class="chip">${esc(t(p.tag))}</span></div><h3 id="dlgT">${esc(t(p.t))}</h3></div>${close}</header>
 <p class="just">${esc(t(p.i))}</p>
@@ -901,7 +926,7 @@ $('talks').innerHTML=TALKS.map((k,n)=>`<a class="talk" href="${k[4]}" target="_b
 $('values').innerHTML=VALUES.map((v,n)=>`<article><span class="ib" aria-hidden="true">${ico(['heart','users','sparkles','shapes','scale'][n])}</span><h3>${esc(t(v[0]))}</h3><p>${esc(t(v[1]))}</p></article>`).join('');
 renderArts();
 const sel=$('f-prog'),cur=sel.value;
-sel.innerHTML=`<option value="">${esc(t(U.choose))}</option>`+GROUPS.map(b=>`<optgroup label="${esc(t(b.l))}">${b.ids().map(id=>`<option value="${id}">${esc(t(ITEMS[id].t))}</option>`).join('')}</optgroup>`).join('')+`<option value="x">${esc(t(U.other))}</option>`;
+sel.innerHTML=`<option value="">${esc(t(U.choose))}</option>`+['cert','pil','onl','pr'].map(GK).map(b=>`<optgroup label="${esc(t(b.l))}">${b.ids().map(id=>`<option value="${id}">${esc(t(ITEMS[id].t))}</option>`).join('')}</optgroup>`).join('')+`<option value="x">${esc(t(U.other))}</option>`;
 sel.value=cur;
 $('q').placeholder=t(U.search);
 }
@@ -909,11 +934,56 @@ function setLang(l){
 lang=l;document.documentElement.lang=l;
 document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(!el.dataset.es)el.dataset.es=el.textContent;el.textContent=l==='es'?el.dataset.es:(T[k]?T[k][L[l]-1]:el.dataset.es)});
 document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
-renderCards();renderStatic();if(typeof tRender==="function")tRender(false);
+renderCards();renderStatic();if(typeof tRender==="function")tRender(false);if(typeof renderCart==="function")renderCart();
 if($('reader').open&&location.hash.startsWith('#art-'))openArt(location.hash.slice(5));else if($('reader').open&&LEGAL[location.hash.slice(1)])openLegal(location.hash.slice(1));
 try{localStorage.setItem('esg-lang',l)}catch(e){}
 spy();
 }
+// Cesta (14-12-2026): se compra desde esta web y se paga en la tienda de IDD (Shopify), como en Diversidd.
+// Carrito por la API pública del canal «Botón de compras» (la clave es pública). DNI obligatorio: va en la nota del pedido y como atributo «DNI».
+const SHOPIFY={tienda:'grupoidd.myshopify.com',clave:'9896dfaa67ec288c53bf92d13d2ea6ee'};
+let CART=[];try{CART=JSON.parse(localStorage.getItem('esg-cart')||'[]').filter(x=>x&&typeof x.id==='string'&&x.qty>0)}catch(e){CART=[]}
+let CART_DNI='';
+const eur=n=>new Intl.NumberFormat(['es-ES','ca-ES','en-GB'][L[lang]],{style:'currency',currency:'EUR',minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}).format(n);
+function cartItems(){CART=CART.filter(x=>ITEMS[x.id]&&ITEMS[x.id].shop&&x.qty>0);return CART}
+function cartSave(){try{localStorage.setItem('esg-cart',JSON.stringify(CART))}catch(e){}}
+function cartSay(m){const r=$('cartLive');r.textContent='';setTimeout(()=>r.textContent=m,50)}
+function cartAdd(id,open){const c=cartItems(),f=c.find(x=>x.id===id);if(f)f.qty++;else c.push({id,qty:1});cartSave();renderCart();cartSay(t(U.added)+t(ITEMS[id].t));if(open)cartShow()}
+function cartShow(){if($('dlg').open)$('dlg').close();renderCart();if(!$('cartDlg').open)$('cartDlg').showModal()}
+function renderCart(){
+const c=cartItems(),n=c.reduce((s,x)=>s+x.qty,0),tot=c.reduce((s,x)=>s+x.qty*parseFloat(ITEMS[x.id].shop.p),0);
+$('cartBtn').hidden=!n;$('cartN').textContent=n;$('cartBtn').setAttribute('aria-label',t(U.cartOpen)+' ('+n+')');
+$('cartBody').innerHTML=`<div class="cart__top"><h2 id="cartT">${esc(t(U.cartT))}</h2><button type="button" class="x" data-cart-close aria-label="${esc(t(U.close))}">×</button></div>${c.length?`<ul class="cart__lines">${c.map(x=>{const it=ITEMS[x.id],p=parseFloat(it.shop.p);return `<li><div><strong>${esc(t(it.t))}</strong><small>${esc(t(it.meta))} · ${esc(eur(p))}</small></div><div class="cart__qty"><button type="button" data-cq="-1" data-cid="${x.id}" aria-label="${esc(t(U.qMinus))}">−</button><span>${x.qty}</span><button type="button" data-cq="1" data-cid="${x.id}" aria-label="${esc(t(U.qPlus))}">+</button></div><b>${esc(eur(p*x.qty))}</b></li>`}).join('')}</ul><p class="cart__tot"><span>${esc(t(U.total))}</span><b>${esc(eur(tot))}</b></p>
+<div class="cart__dni"><label for="cartDni">${esc(t(U.dniL))} <span aria-hidden="true">*</span></label><input id="cartDni" value="${esc(CART_DNI)}" placeholder="12345678Z" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" required aria-required="true" aria-describedby="cartDniH cartDniE"><small id="cartDniH">${esc(t(U.dniH))}</small><span class="cart__err" id="cartDniE"></span></div>
+<button type="button" class="btn cart__pay" data-pay>${esc(t(U.pay))} <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></button><p class="cart__msg" id="cartMsg"></p><p class="cart__note">${esc(t(U.payNote))}</p>`:`<p class="cart__empty">${esc(t(U.cartEmpty))}</p><a class="btn btn--ghost" href="#programas" data-cart-close>${esc(t(U.more))}</a>`}`;
+}
+function cartDniCheck(show){const i=$('cartDni'),e=$('cartDniE');if(!i)return false;const v=dniClean(i.value);if(i.value!==v)i.value=v;CART_DNI=v;const m=!v?t(U.dniEmpty):dniOk(v)?'':t(U.dniBad);i.setAttribute('aria-invalid',m&&show?'true':'false');if(show||!m)e.textContent=show?m:'';if(m&&show)i.focus();return !m}
+async function cartPay(btn){
+const c=cartItems();if(!c.length||!cartDniCheck(true))return;
+const txt=btn.innerHTML;btn.disabled=true;btn.setAttribute('aria-busy','true');btn.textContent=t(U.paying);$('cartMsg').textContent='';
+const win=window.open('','_blank');
+const q='mutation($l:[CartLineInput!]!,$n:String,$a:[AttributeInput!]) @inContext(country: ES, language: '+lang.toUpperCase()+') { cartCreate(input:{lines:$l,note:$n,attributes:$a}) { cart { checkoutUrl } userErrors { message } } }';
+let url='';
+try{const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),15000);
+const r=await fetch('https://'+SHOPIFY.tienda+'/api/2025-01/graphql.json',{method:'POST',signal:ctl.signal,headers:{'Content-Type':'application/json','X-Shopify-Storefront-Access-Token':SHOPIFY.clave},body:JSON.stringify({query:q,variables:{l:c.map(x=>({merchandiseId:'gid://shopify/ProductVariant/'+ITEMS[x.id].shop.v,quantity:x.qty})),n:CART_DNI,a:[{key:'DNI',value:CART_DNI},{key:'Origen',value:'Web Escuela de Sostenibilidad Global'}]}})});
+clearTimeout(tm);const j=await r.json();url=j&&j.data&&j.data.cartCreate&&j.data.cartCreate.cart&&j.data.cartCreate.cart.checkoutUrl||''}catch(err){url=''}
+btn.disabled=false;btn.removeAttribute('aria-busy');btn.innerHTML=txt;
+if(url){if(win&&!win.closed)win.location.href=url;else location.href=url;cartSay(t(U.payOk));return}
+if(win&&!win.closed)win.close();$('cartMsg').textContent=t(U.payFail);
+}
+$('cartBtn').addEventListener('click',cartShow);
+$('cartDlg').addEventListener('click',e=>{
+if(e.target===$('cartDlg')||e.target.closest('[data-cart-close]')){$('cartDlg').close();return}
+const q=e.target.closest('[data-cq]');if(q){const it=cartItems().find(x=>x.id===q.dataset.cid);if(it)it.qty+=+q.dataset.cq;cartItems();cartSave();const k=q.dataset.cq;renderCart();const f=$('cartDlg').querySelector('[data-cq="'+k+'"][data-cid="'+q.dataset.cid+'"]')||$('cartDlg').querySelector('[data-cq],.cart__empty+a,.x');if(f)f.focus();return}
+const p=e.target.closest('[data-pay]');if(p)cartPay(p);
+});
+$('cartDlg').addEventListener('input',e=>{if(e.target.id==='cartDni'){CART_DNI=dniClean(e.target.value);if($('cartDniE').textContent&&dniOk(CART_DNI)){$('cartDniE').textContent='';e.target.setAttribute('aria-invalid','false')}}});
+$('cartDlg').addEventListener('focusout',e=>{if(e.target.id==='cartDni'&&e.target.value)cartDniCheck(true)});
+$('cartDlg').addEventListener('keydown',e=>{if(e.target.id==='cartDni'&&e.key==='Enter'){e.preventDefault();$('cartDlg').querySelector('[data-pay]').click()}});
+document.addEventListener('click',e=>{
+const ad=e.target.closest('[data-add]');if(ad){cartAdd(ad.dataset.add,false);ad.classList.add('is-added');setTimeout(()=>ad.classList.remove('is-added'),1200);return}
+const by=e.target.closest('[data-buy]');if(by){const id=by.dataset.buy;if(!cartItems().some(x=>x.id===id))cartAdd(id,true);else cartShow();setTimeout(()=>{const i=$('cartDni');if(i&&!dniOk(CART_DNI))i.focus()},60)}
+});
 document.addEventListener('click',e=>{
 const o=e.target.closest('[data-open]');if(o){openProg(o.dataset.open);return}
 const a=e.target.closest('[data-ask]');if(a){$('f-prog').value=a.dataset.ask;if($('dlg').open)$('dlg').close()}
@@ -1018,7 +1088,7 @@ function tResult(focus){
 const sc=tScores(),c=$('tcard');
 c.innerHTML=`<div class="tq__in" style="display:grid;gap:20px"><h3 class="tr__h" id="trH" tabindex="-1">${esc(t(TQ.ui.res))}</h3>
 <div class="tr__rows">${['E','S','G'].map(k=>{const l=tLevel(sc[k]);return `<div class="tr__row"><b aria-hidden="true">${k}</b><div class="tr__lab"><span>${TQ.crit[k][0]}${t(TQ.crit[k][1])===TQ.crit[k][0]?'':' · '+esc(t(TQ.crit[k][1]))}</span><em>${esc(t(TQ.lvl[l]))}</em></div><div class="tr__bar" role="img" aria-label="${esc(t(TQ.crit[k][1]))}: ${esc(t(TQ.lvl[l]))}"><i data-w="${Math.max(8,sc[k]/6*100)}"></i></div><p>${esc(t(TQ.tip[k][l]))}</p></div>`}).join('')}</div>
-<div class="tr__recs"><h4>${esc(t(TQ.ui.recT))}</h4><ul class="tr__list">${tRecs(sc).map(id=>{const x=ITEMS[id],m=x.kind?[t(x.meta),x.price].filter(Boolean).join(' · '):[x.h,t(TQ.ui.school)].filter(Boolean).join(' · ');return `<li><div><span class="tr__t">${esc(t(x.t))}</span><span class="tr__m">${esc(m)}</span></div><span class="tr__acts"><button type="button" data-open="${id}">${esc(t(x.kind?U.file:U.view))}</button>${x.shop?`<a class="buy" href="${SHOP+encodeURIComponent(x.shop.h)}" target="_blank" rel="noopener">${esc(t(U.buy))}</a>`:''}</span></li>`}).join('')}</ul></div>
+<div class="tr__recs"><h4>${esc(t(TQ.ui.recT))}</h4><ul class="tr__list">${tRecs(sc).map(id=>{const x=ITEMS[id],m=x.kind?[t(x.meta),x.price].filter(Boolean).join(' · '):[x.h,t(U.online)].filter(Boolean).join(' · ');return `<li><div><span class="tr__t">${esc(t(x.t))}</span><span class="tr__m">${esc(m)}</span></div><span class="tr__acts"><button type="button" data-open="${id}">${esc(t(x.kind?U.file:U.view))}</button>${x.shop?`<button type="button" class="buy" data-buy="${id}">${esc(t(U.buy))}</button>`:''}</span></li>`}).join('')}</ul></div>
 <div class="tr__cta"><a class="btn" href="#contacto" data-tqask>${esc(t(TQ.ui.ask))}</a><button type="button" class="tq__back" data-tqagain><svg class="ico" aria-hidden="true"><use href="#i-rotate-ccw"/></svg>${esc(t(TQ.ui.again))}</button></div>
 <p class="test__priv" style="color:var(--soft)">${esc(t(TQ.ui.note))}</p></div>`;
 requestAnimationFrame(()=>requestAnimationFrame(()=>c.querySelectorAll('.tr__bar i').forEach(i=>i.style.width=i.dataset.w+'%')));
