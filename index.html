@@ -420,6 +420,8 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 .search::before{content:"";position:absolute;left:16px;top:50%;width:14px;height:14px;margin-top:-9px;border:2px solid var(--soft);border-radius:50%;pointer-events:none}
 .search::after{content:"";position:absolute;left:30px;top:50%;width:7px;height:2px;margin-top:5px;background:var(--soft);transform:rotate(45deg);pointer-events:none}
 #tabs{display:flex;flex-wrap:wrap;gap:4px;margin-top:32px;border-radius:24px}
+.tabs__sep{width:1px;align-self:stretch;margin:6px 6px;background:var(--line)}
+@media(max-width:600px){.tabs__sep{width:100%;height:1px;margin:2px 8px}}
 #tabs small{font-size:13px;opacity:.75;margin-left:4px}
 .tab-note{margin-top:14px;color:var(--soft);font-size:16px;max-width:80ch}
 .compat{font-size:14px;color:var(--soft);font-weight:500}
@@ -589,7 +591,7 @@ footer{padding:48px max(5vw,16px) 36px;border-top:1px solid var(--line)}
 <section class="band" id="programas">
 <div class="wrap">
 <div class="prog-head">
-<div style="display:grid;gap:14px"><p class="kicker" data-i18n="nProgramas">Programas</p><h2 data-i18n="prT">Programas formativos</h2><p class="lead" data-i18n="prL">Catálogo de formación en sostenibilidad: los programas de la Escuela, los cursos de IDD Consultoría sobre criterios ESG y las píldoras individuales de sostenibilidad.</p></div>
+<div style="display:grid;gap:14px"><p class="kicker" data-i18n="nProgramas">Programas</p><h2 data-i18n="prT">Programas formativos</h2><p class="lead" data-i18n="prL">Formación en sostenibilidad en dos bloques: certificación y recertificación profesional, y programas formativos de la Escuela y de IDD Consultoría.</p></div>
 <label class="search"><span class="sr" data-i18n="srch">Buscar formación</span><input id="q" type="search" autocomplete="off" placeholder="Buscar formación"></label>
 </div>
 <div class="tabs" role="tablist" aria-label="Tipo de formación" id="tabs"></div>
@@ -703,7 +705,7 @@ cNote:["Aprenentatge i millora contínua. Vida sostenible.","Learning and contin
 crT:["Criteris ESG o empreses de triple impacte","ESG criteria, or triple-impact companies"],
 crL:["Aquests són els àmbits que treballem en cadascun dels tres criteris, amb l'objectiu d'aportar un valor sostenible i perdurable en el temps.","These are the areas we work on within each of the three criteria, with the aim of creating sustainable value that lasts over time."],
 cnmv:["Les empreses cotitzades espanyoles ja estaven obligades, pel Codi de Bon Govern de la CNMV de 2015, a tenir una política de RSC aprovada pel consell d'administració, del qual depenia l'elaboració de la memòria de RSC.","Under the 2015 CNMV Good Governance Code, Spanish listed companies were already required to have a CSR policy approved by the board of directors, which was responsible for the CSR report."],
-prT:["Programes formatius","Training programmes"],prL:["Catàleg de formació en sostenibilitat: els programes de l'Escola, els cursos d'IDD Consultoria sobre criteris ESG i les píndoles individuals de sostenibilitat.","A catalogue of sustainability training: the School's programmes, IDD Consultoría courses on ESG criteria and individual sustainability pills."],srch:["Cercar formació","Search courses"],arL:["Anàlisi i divulgació sobre finances sostenibles, regulació i criteris ESG.","Analysis and insight on sustainable finance, regulation and ESG criteria."],tabPr:["Presencial","Classroom"],
+prT:["Programes formatius","Training programmes"],prL:["Formació en sostenibilitat en dos blocs: certificació i recertificació professional, i programes formatius de l'Escola i d'IDD Consultoria.","Sustainability training in two blocks: professional certification and recertification, and training programmes from the School and IDD Consultoría."],srch:["Cercar formació","Search courses"],arL:["Anàlisi i divulgació sobre finances sostenibles, regulació i criteris ESG.","Analysis and insight on sustainable finance, regulation and ESG criteria."],tabPr:["Presencial","Classroom"],
 coT:["Conferències sobre sostenibilitat i ESG","Talks on sustainability and ESG"],vaT:["Els nostres valors","Our values"],
 teT:["Equip","Team"],teJ:["Junta directiva · Socis fundadors","Board of directors · Founding partners"],teC:["Consell assessor","Advisory board"],
 colT:["Col·laboracions amb ONG","Partnerships with NGOs"],colH:["Responsabilitat global sostenible","Sustainable global responsibility"],
@@ -805,10 +807,12 @@ new IntersectionObserver(([e])=>{hero.classList.toggle('paused',!e.isIntersectin
 })();
 const IDD=window.ESG_IDD||{pildoras:[],programas:[]};
 const ITEMS={};P.forEach((p,i)=>ITEMS['p'+i]=p);IDD.programas.forEach(x=>ITEMS[x.id]=x);IDD.pildoras.forEach(x=>ITEMS[x.id]=x);
+const CERT=[0,1];
 const TABS=[
-{k:'esc',l:["Programas de la Escuela","Programes de l'Escola","School programmes"],n:["Programas propios de la Escuela, en formato e-learning. Para precios y fechas, solicite información.","Programes propis de l'Escola, en format e-learning. Per a preus i dates, sol·liciti informació.","The School's own e-learning programmes. For prices and dates, please request information."],ids:()=>P.map((p,i)=>p.m==='el'?'p'+i:null).filter(Boolean)},
+{k:'cert',g:1,l:['Certificaciones','Certificacions','Certifications'],n:['Cursos preparatorios para las certificaciones internacionales ISF® e ISB® Nivel 1 que emite IASE (International Association for Sustainable Economy). No son titulaciones oficiales del Estado. Para precios y fechas, solicite información.',"Cursos preparatoris per a les certificacions internacionals ISF® i ISB® Nivell 1 que emet IASE (International Association for Sustainable Economy). No són titulacions oficials de l'Estat. Per a preus i dates, sol·liciti informació.",'Preparatory courses for the international ISF® and ISB® Level 1 certifications issued by IASE (International Association for Sustainable Economy). They are not official state qualifications. For prices and dates, please request information.'],ids:()=>CERT.map(i=>'p'+i)},
+{k:'pil',g:1,l:['Recertificación','Recertificació','Recertification'],n:['Píldoras IDD de sostenibilidad en formato individual: una hora de formación online. Todas son válidas para la recertificación MiFID II, muchas también para Seguros y algunas para LCCI.',"Píndoles IDD de sostenibilitat en format individual: una hora de formació en línia. Totes són vàlides per a la recertificació MiFID II, moltes també per a Assegurances i algunes per a LCCI.",'Individual IDD sustainability pills: one hour of online training. All count towards MiFID II recertification, many also towards Insurance and some towards LCCI.'],ids:()=>IDD.pildoras.map(x=>x.id)},
+{k:'esc',l:["Programas de la Escuela","Programes de l'Escola","School programmes"],n:["Programas propios de la Escuela, en formato e-learning. Para precios y fechas, solicite información.","Programes propis de l'Escola, en format e-learning. Per a preus i dates, sol·liciti informació.","The School's own e-learning programmes. For prices and dates, please request information."],ids:()=>P.map((p,i)=>p.m==='el'&&!CERT.includes(i)?'p'+i:null).filter(Boolean)},
 {k:'idd',l:["Cursos ESG de IDD","Cursos ESG d'IDD","IDD ESG courses"],n:["Cursos online de IDD Consultoría sobre gobernanza, finanzas sostenibles, normativa europea y transición ecológica.","Cursos en línia d'IDD Consultoria sobre governança, finances sostenibles, normativa europea i transició ecològica.","IDD Consultoría online courses on governance, sustainable finance, EU regulation and the green transition."],ids:()=>IDD.programas.map(x=>x.id)},
-{k:'pil',l:["Píldoras de sostenibilidad","Píndoles de sostenibilitat","Sustainability pills"],n:["Píldoras IDD en formato individual: una hora de formación online sobre un tema concreto de sostenibilidad. Muchas son válidas también para la recertificación MiFID II, LCCI o Seguros.","Píndoles IDD en format individual: una hora de formació en línia sobre un tema concret de sostenibilitat. Moltes també són vàlides per a la recertificació MiFID II, LCCI o Assegurances.","Individual IDD pills: one hour of online training on a specific sustainability topic. Many also count towards MiFID II, LCCI or Insurance recertification."],ids:()=>IDD.pildoras.map(x=>x.id)},
 {k:'pr',l:["Presencial","Presencial","Classroom"],n:["Formación presencial en su organización. Solicite información para adaptarla a su equipo.","Formació presencial a la seva organització. Sol·liciti informació per adaptar-la al seu equip.","Classroom training at your organisation. Request information to tailor it to your team."],ids:()=>P.map((p,i)=>p.m==='pr'?'p'+i:null).filter(Boolean)}];
 let q='';
 const SHOP='https://www.iddconsultoria.com/products/';
@@ -823,7 +827,7 @@ if(x.m==='el')return `<article class="card"><div class="meta">${x.h?`<span class
 return `<article class="card"><div class="meta"><span class="chip">${esc(t(U.pres))}</span>${x.dur?`<span class="chip">${esc(t(x.dur))}</span>`:""}</div><h3>${esc(t(x.t))}</h3><p>${x.d?esc(t(x.d)):""}</p><div class="card__foot"><span></span><span class="acts"><a class="more" href="#contacto" data-ask="${id}">${esc(t(U.info))}</a></span></div></article>`;
 }
 function renderCards(){
-$('tabs').innerHTML=TABS.map(b=>`<button type="button" role="tab" aria-selected="${!q&&b.k===mode}" data-mode="${b.k}" tabindex="${b.k===mode?0:-1}">${esc(t(b.l))} <small>${b.ids().length}</small></button>`).join('');
+$('tabs').innerHTML=TABS.map((b,i)=>(i&&TABS[i-1].g&&!b.g?'<span class="tabs__sep" aria-hidden="true"></span>':'')+`<button type="button" role="tab" aria-selected="${!q&&b.k===mode}" data-mode="${b.k}" tabindex="${b.k===mode?0:-1}">${esc(t(b.l))} <small>${b.ids().length}</small></button>`).join('');
 let ids;
 if(q){const n=norm(q);ids=TABS.flatMap(b=>b.ids()).filter(id=>{const x=ITEMS[id];return norm([t(x.t),t(x.d||x.s),t(x.meta||x.tag)].join(' ')).includes(n)});$('tabNote').textContent=ids.length?t(U.found).replace('{n}',ids.length):t(U.none)}
 else{const b=TABS.find(b=>b.k===mode);ids=b.ids();$('tabNote').textContent=t(b.n)}
@@ -1057,7 +1061,7 @@ shareOk.textContent=done?t(U.shOk):u;
 document.addEventListener('click',e=>{if(!shareMenu.hidden&&!shareBox.contains(e.target))shareClose()});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!shareMenu.hidden){shareClose();shareBtn.focus()}else if(side.classList.contains('open')){sideOpen(false);burger.focus()}});
 let start='es';try{start=localStorage.getItem('esg-lang')||'es'}catch(e){}
-mode='esc';
+mode='cert';
 setLang(L[start]!==undefined?start:'es');
 if(!calm&&'IntersectionObserver' in window){
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
